@@ -10862,6 +10862,83 @@
   "zh_obj": "过程待核实",
   "zh_title": "可行性：使用感应加热在复杂预制电气机绕组上加工 PEEK 绝缘"
  },
+ "10.1109/icepg71842.2026.11795969": {
+  "abstract": "Green ammonia projects supplied by dedicated wind and photovoltaic (PV) generation may require surplus generation and storage capacity to maintain production during low-output periods, leading to renewable curtailment when resources are abundant. This study evaluates whether selling surplus renewable electricity in the day-ahead market can improve project economics without requiring grid electricity for production. A mixed-integer linear optimization model jointly determines equipment capacities and hourly operation for wind generation, PV generation, battery storage, water electrolysis, hydrogen storage, and ammonia synthesis. The model is applied to 28 1° × 1° grid cells intersecting Jilin Province using 8760-hour renewable generation profiles and day-ahead prices. The mean annual curtailment rate in the off-grid scenario is 20.6%. Relative to the off-grid mean, the fixed-capacity and capacity-optimized sale-only scenarios reduce the mean net project LCOA after electricity and certificate revenue by 12.2% and 18.7%, respectively. The results indicate that surplus electricity sales have economic value even when grid imports for production are prohibited.",
+  "authors": [
+   "Zewei Zhong",
+   "Xiaoqing Yan",
+   "Haitao Chen",
+   "Suxiu Li",
+   "Xue Tan",
+   "Qiuli Zhao"
+  ],
+  "brief_by": "glm-4-flash-250414",
+  "brief_from": "abstract",
+  "brief_v": 4,
+  "cross": false,
+  "date": "2026-09",
+  "doi": "10.1109/icepg71842.2026.11795969",
+  "first_seen": "2026-11-29T19:15:16Z",
+  "id": "10.1109/icepg71842.2026.11795969",
+  "kind": "journal",
+  "origin": "日常",
+  "score": 6,
+  "source": "2026 8th International Conference on Energy, Power and Grid (ICEPG)",
+  "tier": "background",
+  "title": "Economic Analysis of Selling Surplus Renewable Electricity From Green Ammonia Projects in Electricity Markets",
+  "top": false,
+  "topics": [
+   "nh3"
+  ],
+  "url": "https://doi.org/10.1109/icepg71842.2026.11795969",
+  "via": "Crossref",
+  "watch": [],
+  "why": [
+   "ammonia synthesis"
+  ],
+  "zh_brief": "由专用风和光伏发电的绿色制氨项目可能需要多余发电和存储容量以在低输出期间维持生产，在资源丰富时会导致可再生能源消纳。本研究评估了在日前市场中出售多余可再生能源是否可以在不使用电网电力进行生产的情况下改善项目经济性。混合整数线性优化模型联合确定风发电、光伏发电、电池存储、水电解、氢存储和氨合成的设备容量和小时运行。该模型应用于与吉林省相交的28个1° × 1°电网单元格，使用8760小时可再生能源发电曲线和日前价格。离网场景下的平均年消纳率为20.6%。与离网平均相比，固定容量和容量优化的仅销售场景分别使电力和证书收入后的平均项目LCOA降低12.2%和18.7%。结果表明，即使禁止为生产进口电网电力，多余电力销售也具有经济价值。",
+  "zh_method": "未交代供热方式",
+  "zh_obj": "制氨路线未明确",
+  "zh_title": "绿色制氨项目在电力市场中出售多余可再生能源的经济分析"
+ },
+ "10.1109/icepg71842.2026.11796204": {
+  "abstract": "The intermittency of wind and solar generation and the slow dynamics of ammonia synthesis make coordinated operation of off-grid hydrogen-ammonia systems challenging. This paper proposes a tube-based stochastic model predictive control (Tube-SMPC) strategy for power allocation under renewable uncertainty and bounded disturbances. A compact control-oriented model approximates power allocation among the electrolyzer, battery, hydrogen buffer, compressor, and ammonia-synthesis unit. Probabilistic renewable scenarios are used for nominal receding-horizon optimization, while ancillary feedback and RPI-based constraint tightening correct residual deviations. In a three-day in-sample closed-loop study, Tube-SMPC achieves an 89.24% renewable-power tracking ratio, versus 81.60% for SMPC and 44.10% for deterministic MPC, and reduces the ammonia-load variation index to 0.5575 MW. No state, power, or ramp-rate constraint violations are recorded in this test. For this in-sample case, the results indicate improved renewable tracking and smoother ammonia operation.",
+  "authors": [
+   "Zhengzhong Hu",
+   "Peng Chen",
+   "Qin Ge",
+   "Guodong Zhang",
+   "Qin Yin"
+  ],
+  "brief_by": "glm-4-flash-250414",
+  "brief_from": "abstract",
+  "brief_v": 4,
+  "cross": false,
+  "date": "2026-09",
+  "doi": "10.1109/icepg71842.2026.11796204",
+  "first_seen": "2026-11-29T19:15:16Z",
+  "id": "10.1109/icepg71842.2026.11796204",
+  "kind": "journal",
+  "origin": "日常",
+  "score": 6,
+  "source": "2026 8th International Conference on Energy, Power and Grid (ICEPG)",
+  "tier": "background",
+  "title": "Tube-Based Stochastic Model Predictive Control for a Wind-Solar Hydrogen-Ammonia System",
+  "top": false,
+  "topics": [
+   "nh3"
+  ],
+  "url": "https://doi.org/10.1109/icepg71842.2026.11796204",
+  "via": "Crossref",
+  "watch": [],
+  "why": [
+   "ammonia synthesis"
+  ],
+  "zh_brief": "风和太阳能发电的间歇性和氨合成的慢动力学使离网制氢-制氨系统协调运行具有挑战性。本文提出了一种基于管模型的随机模型预测控制(Tube-SMPC)策略，在可再生能源不确定性和有界扰动下进行功率分配。紧凑型控制导向模型近似了电解槽、电池、氢缓冲、压缩机和氨合成单元之间的功率分配。使用概率可再生能源场景进行标称递减地平线优化，而辅助反馈和基于RPI的约束收紧校正残差偏差。在为期三天的样本闭环研究中，Tube-SMPC实现89.24%的可再生功率跟踪率，SMPC为81.60%，确定性MPC为44.10%，并将氨负荷变化指数降低到0.5575 MW。测试中未记录任何状态、功率或斜率约束违规。对于该样本案例，结果表明改善了可再生能源跟踪和更平滑的氨运行。",
+  "zh_method": "未交代供热方式",
+  "zh_obj": "制氨路线未明确",
+  "zh_title": "基于管模型的随机模型预测控制用于风-太阳能制氢-制氨系统"
+ },
  "10.1115/omae2026-180970": {
   "abstract": "Abstract In 2022, the European Council committed to phasing out Russian natural gas by 2030, accelerating the EU’s transition toward energy security and decarbonization. The EU currently consumes about 10 Mt/year gas for hydrogen production. Replacing this with green hydrogen from zero-carbon electrolysis would reduce fossil-fuel dependence, enable up to 120 GW of offshore wind capacity (at a 0.5 capacity factor), and drive demand for integrated offshore energy systems. To exploit remote wind resources and avoid costly subsea power export, offshore hydrogen and ammonia production concepts have evolved from early studies toward FPSO-based solutions. Ammonia is increasingly favored over hydrogen due to its higher volumetric energy density, lower storage and transport costs, and compatibility with existing infrastructure, though offshore production requires large deck areas, substantial storage, and motion-tolerant electrolyzers. This study extends a previously validated low-motion, turretless FPSO hull concept to green ammonia production under harsh North Sea conditions. The proposed FPSO combines semi-submersible-like motion performance with FPSO-class storage and topside capacity. A case study based on an 840 MW offshore wind farm supplying 420 MW of electrolyzers (0.5 capacity factor) achieves a production rate of approximately 780 t/day of green ammonia. Vessel motions, accelerations, air-gap performance, and survivability are evaluated under operational conditions and 100-yr and 10,000-yr storm events, providing engineering insight into scalable and reliable offshore ammonia production integrated with large offshore wind resources.",
   "authors": [
