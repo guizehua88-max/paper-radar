@@ -1245,6 +1245,42 @@
   "zh_method": "光驱动",
   "zh_obj": "光催化硝酸盐转化"
  },
+ "10.1002/admi.70745": {
+  "abstract": "ABSTRACT Neural implants enable the diagnosis and treatment of neurological disorders through direct interaction with the nervous system via microfabricated neural interfaces. These interfaces are typically encapsulated with biocompatible insulating polymers, such as Parylene C, except at the microelectrode sites that require precise opening. Area‐selective catalytic etching (ASCE) is investigated as a self‐aligned approach for electrode opening that avoids plasma exposure during polymer removal. In this approach, oxygen diffuses through the polymer layer and dissociates on the platinum surface, generating reactive oxygen species that etch Parylene C, enabling self‐aligned opening through a bottom‐up process. Here, the process window for ASCE on platinum is investigated using in situ ellipsometry on a heating table. A thickness reduction of Parylene C is observed at 230°C under ambient atmosphere on platinum, while no measurable etching occurs on silicon substrates, indicating material‐selective removal under the investigated conditions. Complete removal of an approximately 300 nm thick Parylene C film was achieved, whereas a film with an initial thickness of 710 nm could not be fully removed under the investigated conditions. The derived process parameters are subsequently applied to a representative neural interface, where an atomic layer deposited barrier is utilized to enable lateral controlled electrode opening.",
+  "authors": [
+   "Nicolai Simon",
+   "Thomas Stieglitz",
+   "Volker Bucher"
+  ],
+  "brief_by": "glm-4.7-flash",
+  "brief_from": "abstract",
+  "brief_v": 4,
+  "cross": false,
+  "date": "2026-11-30",
+  "doi": "10.1002/admi.70745",
+  "first_seen": "2026-12-01T00:05:39Z",
+  "id": "10.1002/admi.70745",
+  "kind": "journal",
+  "origin": "日常",
+  "score": 15,
+  "source": "Advanced Materials Interfaces",
+  "tier": "transferable",
+  "title": "Area‐Selective Catalytic Etching: A Novel Approach for Electrode Opening in Neural Interfaces",
+  "top": false,
+  "topics": [
+   "ald"
+  ],
+  "url": "https://doi.org/10.1002/admi.70745",
+  "via": "Crossref",
+  "watch": [],
+  "why": [
+   "atomic layer deposit"
+  ],
+  "zh_brief": "提出了一种面积选择性催化刻蚀方法用于神经接口电极的开启，避免了聚合物去除过程中的等离子体暴露。该方法利用氧气在铂表面解离产生活性氧物种刻蚀Parylene C。研究发现在230 °C下铂表面可实现约300 nm厚Parylene C薄膜的完全去除，而硅基底无刻蚀。该方法已应用于具有原子层沉积阻挡层的神经接口。",
+  "zh_method": "未交代供热方式",
+  "zh_obj": "过程待核实",
+  "zh_title": "面积选择性催化刻蚀：神经接口电极开启的一种新方法"
+ },
  "10.1002/admt.71490": {
   "abstract": "ABSTRACT Realizing well‐defined 3D micro‐architectures with integrated nanomaterials while maintaining structural integrity and reliable electrical interfacing remains a critical challenge in microdevice engineering. Here, we report a 3D carbon‐based microdevice consisting of a carbon nanotube/graphene nanoplatelet (CNT/GNP) network integrated with surface‐normal electrodes, fabricated via a paraffin‐assisted intaglio strategy, to enhance electrical performance and tunability for Joule heating applications. Selective removal of the sacrificial paraffin matrix enhances electrical conductivity, and incorporation of GNPs at an optimized content suppresses network shrinkage, yielding a stable and continuous carbon network. The surface‐normal electrodes provide contact along the trench sidewalls, and devices with this configuration exhibit lower total resistance than corresponding devices with conventional in‐plane electrodes. Varying the line width within a fixed footprint changes both the conduction length and the number of parallel conductive paths, enabling systematic tuning of the device resistance over a wide range and a design‐level trade‐off between operating voltage and effective thermal resistance. The resulting micro‐Joule heater reaches 147°C at a low voltage of 1.8 V, maintaining long‐term stability and mechanical robustness, and demonstrates wearable compatibility at ∼40°C under 1.5 V battery operation. This work establishes a versatile, low‐voltage platform for application‐tailored thermal management in compact microdevice configurations.",
   "authors": [
@@ -2912,6 +2948,44 @@
   "zh_obj": "电化学氮还原",
   "zh_title": "磷烯路易斯酸位点氢气泡工程用于高效氮还原"
  },
+ "10.1007/s10800-026-02631-y": {
+  "abstract": "",
+  "authors": [
+   "Amaya Giraudier",
+   "Anna Chisholm",
+   "Noah Ruscica",
+   "Craig Bennett",
+   "Brian MacLean",
+   "Erwan Bertin"
+  ],
+  "brief_by": "glm-4-flash-250414",
+  "brief_from": "title",
+  "brief_v": 4,
+  "cross": false,
+  "date": "2026-11-30",
+  "doi": "10.1007/s10800-026-02631-y",
+  "first_seen": "2026-12-01T00:05:39Z",
+  "id": "10.1007/s10800-026-02631-y",
+  "kind": "journal",
+  "origin": "日常",
+  "score": 9,
+  "source": "Journal of Applied Electrochemistry",
+  "tier": "background",
+  "title": "Correction: Investigation of copper-based catalysts for the electroreduction of nitrate to ammonia",
+  "top": false,
+  "topics": [
+   "nh3"
+  ],
+  "url": "https://doi.org/10.1007/s10800-026-02631-y",
+  "via": "Crossref",
+  "watch": [],
+  "why": [
+   "nitrate to ammonia"
+  ],
+  "zh_method": "电化学驱动，不等于床层焦耳热",
+  "zh_obj": "电化学硝酸盐还原",
+  "zh_title": "修正：关于用于硝酸电还原为氨的铜基催化剂的研究"
+ },
  "10.1007/s10854-026-18858-6": {
   "ab_check_v": 2,
   "ab_result": "partial",
@@ -3125,6 +3199,43 @@
   "zh_obj": "过程待核实",
   "zh_title": "受限插层与非平衡焦耳加热转化协同构建用于锂存储的 SiOx@C 复合材料"
  },
+ "10.1007/s11581-026-07669-8": {
+  "abstract": "",
+  "authors": [
+   "Yuxing Zhang",
+   "Su Zhan",
+   "Kai Tang",
+   "Yicong Chen",
+   "Feng Zhou"
+  ],
+  "brief_by": "glm-4.7-flash",
+  "brief_from": "title",
+  "brief_v": 4,
+  "cross": false,
+  "date": "2026-11-30",
+  "doi": "10.1007/s11581-026-07669-8",
+  "first_seen": "2026-12-01T00:05:39Z",
+  "id": "10.1007/s11581-026-07669-8",
+  "kind": "journal",
+  "origin": "日常",
+  "score": 9,
+  "source": "Ionics",
+  "tier": "background",
+  "title": "Construction of Cu-CoOx composite electrodes for synergistic electrocatalytic nitrate reduction to ammonia",
+  "top": false,
+  "topics": [
+   "nh3"
+  ],
+  "url": "https://doi.org/10.1007/s11581-026-07669-8",
+  "via": "Crossref",
+  "watch": [],
+  "why": [
+   "nitrate reduction"
+  ],
+  "zh_method": "电化学驱动，不等于床层焦耳热",
+  "zh_obj": "电化学硝酸盐还原",
+  "zh_title": "构建Cu-CoOx复合电极用于协同电催化硝酸盐还原制氨"
+ },
  "10.1007/s11664-026-13347-2": {
   "ab_check_v": 2,
   "ab_result": "partial",
@@ -3309,6 +3420,40 @@
   "zh_method": "电化学驱动，不等于床层焦耳热",
   "zh_obj": "电化学硝酸盐还原",
   "zh_title": "用于硝酸盐到氨转化的尖晶石氧化物基电催化剂：催化剂设计与动态表面重构"
+ },
+ "10.1007/s13738-026-03724-3": {
+  "abstract": "",
+  "authors": [
+   "Andi Agrah Arundana Djabba",
+   "Heru Agung Saputra"
+  ],
+  "brief_by": "glm-4.7-flash",
+  "brief_from": "title",
+  "brief_v": 4,
+  "cross": false,
+  "date": "2026-11-30",
+  "doi": "10.1007/s13738-026-03724-3",
+  "first_seen": "2026-12-01T00:05:39Z",
+  "id": "10.1007/s13738-026-03724-3",
+  "kind": "journal",
+  "origin": "日常",
+  "score": 28,
+  "source": "Journal of the Iranian Chemical Society",
+  "tier": "direct",
+  "title": "Recent advances in Cs-promoted Ru catalysts for ammonia synthesis",
+  "top": false,
+  "topics": [
+   "nh3"
+  ],
+  "url": "https://doi.org/10.1007/s13738-026-03724-3",
+  "via": "Crossref",
+  "watch": [],
+  "why": [
+   "ammonia synthesis"
+  ],
+  "zh_method": "未交代供热方式",
+  "zh_obj": "制氨路线未明确；涉及Ru/钌体系",
+  "zh_title": "Cs助剂促进Ru催化剂在氨合成中的最新进展"
  },
  "10.1007/s40820-026-02359-6": {
   "abstract": "Abstract Electrochemical nitrate reduction (NO 3 − RR) offers a route to couple wastewater remediation with green ammonia (NH 3 ) synthesis, but remains kinetically and mechanistically challenging under high-current-density operation. Herein, an N-doped carbon-encapsulated NiCo alloy catalyst (NiCo@NC) is derived from a NiCo-ZB precursor supported on conductive carbon black. The cathodic NO 3 − RR over NiCo@NC achieves an NH 3 yield rate of 187 mol h −1 g cat −1 with 95% Faradaic efficiency (FE) at −0.6 V RHE in an H-type cell and sustains ~92% FE at 2.0 A cm −2 under a cell voltage of 3.3 V in a membrane–electrode assembly. Pairing this cathodic NO 3 − RR with anodic methanol oxidation to formate enables simultaneous NH 3 and formate production at 2.1 A cm −2 under a cell voltage of 2.8 V, while maintaining NH 3 and formate FEs above 90% and 96%, respectively. In situ Fourier transform infrared and operando X-ray absorption fine structure spectra reveal preferential *NO stabilization and reversible Co valence/coordination, while theoretical calculations disclose interfacial charge polarization between NiCo alloy core and N-doped carbon shell, fabricating dual sites, comprising electron-deficient graphitic carbon and electron-rich pyridinic-N domains, that accelerate water dissociation/proton supply and lower the barrier of the rate-determining *NO → *NOH step. These insights establish alloy@NC interface regulation as a general strategy for high-rate NO 3 − RR.",
@@ -4002,6 +4147,43 @@
   "zh_obj": "过程待核实",
   "zh_title": "原子耦合 Co–MnO 界面加速串联硝酸盐还原制氨"
  },
+ "10.1016/j.apcatb.2026.127859": {
+  "abstract": "",
+  "authors": [
+   "Wenjun Zhu",
+   "Jiayue Wang",
+   "Yao Li",
+   "Zihao Lei",
+   "Changhai Liang"
+  ],
+  "brief_by": "glm-4-flash-250414",
+  "brief_from": "title",
+  "brief_v": 4,
+  "cross": false,
+  "date": "2026-11",
+  "doi": "10.1016/j.apcatb.2026.127859",
+  "first_seen": "2026-12-01T00:05:39Z",
+  "id": "10.1016/j.apcatb.2026.127859",
+  "kind": "journal",
+  "origin": "日常",
+  "score": 9,
+  "source": "Applied Catalysis B: Environment and Energy",
+  "tier": "background",
+  "title": "Interfacial oxygen vacancy engineering of core-shell CeLaO/SiO2@Ni catalysts for efficient and durable ammonia decomposition",
+  "top": false,
+  "topics": [
+   "nh3"
+  ],
+  "url": "https://doi.org/10.1016/j.apcatb.2026.127859",
+  "via": "Crossref",
+  "watch": [],
+  "why": [
+   "ammonia decomposition"
+  ],
+  "zh_method": "未交代供热方式",
+  "zh_obj": "氨分解制氢",
+  "zh_title": "核壳 CeLaO/SiO2@Ni 催化剂的界面氧空位工程用于高效和耐用的氨分解"
+ },
  "10.1016/j.apenergy.2026.129211": {
   "ab_check_v": 2,
   "ab_result": "partial",
@@ -4161,6 +4343,49 @@
   "zh_method": "未交代供热方式",
   "zh_obj": "氨分解制氢",
   "zh_title": "集成煤造气与绿氨裂解生产合成气及用于甲醇合成的灵活H2/CO调节"
+ },
+ "10.1016/j.applthermaleng.2026.134171": {
+  "abstract": "",
+  "authors": [
+   "Xiyu Liu",
+   "Mingkun Liu",
+   "Shiqi Zhang",
+   "Junlong Zhang",
+   "Yuangang Wang",
+   "Xiaojing Tian",
+   "Zhenzhen Feng",
+   "Anjian Yang",
+   "Lin Long",
+   "Xiao Liu",
+   "Wen Bao"
+  ],
+  "brief_by": "glm-4-flash-250414",
+  "brief_from": "title",
+  "brief_v": 4,
+  "cross": false,
+  "date": "2026-11-30",
+  "doi": "10.1016/j.applthermaleng.2026.134171",
+  "first_seen": "2026-12-01T00:05:39Z",
+  "id": "10.1016/j.applthermaleng.2026.134171",
+  "kind": "journal",
+  "origin": "日常",
+  "score": 9,
+  "source": "Applied Thermal Engineering",
+  "tier": "background",
+  "title": "Investigation of NOx emission mechanisms in ammonia cracking gas swirl flames based on a nitrogen-labeled chemical kinetic model",
+  "top": false,
+  "topics": [
+   "nh3"
+  ],
+  "url": "https://doi.org/10.1016/j.applthermaleng.2026.134171",
+  "via": "Crossref",
+  "watch": [],
+  "why": [
+   "ammonia cracking"
+  ],
+  "zh_method": "未交代供热方式",
+  "zh_obj": "氨分解制氢",
+  "zh_title": "基于氮标记化学动力学模型对氨裂解燃气旋流火焰中 NOx 排放机制的研究"
  },
  "10.1016/j.apsusc.2026.168935": {
   "abstract": "The reduction of nitric oxide (NO) is a powerful method for eliminating the pollutant NO and a feasible route for synthesizing ammonia (NH 3 ) at ambient temperature, a promise to replace the energy-consuming Haber-Bosch process. However, the design of efficient catalysts with low cost and high activity to boost the complex electron transfer process is significantly challenging. Herein, we applied state-of-the-art density functional theory (DFT) calculations for the first time to investigate NO reduction on black-phosphorus-like two-dimensional monochalcogenides GeSe and SnSe, respectively. The strong bonding state between the catalyst and the adsorbate is attributed to the activation of NO, favouring NO-side adsorption and the substantial reduction to NH 3 . The catalysts are highly efficient for nitric oxide reduction reaction (NORR), as evidenced by the low limiting potentials of −0.19 and −0.11 V, respectively. Moreover, the formation of by-products (N 2 O and N 2 ) and the hydrogen evolution reaction (HER) are strongly suppressed, indicating the selective formation of NH 3 . This work is a promising strategy for designing practical and economical NORR electrocatalysts and an effective method to solve the problem of NO environmental pollution.",
@@ -6914,6 +7139,46 @@
   "zh_method": "电化学驱动，不等于床层焦耳热",
   "zh_obj": "电化学氮还原",
   "zh_title": "超越 M−Nx 配位：通过 Mo–Au d–d 相互作用实现局部电荷重分布以促进高效电化学氮还原"
+ },
+ "10.1016/j.fuel.2026.142460": {
+  "abstract": "",
+  "authors": [
+   "Mingrui Ma",
+   "Luyuan Wang",
+   "Xingyu Zhang",
+   "Zhiqiang Wang",
+   "Jianmei Wang",
+   "Arthur Ernest Koschany",
+   "Yongkai Wang",
+   "Qiyuan Liang"
+  ],
+  "brief_by": "glm-4-flash-250414",
+  "brief_from": "title",
+  "brief_v": 4,
+  "cross": false,
+  "date": "2026-11-30",
+  "doi": "10.1016/j.fuel.2026.142460",
+  "first_seen": "2026-12-01T00:05:39Z",
+  "id": "10.1016/j.fuel.2026.142460",
+  "kind": "journal",
+  "origin": "日常",
+  "score": 9,
+  "source": "Fuel",
+  "tier": "background",
+  "title": "Ammonia decomposition over Ru-Ni/CeO2-Al2O3 catalysts: Experimental and theoretical insights",
+  "top": false,
+  "topics": [
+   "nh3"
+  ],
+  "url": "https://doi.org/10.1016/j.fuel.2026.142460",
+  "via": "Crossref",
+  "watch": [],
+  "why": [
+   "Ammonia decomposition"
+  ],
+  "zh_method": "未交代供热方式",
+  "zh_obj": "氨分解制氢；涉及Ru/钌体系",
+  "zh_title": "在 Ru-Ni/CeO2-Al2O3 催化剂上氨分解：实验和理论见解"
  },
  "10.1016/j.ijhydene.2026.158417": {
   "ab_check_v": 2,
@@ -10982,6 +11247,53 @@
   "zh_obj": "电化学硝酸盐还原",
   "zh_title": "受生物启发的多金属接力催化剂用于高效硝酸盐还原及 Zn-NO3– 电池性能"
  },
+ "10.1021/acscatal.6c06389": {
+  "abstract": "Abstract Ammonia synthesis under mild conditions remains a major challenge in chemistry. Traditionally, d-block transition metals have played a central role in ammonia synthesis catalysts, where their partially filled d orbitals enable efficient electron donation and back-donation and facilitate the activation of N2 and H2. Here, we report a class of dual-site catalysts that are entirely free of d-block transition metals, consisting solely of an alkali/alkaline-earth metal hydride and a rare-earth metal nitride. Combined experimental studies and density functional theory calculations reveal a previously unidentified nitrogen-vacancy (NV)-hydride ion (H−) cooperative pathway for ammonia synthesis. Within this catalytic system, N2 is initially activated in a non-dissociative manner at the nitrogen vacancies in rare-earth metal nitride, followed by H−-assisted N2 dissociation at the hydride−nitride interface and subsequent hydrogenation of alkali or alkaline-earth metal imide intermediates to form NH3. This synergy affords, to the best of our knowledge, the highest activity reported to date among d-block transition-metal-free catalysts for ammonia synthesis, achieving an ammonia synthesis rate of 5100 μmol gcat−1 h−1 at 300 °C and 10 bar, more than twice that of benchmark Cs−Ru/MgO.",
+  "authors": [
+   "Ruili Li",
+   "Runze Wang",
+   "Yongcheng Jin",
+   "Hong Wen",
+   "Lin Liu",
+   "Ji Feng",
+   "Sheng Feng",
+   "Yeqin Guan",
+   "Qianru Wang",
+   "Wenbo Gao",
+   "Jianping Guo",
+   "Ping Chen"
+  ],
+  "brief_by": "glm-4.7-flash",
+  "brief_from": "abstract",
+  "brief_v": 4,
+  "cross": false,
+  "date": "2026-11-30",
+  "doi": "10.1021/acscatal.6c06389",
+  "first_seen": "2026-12-01T00:05:39Z",
+  "id": "10.1021/acscatal.6c06389",
+  "kind": "journal",
+  "origin": "日常",
+  "score": 40,
+  "source": "ACS Catalysis",
+  "tier": "direct",
+  "title": "d-Block Transition-Metal-Free Dual-Site Catalysts for Efficient Ammonia Synthesis via Synergy between Nitrogen Vacancies and Hydride Ions",
+  "top": true,
+  "topics": [
+   "nh3"
+  ],
+  "url": "https://doi.org/10.1021/acscatal.6c06389",
+  "via": "Crossref",
+  "watch": [
+   "Ping Chen"
+  ],
+  "why": [
+   "Ammonia Synthesis"
+  ],
+  "zh_brief": "研究报道了一类不含d区过渡金属的双位点催化剂，由碱/碱土金属氢化物和稀土金属氮化物组成。结合实验与密度泛函理论计算，揭示了氮空位与氢化物离子协同活化N2的机制。该体系在300 °C和10 bar下实现了5100 μmol gcat−1 h−1的氨合成速率，超过基准催化剂Cs−Ru/MgO的两倍。",
+  "zh_method": "未交代供热方式",
+  "zh_obj": "制氨路线未明确；涉及Ru/钌体系",
+  "zh_title": "d区过渡金属自由双位点催化剂：通过氮空位与氢化物离子的协同作用实现高效氨合成"
+ },
  "10.1021/acscatal.6c07178": {
   "abstract": "Abstract The development of high-efficiency NH3 synthesis catalysts under mild conditions is urgently required to alleviate the excessive energy consumption and carbon emissions in traditional Haber–Bosch processes. Although Ru-based catalysts show considerable potential, their catalytic activity is often severely constrained by hydrogen poisoning caused by strong H2 adsorption. Herein, we report the fabrication of a Ba/0.1Re–Ru/AC catalyst through the strategic integration of single-atom Re species into a conventional Ba/Ru/AC framework. Notably, the Ba/0.1Re–Ru/AC catalyst exhibits a high NH3 synthesis rate of 65.1 mmol g–1 h–1 at 400 °C and 1 MPa. Mechanistic investigations reveal that single-atom Re species function as a supplementary active site for H2 adsorption and activation. The incorporation of Re also facilitates H-spillover over the catalyst surface, which effectively alleviates the competitive adsorption between H2 and N2 on Ru sites and consequently mitigates hydrogen poisoning on Ru nanoclusters. Concurrently, the incorporation of single-atom Re modulates the defect density of the support and promotes the creation of additional strong Lewis basic sites. These structural changes induce a strong electronic metal–support interaction (EMSI) effect, which specifically tunes the electronic structure of the Ru nanoclusters. This synergistic interplay between single-atom Re sites and Ru nanoclusters establishes a compelling paradigm for the rational design of highly efficient NH3 synthesis catalysts.",
   "authors": [
@@ -11190,6 +11502,40 @@
   "zh_method": "未交代供热方式",
   "zh_obj": "材料制备/结构调控；涉及碳材料、原子层沉积",
   "zh_title": "通过层间受限的氧物种溢流实现高双过氧化物酶和过氧化氢酶活性的 Pd 单原子/纳米团簇纳米酶"
+ },
+ "10.1021/acsnano.6c19083": {
+  "abstract": "Abstract Rapid Joule heating (RJH) has emerged as a far-from-equilibrium synthesis and nanomanufacturing paradigm, and single-walled carbon nanotubes (SWCNTs) occupy a uniquely dual role within it. This Perspective examines RJH-enabled nanomanufacturing with SWCNTs as the central material platform, focusing on two complementary strategies. In catalytic RJH vapor–liquid–solid (VLS) growth, ultrafast heating suppresses catalyst coarsening and decouples product diameter from reaction temperature, enabling seconds-scale synthesis of diameter-controlled SWCNTs and other 1D nanomaterials. In confined RJH, pre-existing SWCNTs serve as 1D nanoreactors and thermal scaffolds, where ultrafast cooling kinetically traps subnanometer guest phases and modulates host–guest electronic interactions. We propose a unified kinetic framework that distinguishes heating-rate-dominated control over catalyst size and product diameter from cooling-rate-dominated control over phase selection and interfacial electronic structure, explaining why far-from-equilibrium conditions can improve structural precision. We also provide a quantitative benchmarking of RJH against conventional synthesis routes, highlighting its orders-of-magnitude lower energy consumption and its current limitations. Finally, we discuss the remaining challenges, including chirality-controlled and electronic-type- controlled SWCNT growth, and envision a future where Joule heating becomes a platform technology for on-demand, low-energy, and structure-exact 1D nanomanufacturing.",
+  "authors": [
+   "Sheng Zhu"
+  ],
+  "brief_by": "glm-4.7-flash",
+  "brief_from": "abstract",
+  "brief_v": 4,
+  "cross": false,
+  "date": "2026-11-30",
+  "doi": "10.1021/acsnano.6c19083",
+  "first_seen": "2026-12-01T00:05:39Z",
+  "id": "10.1021/acsnano.6c19083",
+  "kind": "journal",
+  "origin": "日常",
+  "score": 18,
+  "source": "ACS Nano",
+  "tier": "transferable",
+  "title": "Joule Heating Meets Single-Walled Carbon Nanotubes: An Emerging Paradigm for Ultrafast 1D Nanomanufacturing",
+  "top": false,
+  "topics": [
+   "joule"
+  ],
+  "url": "https://doi.org/10.1021/acsnano.6c19083",
+  "via": "Crossref",
+  "watch": [],
+  "why": [
+   "Joule Heat"
+  ],
+  "zh_brief": "综述了焦耳加热与单壁碳纳米管结合用于超快一维纳米制造的两种互补策略。在催化焦耳加热气液固生长中，超快加热抑制催化剂粗化并解耦产物直径与反应温度；在受限焦耳加热中，碳纳米管作为纳米反应器。该框架区分了加热速率对催化剂尺寸的控制与冷却速率对相选择的影响，并量化了其相比传统合成路线的能耗优势。",
+  "zh_method": "反应阶段焦耳/电阻供热",
+  "zh_obj": "材料制备/结构调控；涉及碳材料",
+  "zh_title": "焦耳加热与单壁碳纳米管：用于超快一维纳米制造的兴起范式"
  },
  "10.1021/acsomega.6c10112": {
   "abstract": "Abstract The building sector represents approximately 37% of global CO2 emissions. Therefore, there is a critical need to find alternative insulation materials for the building sector. Indeed, given the materials typically used for insulation, their manufacturing relies on industrial processes that are highly energy-intensive and consume nonrenewable resources. Biobased materials, such as cellulose low-density foams, have significant potential due to their high porosity, hygrometric transpiration, and thermal insulation. However, they remain highly sensitive to water and lack good fire behavior. This study therefore focuses on improving the properties of cellulose foams through an Al2O3 treatment obtained via atomic layer deposition (ALD) in a pilot-scale reactor. It has been demonstrated that this treatment functionalizes the surface of the fiber in the entire foam, imparts good hydrophobicity with a water contact angle (WCA) of 130° even two years after treatment, does not alter its hygroscopic properties, and provides fire protection. Fire reaction tests using a pyrolysis combustion flow calorimeter (PCFC) and cone calorimeter demonstrated the impact of ALD coating on fire ignition. Furthermore, alumina proved equally effective in limiting heat transfer and smoldering. Thus, just a few nanometers of an Al2O3 layer around the fibers in the foam could drastically improve the behavior of cellulose foams when exposed to water and fire, which is in high demand in the field of construction using biobased materials.",
@@ -14149,6 +14495,43 @@
   "zh_method": "未交代供热方式",
   "zh_obj": "氨相关分离/检测/资源系统（非制氨反应证据）"
  },
+ "10.3390/agronomy16232409": {
+  "abstract": "Nitrogen (N) management in irrigated spring malt barley must balance yield and malting quality. Field trials evaluated N rate and timing effects on yield, grain quality, N uptake, and nitrogen use efficiency (NUE) across four site-years in southern Idaho: Aberdeen in 2021, 2022, and 2023, and Kimberly in 2021. Experiments followed a randomized complete block design with four replications. Within each site-year, planting N was constant, tillering N rates varied, and one treatment split in-season N between tillering and booting. Treatment effects on yield were significant only at Kimberly 2021, whereas protein responded significantly in all site-years. At Kimberly, increasing total fertilizer N from 22 to 201 kg N ha−1, with 22 kg N ha−1 at planting and additional N at tillering, increased yield from 3.18 to 5.75 Mg ha−1 and protein from 10.70% to 15.20%. Higher N reduced kernel plumpness and starch in responsive site-years and increased lodging risk. Both NUE indices, calculated as grain yield per unit of fertilizer N applied or total available N, declined with increasing N supply. Booting N did not consistently improve yield. Thus, preplant soil N testing can guide fertilizer decisions to maintain yield and grain quality while avoiding unnecessary N inputs and potentially reducing N losses.",
+  "authors": [
+   "Marjanossadat Hosseini Fard",
+   "Jared A. Spackman",
+   "Olanrewaju E. Adeyemi",
+   "Albert Adjesiwor",
+   "Reed Findlay",
+   "Joseph Sagers"
+  ],
+  "brief_by": "glm-4-flash-250414",
+  "brief_from": "abstract",
+  "brief_v": 4,
+  "cross": false,
+  "date": "2026-11-28",
+  "doi": "10.3390/agronomy16232409",
+  "first_seen": "2026-12-01T00:05:39Z",
+  "id": "10.3390/agronomy16232409",
+  "kind": "journal",
+  "origin": "日常",
+  "score": 6,
+  "source": "Agronomy",
+  "tier": "background",
+  "title": "Optimizing Nitrogen Management in Malt Barley: Multi-Site, Multi-Year Field Evaluations of Yield, Grain Quality, and Nitrogen Use Efficiency",
+  "top": false,
+  "topics": [
+   "nh3"
+  ],
+  "url": "https://doi.org/10.3390/agronomy16232409",
+  "via": "Crossref",
+  "watch": [],
+  "why": [],
+  "zh_brief": "在爱达荷州南部四个地点-年份（Aberdeen 在 2021 年、2022 年和 2023 年，Kimberly 在 2021 年）进行的田间试验评估了氮率和时间对产量、谷物质量、氮吸收和氮利用效率（NUE）的影响。实验采用随机完全区组设计，四个重复。在每个地点-年份，播种氮是恒定的，分蘖氮率变化，一个处理在生长季将氮分为分蘖和抽穗。在 Kimberly 2021 年，处理对产量的影响是显著的，而蛋白质在所有地点-年份中都有显著响应。在 Kimberly，将总肥料氮从 22 增加到 201 kg N ha−1，其中播种时施用 22 kg N ha−1，并在分蘖时施用额外的氮，使产量从 3.18 增加到 5.75 Mg ha−1，蛋白质从 10.70% 增加到 15.20%。较高的氮减少了响应地点-年份的籽粒饱满度和淀粉，并增加了倒伏风险。随着氮供应的增加，两种 NUE 指数（按单位施用的肥",
+  "zh_method": "未交代供热方式",
+  "zh_obj": "氨相关分离/检测/资源系统（非制氨反应证据）",
+  "zh_title": "优化大麦中的氮管理：多地点、多年田间试验对产量、谷物质量和氮利用效率的评估"
+ },
  "10.3390/app162311618": {
   "abstract": "Driven by global net-zero goals, the integrated electricity–hydrogen–ammonia system provides a pathway for coordinating renewable energy utilization with green chemical production. To address dynamic mismatch and control heterogeneity between electrical and chemical units, this paper presents a coupled multi-energy model and a multi-timescale scheduling strategy. First, nonlinear electrolyzer conversion, part-load ammonia auxiliary consumption and equipment degradation costs are incorporated into the hydrogen–electricity hybrid storage model. Then, a two-stage optimization architecture is designed: day-ahead mixed-integer programming for unit commitment, and intra-day CNN-LSTM dynamic rolling optimization. Finally, grid-connected and off-grid tests using normalized public load and photovoltaic profiles examine the coordinated operation of the system. Results show that all four grid-connected cases meet the daily ammonia delivery requirement of 200 kg, with operating margins ranging from −491.84 to 859.68 CNY/day. The three four-hour off-grid cases maintain ammonia production without load shedding under the tested conditions. These findings provide an operational reference for integrating renewable energy with green ammonia synthesis.",
   "authors": [
@@ -15008,6 +15391,37 @@
   "zh_method": "电化学驱动，不等于床层焦耳热",
   "zh_obj": "电化学硝酸盐还原",
   "zh_title": "揭示M₂CO₂ MXene负载单原子催化剂硝酸盐电还原活性起源：结合DFT和机器学习研究"
+ },
+ "10.56042/ijpap.v64i11.34156": {
+  "abstract": "",
+  "authors": [],
+  "brief_by": "glm-4.7-flash",
+  "brief_from": "title",
+  "brief_v": 4,
+  "cross": false,
+  "date": "2026-11-30",
+  "doi": "10.56042/ijpap.v64i11.34156",
+  "first_seen": "2026-12-01T00:05:39Z",
+  "id": "10.56042/ijpap.v64i11.34156",
+  "kind": "journal",
+  "origin": "日常",
+  "score": 18,
+  "source": "INDIAN JOURNAL OF PURE AND APPLIED PHYSICS",
+  "tier": "transferable",
+  "title": "Numerical Investigation of Magnetised Sutterby Fluid Flow through a Porous Medium under Joule Heating and Chemical Reaction",
+  "top": false,
+  "topics": [
+   "joule"
+  ],
+  "url": "https://doi.org/10.56042/ijpap.v64i11.34156",
+  "via": "Crossref",
+  "watch": [],
+  "why": [
+   "Joule Heat"
+  ],
+  "zh_method": "反应阶段焦耳/电阻供热",
+  "zh_obj": "过程待核实",
+  "zh_title": "焦耳加热与化学反应下磁化Sutterby流体在多孔介质中的流动数值研究"
  },
  "10.56093/ijas.v79i10.2513": {
   "abstract": "A field experiment was conducted at Sher-e-Kashmir University of Agricultural Sciences and Technology of Kashmir, Shalimar Campus, Srinagar during 2004 and 2005 to study the leaf colour chart (LCC)-based nitrogen management for increasing N-use efficiency and reducing nitrate N leaching in transplanted rice under temperate conditions of Kashmir. The experiment comprised 8 N management practices; control, use of threshold values of LCC < 3 and LCC < 5 and use of recommended N rates [120 kg/ha applied in 3 splits (50% as basal, 25% at active tillering and 25% at panicle initiation)] were conducted in randomized block design with 3 replications. LCC < 5 (180 kg N/ha applied in 6 splits) recorded significantly higher grain yields (6.61 and 6.70 tonnes/ha, respectively in 2004 and 2005) but remained at par with application each of 20 kg N/ha at same LCC level (5.96 and 6.03 tonnes/ha, respectively in 2004 and 2005) without basal dose of nitrogen application (total of 100 kg N/ha), as compared to recommended dose of 120 kg N (4.86 and 4.81 tonnes/ha) and LCC < 3 (60 and 90 kg N/ha). The LCC < 3 (60 and 90 kg N/ha applied in 2 and 3 splits, respectively) was statistically at par with recommended dose of 120 kg N/ha in respect of yield and yield attributes. The nitrogen-use efficiency and apparent recovery were significantly higher with LCC-based N management than the recommended N management. Further higher agronomic efficiency (29.4 and 32.7 kg grain/kg N applied), apparent N recovery (52 and 57% respectively in 2004 and 2005) and returns/rupee investment in account of applied N (19.2 and 19.3/Re in the respective years) were recorded with LCC < 5, where 20 kg N/ha was applied in 5 equal splits without basal application. Thus LCC threshed value < 5 (100 kg N/ha) helped avoid over application of N to rice.",
