@@ -1,0 +1,138 @@
+{
+ "10.1016/j.cclet.2026.113743": {
+  "ab_check_v": 2,
+  "ab_result": "retry",
+  "ab_source_checked_at": {
+   "Europe PMC": "2026-12-01"
+  },
+  "ab_sources_checked": [
+   "Europe PMC"
+  ],
+  "ab_try": "2026-12-01",
+  "abstract": "",
+  "authors": [
+   "Wenzhao Dou",
+   "Yandi He",
+   "Ziqian Gao",
+   "Jingwei Huang",
+   "Lei Wang",
+   "Shiyou Li",
+   "Qizhao Wang"
+  ],
+  "brief_by": "glm-4-flash-250414",
+  "brief_from": "title",
+  "brief_v": 4,
+  "cross": false,
+  "date": "2026-12",
+  "doi": "10.1016/j.cclet.2026.113743",
+  "first_seen": "2026-12-01T11:45:08Z",
+  "id": "10.1016/j.cclet.2026.113743",
+  "kind": "journal",
+  "origin": "日常",
+  "score": 9,
+  "source": "Chinese Chemical Letters",
+  "tier": "background",
+  "title": "Cu-based oxide electrocatalysts for nitrate-to-ammonia conversion: Dynamic reconstruction, structural engineering and photoelectrochemical coupling",
+  "top": false,
+  "topics": [
+   "nh3"
+  ],
+  "url": "https://doi.org/10.1016/j.cclet.2026.113743",
+  "via": "Crossref",
+  "watch": [],
+  "why": [
+   "nitrate-to-ammonia"
+  ],
+  "zh_method": "电化学驱动，不等于床层焦耳热",
+  "zh_obj": "电化学硝酸盐还原",
+  "zh_title": "基于Cu的氧化物电催化剂用于硝酸盐到氨的转化：动态重构、结构工程和光电化学耦合"
+ },
+ "10.1016/j.fuel.2026.142508": {
+  "abstract": "Catalyst geometry strongly influences transport and reaction in ammonia decomposition reactors, but its relative performance can change upon reactor scale-up. A multiscale computational fluid dynamics (CFD) framework was therefore employed to investigate catalyst geometry effects from particle resolved to reactor scales. Unlike conventional porous medium approaches, the present model explicitly resolves catalyst packing structures generated using Blender based rigid body packing simulations. Kinetic parameters of the Temkin–Pyzhev ammonia decomposition model were estimated from experimental data using a one-dimensional (1D) gPROMS model and implemented into ANSYS Fluent through a user defined function (UDF). The particle resolved CFD results were subsequently extended to two scale-up reactor models using catalyst geometry dependent parameters to evaluate the effects of catalyst shape on ammonia decomposition performance.,Particle resolved CFD simulations showed that the sphere catalyst achieved the highest ammonia conversion of approximately 86%, whereas the 7-hole and 1-hole catalysts exhibited lower conversions of approximately 75% and 66%, respectively, despite their larger surface to volume ratios. In contrast, the scale-up simulations showed that the 7-hole catalyst achieved the highest conversion of 48.47% in the double-tube reactor, where enhanced reactor level heat transfer enabled more effective utilization of its enlarged reaction surface. This reversal demonstrates that the relative performance of different catalyst geometries can change upon scale-up as the contribution of reactor-scale heat transfer becomes increasingly important. These findings highlight that catalyst performance is governed by the coupling between reaction surface area and its thermal and hydrodynamic accessibility, emphasizing the need to consider catalyst geometry and reactor configuration together.",
+  "authors": [
+   "Wansik Yu",
+   "Byeonggyu Jeon",
+   "Woosol Jeon",
+   "Kee Young Koo",
+   "Unho Jung",
+   "Yongha Park",
+   "Shin Hyuk Kim"
+  ],
+  "brief_by": "glm-4.7-flash",
+  "brief_from": "abstract",
+  "brief_v": 4,
+  "cross": false,
+  "date": "2026-12-01",
+  "doi": "10.1016/j.fuel.2026.142508",
+  "first_seen": "2026-10-28T22:02:07Z",
+  "id": "10.1016/j.fuel.2026.142508",
+  "kind": "journal",
+  "origin": "回填",
+  "preprint": {
+   "id": "10.2139/ssrn.7506406",
+   "source": "SSRN",
+   "url": "https://doi.org/10.2139/ssrn.7506406"
+  },
+  "published_seen": "2026-12-01T11:45:08Z",
+  "score": 9,
+  "source": "Fuel",
+  "tier": "background",
+  "title": "Multiscale CFD Investigation of Scale Dependent Catalyst Geometry Performance in Externally Heated Ammonia Decomposition Reactors",
+  "top": false,
+  "topics": [
+   "nh3"
+  ],
+  "url": "https://doi.org/10.1016/j.fuel.2026.142508",
+  "via": "Crossref",
+  "watch": [],
+  "why": [
+   "Ammonia Decomposition"
+  ],
+  "zh_brief": "采用多尺度计算流体力学框架从颗粒分辨到反应器尺度调查催化剂几何形状的影响。模型显式解析了基于 Blender 的刚体堆积模拟生成的催化剂堆积结构。将 Temkin-Pyzhev 氨分解模型的动力学参数从一维 gPROMS 模型估计并实现到 ANSYS Fluent 中。颗粒分辨 CFD 结果显示球体催化剂氨转化率最高（约 86%），而 7 孔和 1 孔催化剂转化率较低（约 75% 和 66%）。然而，放大模拟显示 7 孔催化剂在双管反应器中转化率最高（48.47%），这表明反应器尺度热传递的增强使其扩大反应表面的利用更有效。",
+  "zh_method": "未交代供热方式",
+  "zh_obj": "氨分解制氢",
+  "zh_title": "外加热氨分解反应器中尺度依赖催化剂几何形状性能的多尺度 CFD 研究"
+ },
+ "10.1021/acs.langmuir.6c04555": {
+  "abstract": "Abstract Metal-free carbon nitride (CN) intrinsically suffers from electron localization arising from pz orbital overlap, resulting in inefficient charge separation and sluggish photocatalytic nitrate reduction kinetics. Herein, an intramolecular ternary homojunction is rationally engineered through the in situ thermal copolymerization of 2-aminopyridine, nicotinic acid, and urea. The resulting architecture integrates pristine heptazine-based unique carbon nitride (UCN), pyridine-functionalized UCN, and niacin-incorporated UCN into a compact multicomponent system. The synergistic coupling of edge functionalization and the ternary homojunction effectively delocalizes electrons, regulates the local electronic structure, and promotes multistep directional charge migration, thereby substantially accelerating charge separation and interfacial reaction kinetics. Consequently, the optimized A/NUCN-25 with high crystallinity achieves an NH3 production rate of 0.56 mmol gcat–1 h–1, with an NH3 selectivity as high as 98% and an apparent quantum efficiency of 8.56% at 420 nm. Notably, the catalyst maintains good activity under unconcentrated natural sunlight, demonstrating the practical applicability of this strategy. This work demonstrates an effective molecular engineering strategy to overcome electron localization in carbon nitride, providing a promising platform for efficient solar-driven nitrate-to-ammonia conversion.",
+  "authors": [
+   "Yiyang Chen",
+   "Yuxiang Zhu",
+   "Yuanzheng Zhang",
+   "Xiang Zhong",
+   "Qian Li",
+   "Qiufan Sun",
+   "Yibo Du",
+   "Sai Xu",
+   "Jianfeng Yao"
+  ],
+  "brief_by": "glm-4-flash-250414",
+  "brief_from": "abstract",
+  "brief_v": 4,
+  "cross": false,
+  "date": "2026-12-01",
+  "doi": "10.1021/acs.langmuir.6c04555",
+  "first_seen": "2026-12-01T11:45:08Z",
+  "id": "10.1021/acs.langmuir.6c04555",
+  "kind": "journal",
+  "origin": "日常",
+  "score": 9,
+  "source": "Langmuir",
+  "tier": "background",
+  "title": "Engineering an Intramolecular Ternary Carbon Nitride Homojunction for Solar-Driven Nitrate-to-Ammonia Conversion",
+  "top": false,
+  "topics": [
+   "nh3"
+  ],
+  "url": "https://doi.org/10.1021/acs.langmuir.6c04555",
+  "via": "Crossref",
+  "watch": [],
+  "why": [
+   "NH3 production"
+  ],
+  "zh_brief": "研究对象为无金属碳氮化合物CN，通过2-氨基吡啶、烟酸和尿素的原位热共聚合合理设计分子内三元同质结。所得结构集原始七嗪基独特碳氮化合物UCN、吡啶官能化的UCN和烟酸结合的UCN集成到一个紧凑的多组分系统中。边缘官能化和三元同质结的协同耦合有效离域电子，调节局部电子结构，促进多步定向电荷迁移，从而显著加速电荷分离和界面反应动力学。优化的A/NUCN-25具有高结晶度，在420 nm下实现0.56 mmol gcat–1 h–1的氨生产速率，氨选择性高达98%，表观量子效率为8.56%。该催化剂在非浓缩自然阳光下保持良好活性，展示了该策略的实际适用性。",
+  "zh_method": "光驱动",
+  "zh_obj": "光催化硝酸盐转化",
+  "zh_title": "设计分子内三元碳氮同质结用于太阳能驱动硝酸盐到氨转化"
+ }
+}

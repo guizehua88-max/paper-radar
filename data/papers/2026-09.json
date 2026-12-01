@@ -11809,46 +11809,6 @@
   "zh_obj": "光催化固氮；涉及Fe/铁体系",
   "zh_title": "FeVO4 上协同 V4+/V5+ 氧空位与 Fe 位点解耦 N2 活化与 H2O 解离实现高效光催化合成氨"
  },
- "10.2139/ssrn.7506406": {
-  "abstract": "Catalyst geometry strongly influences transport and reaction in ammonia decomposition reactors, but its relative performance can change upon reactor scale-up. A multiscale computational fluid dynamics (CFD) framework was therefore employed to investigate catalyst geometry effects from particle resolved to reactor scales. Unlike conventional porous medium approaches, the present model explicitly resolves catalyst packing structures generated using Blender based rigid body packing simulations. Kinetic parameters of the Temkin–Pyzhev ammonia decomposition model were estimated from experimental data using a one-dimensional (1D) gPROMS model and implemented into ANSYS Fluent through a user defined function (UDF). The particle resolved CFD results were subsequently extended to two scale-up reactor models using catalyst geometry dependent parameters to evaluate the effects of catalyst shape on ammonia decomposition performance.,Particle resolved CFD simulations showed that the sphere catalyst achieved the highest ammonia conversion of approximately 86%, whereas the 7-hole and 1-hole catalysts exhibited lower conversions of approximately 75% and 66%, respectively, despite their larger surface to volume ratios. In contrast, the scale-up simulations showed that the 7-hole catalyst achieved the highest conversion of 48.47% in the double-tube reactor, where enhanced reactor level heat transfer enabled more effective utilization of its enlarged reaction surface. This reversal demonstrates that the relative performance of different catalyst geometries can change upon scale-up as the contribution of reactor-scale heat transfer becomes increasingly important. These findings highlight that catalyst performance is governed by the coupling between reaction surface area and its thermal and hydrodynamic accessibility, emphasizing the need to consider catalyst geometry and reactor configuration together.",
-  "authors": [
-   "Wansik Yu",
-   "Byeonggyu Jeon",
-   "Woosol Jeon",
-   "Kee Young Koo",
-   "Unho Jung",
-   "Yongha Park",
-   "Shin Hyuk Kim"
-  ],
-  "brief_by": "glm-4.7-flash",
-  "brief_from": "abstract",
-  "brief_v": 4,
-  "cross": false,
-  "date": "2026-09-22",
-  "doi": "10.2139/ssrn.7506406",
-  "first_seen": "2026-10-28T22:02:07Z",
-  "id": "10.2139/ssrn.7506406",
-  "kind": "preprint",
-  "origin": "回填",
-  "score": 9,
-  "source": "SSRN",
-  "tier": "background",
-  "title": "Multiscale CFD Investigation of Scale Dependent Catalyst Geometry Performance in Externally Heated Ammonia Decomposition Reactors",
-  "top": false,
-  "topics": [
-   "nh3"
-  ],
-  "url": "https://doi.org/10.2139/ssrn.7506406",
-  "via": "Crossref",
-  "watch": [],
-  "why": [
-   "Ammonia Decomposition"
-  ],
-  "zh_brief": "采用多尺度计算流体力学框架从颗粒分辨到反应器尺度调查催化剂几何形状的影响。模型显式解析了基于 Blender 的刚体堆积模拟生成的催化剂堆积结构。将 Temkin-Pyzhev 氨分解模型的动力学参数从一维 gPROMS 模型估计并实现到 ANSYS Fluent 中。颗粒分辨 CFD 结果显示球体催化剂氨转化率最高（约 86%），而 7 孔和 1 孔催化剂转化率较低（约 75% 和 66%）。然而，放大模拟显示 7 孔催化剂在双管反应器中转化率最高（48.47%），这表明反应器尺度热传递的增强使其扩大反应表面的利用更有效。",
-  "zh_method": "未交代供热方式",
-  "zh_obj": "氨分解制氢",
-  "zh_title": "外加热氨分解反应器中尺度依赖催化剂几何形状性能的多尺度 CFD 研究"
- },
  "10.2339/politeknik.1820252": {
   "abstract": "Ammonia has become a strategic compound for sustainable energy systems due to its carbon-free structure, high hydrogen density and compatibility with existing infrastructures. In this study, the technical and economic feasibility of green ammonia production based on the electrochemical Haber-Bosch (eHB) process is analysed in detail. Modelling results show that reactor pressure and electrolyser efficiency have decisive effects on the levelized cost of ammonia (LCOA) and operating expenses (OPEX). Under pressures above 9 MPa, the conversion efficiency and the residence time in the reactor decreases, decreasing the conversion efficiency but resulting in a smaller reactor volume, thus reducing reactor costs. Especially at electricity prices as low as 30 USD/MWh, LCOA has been observed to be competitive with conventional methods at scales above 25 tonnes/day. Furthermore, increases in capacity factor and production scale improve economic performance by spreading capital and fixed operating costs over a larger production volume The results demonstrate that high-pressure eHB systems supported by renewable sources offer an industrially viable and competitive option for decentralised green ammonia production across various sectors, from the fertiliser industry to hydrogen carrier applications.",
   "authors": [
