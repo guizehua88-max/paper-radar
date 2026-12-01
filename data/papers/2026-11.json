@@ -2949,6 +2949,19 @@
   "zh_title": "磷烯路易斯酸位点氢气泡工程用于高效氮还原"
  },
  "10.1007/s10800-026-02631-y": {
+  "ab_check_v": 2,
+  "ab_result": "retry",
+  "ab_source_checked_at": {
+   "Crossref": "2026-12-01",
+   "Europe PMC": "2026-12-01",
+   "OpenAlex": "2026-12-01"
+  },
+  "ab_sources_checked": [
+   "Crossref",
+   "Europe PMC",
+   "OpenAlex"
+  ],
+  "ab_try": "2026-12-01",
   "abstract": "",
   "authors": [
    "Amaya Giraudier",
@@ -3145,7 +3158,7 @@
   "ab_source_checked_at": {
    "Crossref": "2026-11-16",
    "Europe PMC": "2026-11-29",
-   "OpenAlex": "2026-11-29",
+   "OpenAlex": "2026-12-01",
    "Semantic Scholar": "2026-11-26"
   },
   "ab_sources_checked": [
@@ -3154,7 +3167,7 @@
    "OpenAlex",
    "Semantic Scholar"
   ],
-  "ab_try": "2026-11-29",
+  "ab_try": "2026-12-01",
   "abstract": "",
   "authors": [
    "Jianlin Liang",
@@ -3200,6 +3213,19 @@
   "zh_title": "受限插层与非平衡焦耳加热转化协同构建用于锂存储的 SiOx@C 复合材料"
  },
  "10.1007/s11581-026-07669-8": {
+  "ab_check_v": 2,
+  "ab_result": "retry",
+  "ab_source_checked_at": {
+   "Crossref": "2026-12-01",
+   "Europe PMC": "2026-12-01",
+   "OpenAlex": "2026-12-01"
+  },
+  "ab_sources_checked": [
+   "Crossref",
+   "Europe PMC",
+   "OpenAlex"
+  ],
+  "ab_try": "2026-12-01",
   "abstract": "",
   "authors": [
    "Yuxing Zhang",
@@ -3422,6 +3448,19 @@
   "zh_title": "用于硝酸盐到氨转化的尖晶石氧化物基电催化剂：催化剂设计与动态表面重构"
  },
  "10.1007/s13738-026-03724-3": {
+  "ab_check_v": 2,
+  "ab_result": "retry",
+  "ab_source_checked_at": {
+   "Crossref": "2026-12-01",
+   "Europe PMC": "2026-12-01",
+   "OpenAlex": "2026-12-01"
+  },
+  "ab_sources_checked": [
+   "Crossref",
+   "Europe PMC",
+   "OpenAlex"
+  ],
+  "ab_try": "2026-12-01",
   "abstract": "",
   "authors": [
    "Andi Agrah Arundana Djabba",
@@ -3607,7 +3646,7 @@
   "ab_result": "partial",
   "ab_source_checked_at": {
    "Europe PMC": "2026-11-29",
-   "OpenAlex": "2026-11-29",
+   "OpenAlex": "2026-12-01",
    "Semantic Scholar": "2026-11-26"
   },
   "ab_sources_checked": [
@@ -3615,7 +3654,7 @@
    "OpenAlex",
    "Semantic Scholar"
   ],
-  "ab_try": "2026-11-29",
+  "ab_try": "2026-12-01",
   "abstract": "",
   "authors": [
    "Yiteng Zheng",
@@ -3652,6 +3691,263 @@
   "zh_method": "未交代供热方式",
   "zh_obj": "制氨路线未明确",
   "zh_title": "氨合成中的过渡金属氮化物：结构、表征与催化行为"
+ },
+ "10.1016/j.apcatb.2026.126943": {
+  "ab_check_v": 2,
+  "ab_result": "found",
+  "ab_source_checked_at": {
+   "OpenAlex": "2026-12-01"
+  },
+  "ab_sources_checked": [
+   "OpenAlex"
+  ],
+  "ab_try": "2026-12-01",
+  "abstract": "Electrochemical ammonia synthesis in solid oxide cells (SOCs) is a promising process, but its practical application is limited by the low ammonia production rate and insufficient efficiency. While electrolyte is known to affect performance, its precise role in modulating the catalytic reaction remains unclear. Here, we demonstrate that a proton/oxygen dual-ion conducting electrolyte-composed of BaZr 0.7 Ce 0.2 Y 0.1 O 3-δ (BZCY) and Sm 0.2 Ce 0.8 O 2-δ (SDC)-can profoundly enhance the catalytic activity of the ammonia synthesis at the SOC cathode. The composite electrolyte exhibits an ionic transport number of 92% at 550 °C, with contributions of 52% from proton conduction and 40% from oxygen-ion conduction. The unique electrolyte properties create a proton-rich surface region and favorable oxygen-mediated during steam electrolysis, which accelerates the hydrogenation of nitrogen species. As a result, the SOC integrated with this dual-ion electrolyte achieves an order-of-magnitude increase in ammonia formation rate and a sixfold improvement in Faradaic efficiency over pure BZCY-based SOCs. This study demonstrates that rational electrolyte design is a powerful strategy for engineering the catalytic microenvironment, thereby enabling highly efficient ammonia synthesis.",
+  "abstract_source": "OpenAlex",
+  "authors": [
+   "Yun Xie",
+   "Xueyu Hu",
+   "Nai Shi",
+   "Zhongtao Ma",
+   "Bowen Li",
+   "Sandrine Ricote",
+   "Zongping Shao",
+   "Ming Chen"
+  ],
+  "brief_by": "glm-4.7-flash",
+  "brief_from": "abstract",
+  "brief_v": 4,
+  "cross": false,
+  "date": "2026-11",
+  "doi": "10.1016/j.apcatb.2026.126943",
+  "first_seen": "2026-12-01T00:08:12Z",
+  "id": "10.1016/j.apcatb.2026.126943",
+  "kind": "journal",
+  "origin": "回填",
+  "score": 9,
+  "source": "Applied Catalysis B: Environment and Energy",
+  "tier": "background",
+  "title": "Enhanced electrochemical ammonia synthesis enabled by an intermediate-temperature dual-ion conducting electrolyte",
+  "top": false,
+  "topics": [
+   "nh3"
+  ],
+  "url": "https://doi.org/10.1016/j.apcatb.2026.126943",
+  "via": "Crossref",
+  "watch": [],
+  "why": [
+   "ammonia synthesis"
+  ],
+  "zh_brief": "研究利用 BaZr0.7Ce0.2Y0.1O3-δ 和 Sm0.2Ce0.8O2-δ 组成的质子/氧双离子导体电解质，显著增强了固体氧化物电池阴极的催化活性。该复合电解质在 550 °C 下离子传输数为 92%，其中质子传导占 52%，氧离子传导占 40%。这种独特的电解质性质加速了氮物种的氢化，使氨生成速率提高了一个数量级，法拉第效率提高了六倍。",
+  "zh_method": "电化学驱动，不等于床层焦耳热",
+  "zh_obj": "制氨路线未明确",
+  "zh_title": "中间温双离子导体电解质增强的电化学氨合成"
+ },
+ "10.1016/j.apcatb.2026.126962": {
+  "ab_check_v": 2,
+  "ab_result": "retry",
+  "ab_source_checked_at": {
+   "Crossref": "2026-12-01",
+   "Europe PMC": "2026-12-01",
+   "OpenAlex": "2026-12-01"
+  },
+  "ab_sources_checked": [
+   "Crossref",
+   "Europe PMC",
+   "OpenAlex"
+  ],
+  "ab_try": "2026-12-01",
+  "abstract": "",
+  "authors": [
+   "Sucen Liang",
+   "Thanh Son Bui",
+   "Zhipeng Ma",
+   "Chen Han",
+   "Shujie Zhou",
+   "Richard F. Webster",
+   "Yihao Shan",
+   "Jiarong Liu",
+   "Qingran Zhang",
+   "Xunyu Lu",
+   "Emma Lovell"
+  ],
+  "brief_by": "glm-4-flash-250414",
+  "brief_from": "title",
+  "brief_v": 4,
+  "cross": false,
+  "date": "2026-11",
+  "doi": "10.1016/j.apcatb.2026.126962",
+  "first_seen": "2026-12-01T00:08:12Z",
+  "id": "10.1016/j.apcatb.2026.126962",
+  "kind": "journal",
+  "origin": "回填",
+  "score": 9,
+  "source": "Applied Catalysis B: Environment and Energy",
+  "tier": "background",
+  "title": "Asymmetric coordination in Mo single-atom catalysts drives selective electrochemical nitrate reduction to ammonia",
+  "top": false,
+  "topics": [
+   "nh3"
+  ],
+  "url": "https://doi.org/10.1016/j.apcatb.2026.126962",
+  "via": "Crossref",
+  "watch": [],
+  "why": [
+   "nitrate reduction"
+  ],
+  "zh_method": "电化学驱动，不等于床层焦耳热",
+  "zh_obj": "电化学硝酸盐还原",
+  "zh_title": "Mo 单原子催化剂中的非对称配位驱动选择性电化学硝酸盐还原为氨"
+ },
+ "10.1016/j.apcatb.2026.126976": {
+  "ab_check_v": 2,
+  "ab_result": "retry",
+  "ab_source_checked_at": {
+   "Crossref": "2026-12-01",
+   "Europe PMC": "2026-12-01",
+   "OpenAlex": "2026-12-01"
+  },
+  "ab_sources_checked": [
+   "Crossref",
+   "Europe PMC",
+   "OpenAlex"
+  ],
+  "ab_try": "2026-12-01",
+  "abstract": "",
+  "authors": [
+   "Rayoon Woo",
+   "Jae Hyung Kim",
+   "Sun Hyung Kim",
+   "Youn-Sang Bae",
+   "Joonhee Kang",
+   "Kyungho Lee",
+   "Hyung Chul Yoon"
+  ],
+  "brief_by": "glm-4.7-flash",
+  "brief_from": "title",
+  "brief_v": 4,
+  "cross": false,
+  "date": "2026-11",
+  "doi": "10.1016/j.apcatb.2026.126976",
+  "first_seen": "2026-12-01T00:08:12Z",
+  "id": "10.1016/j.apcatb.2026.126976",
+  "kind": "journal",
+  "origin": "回填",
+  "score": 28,
+  "source": "Applied Catalysis B: Environment and Energy",
+  "tier": "direct",
+  "title": "Atomic-scale Al doping to suppress Ru volatilization and break the volcanic activity barrier in ammonia synthesis catalysts",
+  "top": false,
+  "topics": [
+   "nh3"
+  ],
+  "url": "https://doi.org/10.1016/j.apcatb.2026.126976",
+  "via": "Crossref",
+  "watch": [],
+  "why": [
+   "ammonia synthesis"
+  ],
+  "zh_method": "未交代供热方式",
+  "zh_obj": "制氨路线未明确；涉及Ru/钌体系",
+  "zh_title": "原子尺度 Al 掺杂以抑制 Ru 挥发并打破氨合成催化剂的火山活性屏障"
+ },
+ "10.1016/j.apcatb.2026.126985": {
+  "abstract": "Electrocatalytic nitrate reduction (eNO3RR) offers a sustainable, carbon-neutral route to ammonia (NH3) synthesis. However, its practical deployment is severely hampered by the kinetic mismatch between nitrate deoxygenation and intermediate hydrogenation, exacerbated by competing hydrogen evolution (HER). Here, we report a heterometallic interfacial engineering strategy to synchronize these tandem kinetics using a dynamically reconstructed Ni/Cu oxide nanoarray (h-Ni-Cu1-2O/CF). Comprehensive in situ spectroscopy and theoretical simulations reveal that the precatalyst undergoes structural reconstruction to in situ exsolve metallic Ni nanodomains anchored by highly stable Ni-O-Cu coordination motifs under working conditions. This unique bifunctional interface fundamentally stabilizes active Cuδ+ sites for accelerated initial deoxygenation, while the electronically modulated Ni sites act as an optimal ”hydrogen pump”. This configuration efficiently channels active hydrogen (*H) to the nitrogenous intermediates, eradicating the NO2- hydrogenation bottleneck and silencing the HER. Consequently, the catalyst achieves a near-unity Faradaic efficiency of 98.6% and sustains unprecedented performance at an aggressive industrial-level current density of 3000 mA cm-2 (NH3 production rate: 12.1 mmol h-1 cm-2). Furthermore, integrated into a continuous-flow system, macroscopic quantities (>5 g) of high-purity solid (NH4)2SO4 were successfully recovered. This work establishes a versatile interfacial design principle for coordinating proton-coupled multi-electron tandem electrocatalysis.",
+  "authors": [
+   "Dongmei lv",
+   "Yu Fu",
+   "Zihui Xu",
+   "Chi Guan",
+   "Di Shen",
+   "Zhelin Mao",
+   "Xinyi Long",
+   "Xiaolei Wang",
+   "Zhiyu Ren",
+   "Zhimin Chen",
+   "Shichao Du"
+  ],
+  "brief_by": "glm-4-flash-250414",
+  "brief_from": "abstract",
+  "brief_v": 4,
+  "cross": false,
+  "date": "2026-11",
+  "doi": "10.1016/j.apcatb.2026.126985",
+  "first_seen": "2026-10-28T22:02:07Z",
+  "id": "10.1016/j.apcatb.2026.126985",
+  "kind": "journal",
+  "origin": "回填",
+  "preprint": {
+   "id": "10.2139/ssrn.6386949",
+   "source": "SSRN",
+   "url": "https://doi.org/10.2139/ssrn.6386949"
+  },
+  "published_seen": "2026-12-01T00:08:12Z",
+  "score": 9,
+  "source": "Applied Catalysis B: Environment and Energy",
+  "tier": "background",
+  "title": "Orchestrating Deoxygenation and Hydrogenation via Oxygen-Bridged Heterometallic Coordination for Scalable Ammonia Synthesis",
+  "top": false,
+  "topics": [
+   "nh3"
+  ],
+  "url": "https://doi.org/10.1016/j.apcatb.2026.126985",
+  "via": "Crossref",
+  "watch": [],
+  "why": [
+   "Ammonia Synthesis"
+  ],
+  "zh_brief": "电催化硝酸盐还原 (eNO3RR) 提供了一种可持续的、碳中性的氨 (NH3) 合成路线。然而，硝酸盐去氧和中间体加氢之间的动力学不匹配严重阻碍了其实际应用，竞争性的析氢反应 (HER) 加剧了这一问题。本研究报道了一种杂金属界面工程策略，使用动态重构的 Ni/Cu 氧化物纳米阵列 (h-Ni-Cu1-2O/CF) 同步这些串联动力学。综合的原位光谱和理论模拟表明，在工作条件下，前催化剂经历结构重构以原位析出锚定在高稳定性 Ni-O-Cu 配位基序上的金属 Ni 纳米域。这种独特的双功能界面从根本上稳定了活性 Cuδ+ 位点以加速初始去氧，而电子调节的 Ni 位点充当最佳的“氢泵”。这种配置有效地将活性氢 (*H) 通道到含氮中间体，消除了 NO2- 加氢瓶颈并抑制了 HER。因此，催化剂实现了 98.6% 的法拉第效率，并在 3000 mA cm-2 的激进工业级电流密度下持续表现出前所",
+  "zh_method": "电化学驱动，不等于床层焦耳热",
+  "zh_obj": "电化学硝酸盐还原",
+  "zh_title": "通过氧桥杂金属配位协调去氧和加氢以实现可扩展的氨合成"
+ },
+ "10.1016/j.apcatb.2026.126988": {
+  "abstract": "Ammonia (NH3) is emerging as a promising carbon-free energy carrier, but its practical application is hindered by the lack of efficient and cost-effective catalysts for both its synthesis and utilization. Herein, a bifunctional catalytic system based on Co3Mo3N (CMN) is developed for both direct-ammonia protonic ceramic fuel cells and protonic ceramic electrochemical ammonia synthesis. CMN exhibits strong NH3 adsorption and cracking capability, lowering the temperature required for near-complete NH3 conversion to about 550 °C. When employed as an anode catalytic layer of direct-ammonia protonic ceramic fuel cells, it enables a peak power density of 728 mW cm-2 at 650 °C and stable operation for 165 h. As a CMN-based composite cathode for electrochemical ammonia synthesis, it enhances N2 adsorption and delivers an NH3 production rate of 1.34×10-8 mol s-1 cm-2 at 550 °C and 0.4 V. Density functional theory calculations reveal that CMN facilitates N2 adsorption/activation and shifts the rate-limiting step from the energetically demanding initial hydrogenation on Ni to a later step with a lower barrier. This work demonstrates a CMN-based non-noble-metal catalytic strategy for coupling electrochemical ammonia synthesis with direct ammonia power generation, thereby enabling a closed-loop ammonia energy cycle in protonic ceramic devices.",
+  "authors": [
+   "Jingfan Zhou",
+   "Ming Xiao",
+   "Zuoqing Liu",
+   "Xintong Li",
+   "Guangming Yang",
+   "Ran Ran",
+   "Wei Zhou",
+   "Thamraa Alshahrani",
+   "Zongping Shao"
+  ],
+  "brief_by": "glm-4-flash-250414",
+  "brief_from": "abstract",
+  "brief_v": 4,
+  "cross": false,
+  "date": "2026-11",
+  "doi": "10.1016/j.apcatb.2026.126988",
+  "first_seen": "2026-10-28T22:02:07Z",
+  "id": "10.1016/j.apcatb.2026.126988",
+  "kind": "journal",
+  "origin": "回填",
+  "preprint": {
+   "id": "10.2139/ssrn.6560242",
+   "source": "SSRN",
+   "url": "https://doi.org/10.2139/ssrn.6560242"
+  },
+  "published_seen": "2026-12-01T00:08:12Z",
+  "score": 9,
+  "source": "Applied Catalysis B: Environment and Energy",
+  "tier": "background",
+  "title": "A Bifunctional Catalyst for Protonic Ceramic Electrochemical Cells: Enabling Closed-Loop Ammonia Synthesis and Direct Ammonia Power Generation",
+  "top": false,
+  "topics": [
+   "nh3"
+  ],
+  "url": "https://doi.org/10.1016/j.apcatb.2026.126988",
+  "via": "Crossref",
+  "watch": [],
+  "why": [
+   "Ammonia Synthesis"
+  ],
+  "zh_brief": "开发基于 Co3Mo3N (CMN) 的双功能催化体系用于直接氨质子陶瓷燃料电池和质子陶瓷电化学氨合成。CMN 表现出强的 NH3 吸附和裂解能力，将接近完全 NH3 转化的温度降低到约 550 °C。作为直接氨质子陶瓷燃料电池的阳极催化层，它实现了 728 mW cm-2 的峰值功率密度和 165 h 的稳定运行。作为基于 CMN 的复合阴极用于电化学氨合成，它增强了 N2 吸附，在 550 °C 和 0.4 V 下提供 1.34×10-8 mol s-1 cm-2 的 NH3 产率。密度泛函理论计算表明 CMN 促进 N2 吸附/活化和将限速步骤从 Ni 上能量要求高的初始加氢步骤转移到具有较低能垒的后续步骤。这项工作展示了基于 CMN 的非贵金属催化策略，将电化学氨合成与直接氨发电相结合，从而在质子陶瓷器件中实现闭环氨能循环。",
+  "zh_method": "电化学驱动，不等于床层焦耳热",
+  "zh_obj": "电化学氮还原",
+  "zh_title": "一种双功能催化剂用于质子陶瓷电化学电池：实现闭环氨合成和直接氨发电"
  },
  "10.1016/j.apcatb.2026.127729": {
   "ab_check_v": 2,
@@ -4095,11 +4391,11 @@
  },
  "10.1016/j.apcatb.2026.127841": {
   "ab_check_v": 2,
-  "ab_result": "not_found",
+  "ab_result": "retry",
   "ab_source_checked_at": {
    "Crossref": "2026-11-24",
-   "Europe PMC": "2026-11-24",
-   "OpenAlex": "2026-11-24",
+   "Europe PMC": "2026-12-01",
+   "OpenAlex": "2026-12-01",
    "Semantic Scholar": "2026-11-24"
   },
   "ab_sources_checked": [
@@ -4108,7 +4404,7 @@
    "OpenAlex",
    "Semantic Scholar"
   ],
-  "ab_try": "2026-11-24",
+  "ab_try": "2026-12-01",
   "abstract": "",
   "authors": [
    "Wensheng Gao",
@@ -4148,6 +4444,19 @@
   "zh_title": "原子耦合 Co–MnO 界面加速串联硝酸盐还原制氨"
  },
  "10.1016/j.apcatb.2026.127859": {
+  "ab_check_v": 2,
+  "ab_result": "retry",
+  "ab_source_checked_at": {
+   "Crossref": "2026-12-01",
+   "Europe PMC": "2026-12-01",
+   "OpenAlex": "2026-12-01"
+  },
+  "ab_sources_checked": [
+   "Crossref",
+   "Europe PMC",
+   "OpenAlex"
+  ],
+  "ab_try": "2026-12-01",
   "abstract": "",
   "authors": [
    "Wenjun Zhu",
@@ -4345,6 +4654,19 @@
   "zh_title": "集成煤造气与绿氨裂解生产合成气及用于甲醇合成的灵活H2/CO调节"
  },
  "10.1016/j.applthermaleng.2026.134171": {
+  "ab_check_v": 2,
+  "ab_result": "retry",
+  "ab_source_checked_at": {
+   "Crossref": "2026-12-01",
+   "Europe PMC": "2026-12-01",
+   "OpenAlex": "2026-12-01"
+  },
+  "ab_sources_checked": [
+   "Crossref",
+   "Europe PMC",
+   "OpenAlex"
+  ],
+  "ab_try": "2026-12-01",
   "abstract": "",
   "authors": [
    "Xiyu Liu",
@@ -4386,6 +4708,108 @@
   "zh_method": "未交代供热方式",
   "zh_obj": "氨分解制氢",
   "zh_title": "基于氮标记化学动力学模型对氨裂解燃气旋流火焰中 NOx 排放机制的研究"
+ },
+ "10.1016/j.apsusc.2026.167467": {
+  "ab_check_v": 2,
+  "ab_result": "retry",
+  "ab_source_checked_at": {
+   "Crossref": "2026-12-01",
+   "Europe PMC": "2026-12-01",
+   "OpenAlex": "2026-12-01"
+  },
+  "ab_sources_checked": [
+   "Crossref",
+   "Europe PMC",
+   "OpenAlex"
+  ],
+  "ab_try": "2026-12-01",
+  "abstract": "",
+  "authors": [
+   "Xinru Wei",
+   "Yuan Yuan",
+   "Jiapeng Ma",
+   "Rongwei Ma",
+   "Fangfang Wang",
+   "Jin Yong Lee",
+   "Baotao Kang"
+  ],
+  "brief_by": "glm-4.7-flash",
+  "brief_from": "title",
+  "brief_v": 4,
+  "cross": false,
+  "date": "2026-11",
+  "doi": "10.1016/j.apsusc.2026.167467",
+  "first_seen": "2026-12-01T00:08:12Z",
+  "id": "10.1016/j.apsusc.2026.167467",
+  "kind": "journal",
+  "origin": "回填",
+  "score": 9,
+  "source": "Applied Surface Science",
+  "tier": "uncertain",
+  "title": "Confinement-driven charge transfer enhancement on internal surfaces of TM@C2N-nanotubes for efficient nitrogen reduction",
+  "top": false,
+  "topics": [
+   "nh3"
+  ],
+  "url": "https://doi.org/10.1016/j.apsusc.2026.167467",
+  "via": "Crossref",
+  "watch": [],
+  "why": [],
+  "zh_method": "未交代供热方式",
+  "zh_obj": "制氨路线未明确",
+  "zh_title": "TM@C2N-纳米管内表面受限驱动的电荷转移增强用于高效氮还原"
+ },
+ "10.1016/j.apsusc.2026.167696": {
+  "ab_check_v": 2,
+  "ab_result": "retry",
+  "ab_source_checked_at": {
+   "Crossref": "2026-12-01",
+   "Europe PMC": "2026-12-01",
+   "OpenAlex": "2026-12-01"
+  },
+  "ab_sources_checked": [
+   "Crossref",
+   "Europe PMC",
+   "OpenAlex"
+  ],
+  "ab_try": "2026-12-01",
+  "abstract": "",
+  "authors": [
+   "Young Seo Na",
+   "Yehbeen Im",
+   "Hyunjin Lim",
+   "Donguk Kim",
+   "Kangbaek Seo",
+   "Seungchae Lee",
+   "Changhwan Choi"
+  ],
+  "brief_by": "glm-4.7-flash",
+  "brief_from": "title",
+  "brief_v": 4,
+  "cross": false,
+  "date": "2026-11",
+  "doi": "10.1016/j.apsusc.2026.167696",
+  "first_seen": "2026-12-01T00:08:12Z",
+  "id": "10.1016/j.apsusc.2026.167696",
+  "kind": "journal",
+  "origin": "回填",
+  "score": 18,
+  "source": "Applied Surface Science",
+  "tier": "transferable",
+  "title": "Area-selective atomic layer deposition of ruthenium using O2 plasma-enhanced self-assembled monolayers",
+  "top": false,
+  "topics": [
+   "ald"
+  ],
+  "url": "https://doi.org/10.1016/j.apsusc.2026.167696",
+  "via": "Crossref",
+  "watch": [],
+  "why": [
+   "atomic layer deposit"
+  ],
+  "zh_method": "未交代供热方式",
+  "zh_obj": "材料制备/结构调控；涉及Ru/钌体系、原子层沉积",
+  "zh_title": "使用 O2 等离子体增强自组装单层进行 Ru 的区域选择性原子层沉积"
  },
  "10.1016/j.apsusc.2026.168935": {
   "abstract": "The reduction of nitric oxide (NO) is a powerful method for eliminating the pollutant NO and a feasible route for synthesizing ammonia (NH 3 ) at ambient temperature, a promise to replace the energy-consuming Haber-Bosch process. However, the design of efficient catalysts with low cost and high activity to boost the complex electron transfer process is significantly challenging. Herein, we applied state-of-the-art density functional theory (DFT) calculations for the first time to investigate NO reduction on black-phosphorus-like two-dimensional monochalcogenides GeSe and SnSe, respectively. The strong bonding state between the catalyst and the adsorbate is attributed to the activation of NO, favouring NO-side adsorption and the substantial reduction to NH 3 . The catalysts are highly efficient for nitric oxide reduction reaction (NORR), as evidenced by the low limiting potentials of −0.19 and −0.11 V, respectively. Moreover, the formation of by-products (N 2 O and N 2 ) and the hydrogen evolution reaction (HER) are strongly suppressed, indicating the selective formation of NH 3 . This work is a promising strategy for designing practical and economical NORR electrocatalysts and an effective method to solve the problem of NO environmental pollution.",
@@ -4432,7 +4856,7 @@
   "ab_source_checked_at": {
    "Crossref": "2026-11-14",
    "Europe PMC": "2026-11-29",
-   "OpenAlex": "2026-11-29",
+   "OpenAlex": "2026-12-01",
    "Semantic Scholar": "2026-11-26"
   },
   "ab_sources_checked": [
@@ -4441,7 +4865,7 @@
    "OpenAlex",
    "Semantic Scholar"
   ],
-  "ab_try": "2026-11-29",
+  "ab_try": "2026-12-01",
   "abstract": "",
   "authors": [
    "Hyekyung Kim",
@@ -4487,7 +4911,7 @@
   "ab_source_checked_at": {
    "Crossref": "2026-11-16",
    "Europe PMC": "2026-11-29",
-   "OpenAlex": "2026-11-29",
+   "OpenAlex": "2026-12-01",
    "Semantic Scholar": "2026-11-26"
   },
   "ab_sources_checked": [
@@ -4496,7 +4920,7 @@
    "OpenAlex",
    "Semantic Scholar"
   ],
-  "ab_try": "2026-11-29",
+  "ab_try": "2026-12-01",
   "abstract": "",
   "authors": [
    "Syed Jazib Abbas Zaidi",
@@ -4844,6 +5268,59 @@
   "zh_obj": "氨分解制氢；涉及Ru/钌体系",
   "zh_title": "用于氨分解制氢的 Ru 催化剂的形貌控制 CeO2 载体"
  },
+ "10.1016/j.cclet.2026.112580": {
+  "ab_check_v": 2,
+  "ab_result": "retry",
+  "ab_source_checked_at": {
+   "Crossref": "2026-12-01",
+   "Europe PMC": "2026-12-01",
+   "OpenAlex": "2026-12-01"
+  },
+  "ab_sources_checked": [
+   "Crossref",
+   "Europe PMC",
+   "OpenAlex"
+  ],
+  "ab_try": "2026-12-01",
+  "abstract": "",
+  "authors": [
+   "Yating Yang",
+   "Ming Xu",
+   "Ze Gao",
+   "Ting Wang",
+   "Zhaoxing Li",
+   "Yuqi Wang",
+   "Daming Yang",
+   "Ming Feng"
+  ],
+  "brief_by": "glm-4-flash-250414",
+  "brief_from": "title",
+  "brief_v": 4,
+  "cross": false,
+  "date": "2026-11",
+  "doi": "10.1016/j.cclet.2026.112580",
+  "first_seen": "2026-12-01T00:08:12Z",
+  "id": "10.1016/j.cclet.2026.112580",
+  "kind": "journal",
+  "origin": "回填",
+  "score": 9,
+  "source": "Chinese Chemical Letters",
+  "tier": "background",
+  "title": "Oxygen vacancy engineering of Fe2O3 nanospindles via cobalt incorporation for enhanced electrocatalytic N2 reduction towards NH3 synthesis",
+  "top": false,
+  "topics": [
+   "nh3"
+  ],
+  "url": "https://doi.org/10.1016/j.cclet.2026.112580",
+  "via": "Crossref",
+  "watch": [],
+  "why": [
+   "NH3 synthesis"
+  ],
+  "zh_method": "电化学驱动，不等于床层焦耳热",
+  "zh_obj": "电化学氮还原",
+  "zh_title": "通过钴掺杂对 Fe2O3 纳米针的氧空位工程化以增强电催化 N2 还原为 NH3 合成"
+ },
  "10.1016/j.cclet.2026.113691": {
   "ab_check_v": 2,
   "ab_result": "retry",
@@ -4895,6 +5372,107 @@
   "zh_method": "电化学驱动，不等于床层焦耳热",
   "zh_obj": "电化学硝酸盐还原",
   "zh_title": "晶格应变工程用于耐用的酸性硝酸盐电还原合成氨"
+ },
+ "10.1016/j.ccr.2026.218251": {
+  "ab_check_v": 2,
+  "ab_result": "retry",
+  "ab_source_checked_at": {
+   "Crossref": "2026-12-01",
+   "Europe PMC": "2026-12-01",
+   "OpenAlex": "2026-12-01"
+  },
+  "ab_sources_checked": [
+   "Crossref",
+   "Europe PMC",
+   "OpenAlex"
+  ],
+  "ab_try": "2026-12-01",
+  "abstract": "",
+  "authors": [
+   "Ruiming Fang",
+   "Jiahe Sun",
+   "Huaqiang Chu"
+  ],
+  "brief_by": "glm-4-flash-250414",
+  "brief_from": "title",
+  "brief_v": 4,
+  "cross": false,
+  "date": "2026-11",
+  "doi": "10.1016/j.ccr.2026.218251",
+  "first_seen": "2026-12-01T00:08:12Z",
+  "id": "10.1016/j.ccr.2026.218251",
+  "kind": "journal",
+  "origin": "回填",
+  "score": 6,
+  "source": "Coordination Chemistry Reviews",
+  "tier": "background",
+  "title": "From single-sites to synergy: A bond-activation paradigm for ammonia borane hydrolysis",
+  "top": false,
+  "topics": [
+   "nh3"
+  ],
+  "url": "https://doi.org/10.1016/j.ccr.2026.218251",
+  "via": "Crossref",
+  "watch": [],
+  "why": [],
+  "zh_method": "未交代供热方式",
+  "zh_obj": "氨硼烷水解",
+  "zh_title": "从单位点到协同作用：氨硼烷水解的键活化范例"
+ },
+ "10.1016/j.ccr.2026.218296": {
+  "ab_check_v": 2,
+  "ab_result": "retry",
+  "ab_source_checked_at": {
+   "Crossref": "2026-12-01",
+   "Europe PMC": "2026-12-01",
+   "OpenAlex": "2026-12-01"
+  },
+  "ab_sources_checked": [
+   "Crossref",
+   "Europe PMC",
+   "OpenAlex"
+  ],
+  "ab_try": "2026-12-01",
+  "abstract": "",
+  "authors": [
+   "Tianyi Xiang",
+   "Xiaoqian Liu",
+   "Chen Yan",
+   "Fang Li",
+   "Yitian Min",
+   "Wenbin Li",
+   "Fan Sang",
+   "Jianbin Liu",
+   "Biao Song",
+   "Chengyun Zhou"
+  ],
+  "brief_by": "glm-4-flash-250414",
+  "brief_from": "title",
+  "brief_v": 4,
+  "cross": false,
+  "date": "2026-11",
+  "doi": "10.1016/j.ccr.2026.218296",
+  "first_seen": "2026-12-01T00:08:12Z",
+  "id": "10.1016/j.ccr.2026.218296",
+  "kind": "journal",
+  "origin": "回填",
+  "score": 9,
+  "source": "Coordination Chemistry Reviews",
+  "tier": "background",
+  "title": "Advances in electrocatalytic nitrate reduction to ammonia at industrial-level current density: From catalyst design to system integration",
+  "top": false,
+  "topics": [
+   "nh3"
+  ],
+  "url": "https://doi.org/10.1016/j.ccr.2026.218296",
+  "via": "Crossref",
+  "watch": [],
+  "why": [
+   "nitrate reduction"
+  ],
+  "zh_method": "电化学驱动，不等于床层焦耳热",
+  "zh_obj": "电化学硝酸盐还原",
+  "zh_title": "在工业级电流密度下电化学硝酸盐还原为氨的进展：从催化剂设计到系统集成"
  },
  "10.1016/j.ccr.2026.218725": {
   "ab_check_v": 2,
@@ -5053,6 +5631,298 @@
   "zh_obj": "析氢反应",
   "zh_title": "稀土工程单原子光催化剂用于太阳能应用和环境修复"
  },
+ "10.1016/j.cej.2026.180871": {
+  "ab_check_v": 2,
+  "ab_result": "retry",
+  "ab_source_checked_at": {
+   "Crossref": "2026-12-01",
+   "Europe PMC": "2026-12-01",
+   "OpenAlex": "2026-12-01"
+  },
+  "ab_sources_checked": [
+   "Crossref",
+   "Europe PMC",
+   "OpenAlex"
+  ],
+  "ab_try": "2026-12-01",
+  "abstract": "",
+  "authors": [
+   "Xiuxiu Zhang",
+   "Zixuan Yin",
+   "Xiaoyan Ma",
+   "Zhenxing Zhou",
+   "Chongqing Wang"
+  ],
+  "brief_by": "glm-4.7-flash",
+  "brief_from": "title",
+  "brief_v": 4,
+  "cross": false,
+  "date": "2026-11",
+  "doi": "10.1016/j.cej.2026.180871",
+  "first_seen": "2026-12-01T00:08:12Z",
+  "id": "10.1016/j.cej.2026.180871",
+  "kind": "journal",
+  "origin": "回填",
+  "score": 18,
+  "source": "Chemical Engineering Journal",
+  "tier": "transferable",
+  "title": "Ultrafast synthesis of iron/carbon nanocomposite for superior degradation of doxorubicin hydrochloride: The formation and enhancement mechanism of heterojunction structure",
+  "top": false,
+  "topics": [
+   "joule"
+  ],
+  "url": "https://doi.org/10.1016/j.cej.2026.180871",
+  "via": "Crossref",
+  "watch": [],
+  "why": [
+   "Ultrafast synthesis"
+  ],
+  "zh_method": "未交代供热方式",
+  "zh_obj": "过程待核实",
+  "zh_title": "铁/碳纳米复合材料超快合成用于阿霉素盐酸盐的卓越降解：异质结结构的形成与增强机制"
+ },
+ "10.1016/j.cej.2026.181140": {
+  "ab_check_v": 2,
+  "ab_result": "retry",
+  "ab_source_checked_at": {
+   "Crossref": "2026-12-01",
+   "Europe PMC": "2026-12-01",
+   "OpenAlex": "2026-12-01"
+  },
+  "ab_sources_checked": [
+   "Crossref",
+   "Europe PMC",
+   "OpenAlex"
+  ],
+  "ab_try": "2026-12-01",
+  "abstract": "",
+  "authors": [
+   "Chenchen Wang",
+   "Jiayi Zhong",
+   "Chuanshuang Hu",
+   "Junda Yang",
+   "Yonghui Zhou",
+   "Weiwei Zhang",
+   "Jiangtao Xu",
+   "Xiuyi Lin"
+  ],
+  "brief_by": "glm-4-flash-250414",
+  "brief_from": "title",
+  "brief_v": 4,
+  "cross": false,
+  "date": "2026-11",
+  "doi": "10.1016/j.cej.2026.181140",
+  "first_seen": "2026-12-01T00:08:12Z",
+  "id": "10.1016/j.cej.2026.181140",
+  "kind": "journal",
+  "origin": "回填",
+  "score": 6,
+  "source": "Chemical Engineering Journal",
+  "tier": "background",
+  "title": "Flash Joule heating enables defect and nitrogen configuration engineering in lignin-derived carbon for broadband electromagnetic wave absorption",
+  "top": false,
+  "topics": [
+   "joule"
+  ],
+  "url": "https://doi.org/10.1016/j.cej.2026.181140",
+  "via": "Crossref",
+  "watch": [],
+  "why": [
+   "Joule heat"
+  ],
+  "zh_method": "焦耳热用于制备",
+  "zh_obj": "材料制备/结构调控",
+  "zh_title": "闪蒸焦耳热使木质素衍生物碳中的缺陷和氮配置工程化以实现宽带电磁波吸收"
+ },
+ "10.1016/j.cej.2026.181620": {
+  "abstract": "Red mud (RM), a hazardous byproduct of alumina production, constitutes a vast stockpile of underutilized secondary resources that are notably rich in iron. Nevertheless, conventional methods for iron recovery from RM are often constrained by high energy consumption and the risk of secondary pollution. This study introduces a flash Joule heating (FJH) technology to rapidly transform the weakly magnetic Fe2O3 in RM into strongly magnetic iron concentrate, enabling efficient magnetic separation. The results demonstrate that the FJH technology can rapidly transform weakly magnetic Fe2O3 into strongly magnetic iron concentrates from RM. Physicochemical tracking reveals a rapid stepwise reduction sequence Fe2O3→Fe3O4→FeO→Fe and Fe3C driven by the electrothermal shock. These strong magnetic minerals contribute to the separation of iron resources. Furthermore, it was determined that enhancing the discharge voltage and repetitive discharge frequency in the FJH process can significantly improve the recovery and taste of iron concentrates. The iron content and iron recovery rate of the iron concentrate reached the highest values of 81.35% and 83.32% respectively. This FJH-based approach provides a low-energy, low-environmental-burden pathway for recovering high-purity iron from red mud, thereby promoting a circular and low-carbon aluminum industry.",
+  "authors": [
+   "Bin Wang",
+   "Lei Gou",
+   "Yinbo Zhang",
+   "Rui He"
+  ],
+  "brief_by": "glm-4-flash-250414",
+  "brief_from": "abstract",
+  "brief_v": 4,
+  "cross": false,
+  "date": "2026-11",
+  "doi": "10.1016/j.cej.2026.181620",
+  "first_seen": "2026-10-29T08:07:55Z",
+  "id": "10.1016/j.cej.2026.181620",
+  "kind": "journal",
+  "origin": "回填",
+  "preprint": {
+   "id": "10.2139/ssrn.6926205",
+   "source": "SSRN",
+   "url": "https://doi.org/10.2139/ssrn.6926205"
+  },
+  "published_seen": "2026-12-01T00:08:12Z",
+  "score": 6,
+  "source": "Chemical Engineering Journal",
+  "tier": "background",
+  "title": "Rapid and green recovery of iron resources from red mud based on flash joule heating: Stepwise phase evolution and magnetic separation",
+  "top": false,
+  "topics": [
+   "joule"
+  ],
+  "url": "https://doi.org/10.1016/j.cej.2026.181620",
+  "via": "Crossref",
+  "watch": [],
+  "why": [
+   "joule heat"
+  ],
+  "zh_brief": "研究对象为红泥（RM）中铁资源回收，关键方法为采用闪蒸焦耳热（FJH）技术，将 RM 中弱磁性的 Fe2O3 快速转化为强磁性铁精矿，实现高效磁分离。研究发现 FJH 技术通过电热冲击驱动 Fe2O3→Fe3O4→FeO→Fe 及 Fe3C 的逐步还原，形成强磁性矿物。增强放电电压和频率可显著提高铁精矿回收率和品位，铁含量和回收率最高达 81.35% 和 83.32%。该方法提供低能耗、低环境污染的红泥高纯度铁回收路径，促进铝业循环低碳发展。",
+  "zh_method": "焦耳热用于制备",
+  "zh_obj": "材料制备/结构调控；涉及Fe/铁体系",
+  "zh_title": "基于闪蒸焦耳热快速绿色回收红泥中铁资源：逐步相变与磁分离"
+ },
+ "10.1016/j.cej.2026.181710": {
+  "ab_check_v": 2,
+  "ab_result": "found",
+  "ab_source_checked_at": {
+   "OpenAlex": "2026-12-01"
+  },
+  "ab_sources_checked": [
+   "OpenAlex"
+  ],
+  "ab_try": "2026-12-01",
+  "abstract": "Bioelectrochemical reduction of dilute nitrate (NO 3 − ; sub-mM) to ammonium (NH 4 + ) is a promising route toward circular nitrogen management from nitrate-contaminated groundwater and surface waters. However, conventional bioelectrochemical systems (BES) rely on extracellular electron transfer through electrode-attached biofilms, restricting catalysis to a few electroactive bacteria in direct contact with the electrode. Here, we developed a soluble-mediator-assisted BES in which a diffusible mediator shuttles electrons to suspended cells throughout the catholyte, enabling weakly electroactive bacteria to serve as nitrate-reduction catalysts. Three biocatalysts ( Escherichia coli , Shewanella oneidensis , and Candidatus Brocadia sinica), nine soluble mediators spanning viologens, quinones, and phenazines, cathodic potentials from −0.3 to −0.9 V, and pH 6.5 to 8.5 were screened, and NO 3 − reduction to NH 4 + was confirmed using a 15 NO 3 − tracer. With E. coli cells and methyl viologen, NO 3 − was reduced to NH 4 + at a maximum volumetric rate of 10.9 mmol-N L −1 day −1 and a low NO 3 − -affinity constant ( K s = 0.19 mM). This rate was 8-fold higher than previously reported biofilm-based systems, and NO 3 − reduction was repeated over three successive NO 3 − additions during 48 h of operation. Furthermore, the soluble-mediator-assisted BES showed high performance even in natural groundwater and surface water, with a Faradaic efficiency of 50–59% and an electricity consumption of 188–192 kWh kg-NO 3 − -N −1 , substantially lower than metal-catalyst systems at comparable NO 3 − concentration. These findings demonstrate that soluble-mediator-assisted BESs provide an energy-efficient platform for converting NO 3 − in natural water into a recoverable NH 4 + form, with full nitrogen recovery additionally requiring downstream NH 4 + concentration or separation.",
+  "abstract_source": "OpenAlex",
+  "authors": [
+   "Yunjeong Choi",
+   "Nichika Takahashi",
+   "Satoshi Okabe",
+   "Mamoru Oshiki"
+  ],
+  "cross": false,
+  "date": "2026-11",
+  "doi": "10.1016/j.cej.2026.181710",
+  "first_seen": "2026-12-01T00:08:12Z",
+  "id": "10.1016/j.cej.2026.181710",
+  "kind": "journal",
+  "origin": "回填",
+  "score": 6,
+  "source": "Chemical Engineering Journal",
+  "tier": "background",
+  "title": "Soluble-electron mediator assisted bioelectrochemical reduction of nitrate to ammonium for nitrogen recovery",
+  "top": false,
+  "topics": [
+   "nh3"
+  ],
+  "url": "https://doi.org/10.1016/j.cej.2026.181710",
+  "via": "Crossref",
+  "watch": [],
+  "why": [],
+  "zh_method": "未交代供热方式",
+  "zh_obj": "氨相关分离/检测/资源系统（非制氨反应证据）"
+ },
+ "10.1016/j.cej.2026.181781": {
+  "ab_check_v": 2,
+  "ab_result": "retry",
+  "ab_source_checked_at": {
+   "Crossref": "2026-12-01",
+   "Europe PMC": "2026-12-01",
+   "OpenAlex": "2026-12-01"
+  },
+  "ab_sources_checked": [
+   "Crossref",
+   "Europe PMC",
+   "OpenAlex"
+  ],
+  "ab_try": "2026-12-01",
+  "abstract": "",
+  "authors": [
+   "Yueguang Li",
+   "Miaomiao Liu",
+   "Yan Li",
+   "Junxi Cheng",
+   "Changlong Li",
+   "Qihua Sun",
+   "Hua Zhuo",
+   "Zhaofeng Wu"
+  ],
+  "brief_by": "glm-4-flash-250414",
+  "brief_from": "title",
+  "brief_v": 4,
+  "cross": false,
+  "date": "2026-11",
+  "doi": "10.1016/j.cej.2026.181781",
+  "first_seen": "2026-12-01T00:08:12Z",
+  "id": "10.1016/j.cej.2026.181781",
+  "kind": "journal",
+  "origin": "回填",
+  "score": 6,
+  "source": "Chemical Engineering Journal",
+  "tier": "background",
+  "title": "Microstructure and oxygen vacancy evolution of TiO2 derived from spent SCR catalyst via different alkaline reagents and its ammonia sensing performance",
+  "top": false,
+  "topics": [
+   "nh3"
+  ],
+  "url": "https://doi.org/10.1016/j.cej.2026.181781",
+  "via": "Crossref",
+  "watch": [],
+  "why": [],
+  "zh_method": "未交代供热方式",
+  "zh_obj": "氨相关分离/检测/资源系统（非制氨反应证据）",
+  "zh_title": "从废弃选择性催化还原催化剂中通过不同碱性试剂制备的 TiO2 的微观结构和氧空位演变及其氨气传感性能"
+ },
+ "10.1016/j.cej.2026.181962": {
+  "ab_check_v": 2,
+  "ab_result": "found",
+  "ab_source_checked_at": {
+   "OpenAlex": "2026-12-01"
+  },
+  "ab_sources_checked": [
+   "OpenAlex"
+  ],
+  "ab_try": "2026-12-01",
+  "abstract": "Photoelectrochemical (PEC) ammonia synthesis from nitrate offers a sustainable approach to producing valuable chemicals while mitigating waste pollution. Here, we developed an ultrathin amorphous boron nitride (BN) passivation layer (∼5 nm) via magnetron sputtering, leveraging its strong adhesion and high uniformity on InP to enhance interfacial electron transportation to surface for ammonia generation. We found that nitrogen incorporation during BN deposition lead to more chemically uniform BN layer with enhanced nitridation and reduced oxidation, significantly reducing interfacial defects and suppressing surface-state-mediated recombination between cocatalyst (∼50 nm spin-coated TiOₓ) and InP semiconductor. The innovation is combining tunneling passivation layer BN with TiOₓ catalysis with Ti O active sites for improved charge-separation efficiency and photoelectrode stability, leading to high selectivity under near-bias-free conditions. The TiOₓ/BN/InP photocathode achieves near-unity FE at 0 V vs RHE, a pioneering demonstration of an InP photocathode for outperforming selective ammonia generation from nitrate electrolytes under solar illumination. This work demonstrates the feasibility of magnetron sputtering–fabricated ultrathin BN layers for enhancing selective PEC nitrate reduction, while providing insights into the effectiveness of interface engineering strategy in enabling selective ammonia production under mild operating conditions.",
+  "abstract_source": "OpenAlex",
+  "authors": [
+   "Bikesh Gupta",
+   "Shujie Zhou",
+   "Hualin Zhan",
+   "Parul Parul",
+   "Sucen Liang",
+   "Bill Bin Gong",
+   "Li Li",
+   "Xuechen Jing",
+   "Zongyou Yin",
+   "Rose Amal",
+   "Siva Karuturi",
+   "Doudou Zhang"
+  ],
+  "brief_by": "glm-4-flash-250414",
+  "brief_from": "abstract",
+  "brief_v": 4,
+  "cross": false,
+  "date": "2026-11",
+  "doi": "10.1016/j.cej.2026.181962",
+  "first_seen": "2026-12-01T00:08:12Z",
+  "id": "10.1016/j.cej.2026.181962",
+  "kind": "journal",
+  "origin": "回填",
+  "score": 9,
+  "source": "Chemical Engineering Journal",
+  "tier": "background",
+  "title": "Magnetron-sputtered ultrathin boron nitride on InP enabling selective photoelectrochemical nitrate reduction to ammonia",
+  "top": false,
+  "topics": [
+   "nh3"
+  ],
+  "url": "https://doi.org/10.1016/j.cej.2026.181962",
+  "via": "Crossref",
+  "watch": [],
+  "why": [
+   "ammonia synthesis"
+  ],
+  "zh_brief": "研究对象为 InP 半导体，关键方法为通过磁控溅射制备约 5 nm 的非晶态氮化硼 (BN) 钝化层，以增强界面电子传输至表面生成氨气。氮化硼沉积过程中的氮掺杂导致化学均匀性增强，减少氧化，降低界面缺陷，抑制助催化剂（约 50 nm 磁控旋涂的 TiOₓ）与 InP 半导体之间的表面态介导复合。TiOₓ/BN/InP 光阴极在近零偏压条件下实现接近 100% 的法拉第效率，展示了 InP 光阴极在太阳光照射下从硝酸盐电解液中生成氨气的性能。这项工作证明了磁控溅射制备的超薄 BN 层在增强选择性光电化学硝酸盐还原方面的可行性，并提供了界面工程策略在温和条件下实现选择性氨气生产的有效性方面的见解。",
+  "zh_method": "电化学驱动，不等于床层焦耳热",
+  "zh_obj": "电化学硝酸盐还原；涉及Fe/铁体系",
+  "zh_title": "磁控溅射的 InP 上的超薄氮化硼实现选择性光电化学硝酸盐还原为氨气"
+ },
  "10.1016/j.cej.2026.183530": {
   "ab_check_v": 2,
   "ab_result": "not_found",
@@ -5167,7 +6037,7 @@
   "ab_result": "partial",
   "ab_source_checked_at": {
    "Europe PMC": "2026-11-29",
-   "OpenAlex": "2026-11-29",
+   "OpenAlex": "2026-12-01",
    "Semantic Scholar": "2026-11-26"
   },
   "ab_sources_checked": [
@@ -5175,7 +6045,7 @@
    "OpenAlex",
    "Semantic Scholar"
   ],
-  "ab_try": "2026-11-29",
+  "ab_try": "2026-12-01",
   "abstract": "",
   "authors": [
    "Xiaoyuan Sang",
@@ -5221,7 +6091,7 @@
   "ab_source_checked_at": {
    "Crossref": "2026-11-09",
    "Europe PMC": "2026-11-29",
-   "OpenAlex": "2026-11-29",
+   "OpenAlex": "2026-12-01",
    "Semantic Scholar": "2026-11-26"
   },
   "ab_sources_checked": [
@@ -5230,7 +6100,7 @@
    "OpenAlex",
    "Semantic Scholar"
   ],
-  "ab_try": "2026-11-29",
+  "ab_try": "2026-12-01",
   "abstract": "",
   "authors": [
    "Zixuan Li",
@@ -5274,7 +6144,7 @@
   "ab_source_checked_at": {
    "Crossref": "2026-11-12",
    "Europe PMC": "2026-11-29",
-   "OpenAlex": "2026-11-29",
+   "OpenAlex": "2026-12-01",
    "Semantic Scholar": "2026-11-26"
   },
   "ab_sources_checked": [
@@ -5283,7 +6153,7 @@
    "OpenAlex",
    "Semantic Scholar"
   ],
-  "ab_try": "2026-11-29",
+  "ab_try": "2026-12-01",
   "abstract": "",
   "authors": [
    "Gyeongmin Ko",
@@ -5810,13 +6680,63 @@
   "zh_obj": "氨相关分离/检测/资源系统（非制氨反应证据）",
   "zh_title": "低 MXene 负载 ZnO/Ti3C2Tx 纳米复合材料用于高选择性室温氨气传感"
  },
+ "10.1016/j.ces.2026.124395": {
+  "ab_check_v": 2,
+  "ab_result": "retry",
+  "ab_source_checked_at": {
+   "Crossref": "2026-12-01",
+   "Europe PMC": "2026-12-01",
+   "OpenAlex": "2026-12-01"
+  },
+  "ab_sources_checked": [
+   "Crossref",
+   "Europe PMC",
+   "OpenAlex"
+  ],
+  "ab_try": "2026-12-01",
+  "abstract": "",
+  "authors": [
+   "Xinyue Li",
+   "Juanjuan Bian",
+   "Songbo Chen",
+   "Ning Li",
+   "Guowu Zhan"
+  ],
+  "brief_by": "glm-4.7-flash",
+  "brief_from": "title",
+  "brief_v": 4,
+  "cross": false,
+  "date": "2026-11",
+  "doi": "10.1016/j.ces.2026.124395",
+  "first_seen": "2026-12-01T00:08:12Z",
+  "id": "10.1016/j.ces.2026.124395",
+  "kind": "journal",
+  "origin": "回填",
+  "score": 18,
+  "source": "Chemical Engineering Science",
+  "tier": "transferable",
+  "title": "Flash Joule heating of molecular weight-selected lignin to high-graphitization carbon for enhanced electrocatalysis hydrogen evolution",
+  "top": false,
+  "topics": [
+   "joule"
+  ],
+  "url": "https://doi.org/10.1016/j.ces.2026.124395",
+  "via": "Crossref",
+  "watch": [],
+  "why": [
+   "Joule heat"
+  ],
+  "zh_method": "焦耳热用于制备",
+  "zh_obj": "析氢反应",
+  "zh_title": "分子量选择性木质素的闪蒸焦耳加热制备高石墨化碳用于增强析氢电催化"
+ },
  "10.1016/j.ces.2026.125572": {
   "ab_check_v": 2,
   "ab_result": "partial",
   "ab_source_checked_at": {
    "Crossref": "2026-11-07",
    "Europe PMC": "2026-11-29",
-   "OpenAlex": "2026-11-29",
+   "OpenAlex": "2026-12-01",
    "Semantic Scholar": "2026-11-26"
   },
   "ab_sources_checked": [
@@ -5825,7 +6745,7 @@
    "OpenAlex",
    "Semantic Scholar"
   ],
-  "ab_try": "2026-11-29",
+  "ab_try": "2026-12-01",
   "abstract": "",
   "authors": [
    "Hongping Yan",
@@ -5924,7 +6844,7 @@
   "ab_source_checked_at": {
    "Crossref": "2026-11-24",
    "Europe PMC": "2026-11-29",
-   "OpenAlex": "2026-11-29",
+   "OpenAlex": "2026-12-01",
    "Semantic Scholar": "2026-11-26"
   },
   "ab_sources_checked": [
@@ -5933,7 +6853,7 @@
    "OpenAlex",
    "Semantic Scholar"
   ],
-  "ab_try": "2026-11-29",
+  "ab_try": "2026-12-01",
   "abstract": "",
   "authors": [
    "Guoqing Cui",
@@ -6169,6 +7089,54 @@
   "zh_obj": "氨分解制氢",
   "zh_title": "利用边界兼容输运闭合的排气辅助氨裂解孔到反应器评估"
  },
+ "10.1016/j.colsurfa.2026.141309": {
+  "abstract": "AbstractHigh-viscosity oil-water emulsions pose catastrophic environmental and industrial hazards, as their rigid interfacial films and extreme stickiness severely paralyze traditional separation membranes through irreversible pore fouling. To overcome this, we developed an in-situ Joule-heating PVDF composite membrane with a hydrophilic-oleophilic heterogeneous structure via electrospinning and vacuum deposition. By incorporating PEG and a reduced graphene oxide (rGO) conductive network, the membrane exhibits rapid electrothermal responsiveness, reaching 178.8 ℃ within 15 s at 50 V. Rather than relying on passive sieving, demulsification is governed by an active physicochemical mechanism in which localized Joule heating sharply reduces heavy oil viscosity and dynamically lowers the thermodynamic wetting barrier, while the in-situ polarized PVDF matrix intensely compresses the electrical double layer (EDL) of negatively charged droplets. This thermal-electro-structural synergy fundamentally breaks the colloidal thermodynamic equilibrium, driving small dispersed droplets to rapidly collide and coalesce into large oil clusters for instantaneous separation, achieving a 98.4% demulsification efficiency. Furthermore, by actively mitigating interfacial colloidal fouling, the robust membrane sustains an outstanding cumulative flux of ~120 KL/(m2·h) over 100 hours of continuous separation, offering a highly durable paradigm for complex, high-viscosity wastewater remediation.",
+  "authors": [
+   "Zhao Li",
+   "Huanhuan Dong",
+   "Xuecan Liu",
+   "Pengyuan Niu",
+   "Sodikjon Kadirov",
+   "Kaxarov Erkinjon",
+   "Xiaoyu Ji",
+   "Junxiang Guo",
+   "Shan Peng"
+  ],
+  "brief_by": "glm-4-flash-250414",
+  "brief_from": "abstract",
+  "brief_v": 3,
+  "cross": false,
+  "date": "2026-11",
+  "doi": "10.1016/j.colsurfa.2026.141309",
+  "first_seen": "2026-10-28T22:02:07Z",
+  "id": "10.1016/j.colsurfa.2026.141309",
+  "kind": "journal",
+  "origin": "回填",
+  "preprint": {
+   "id": "10.2139/ssrn.6864494",
+   "source": "SSRN",
+   "url": "https://doi.org/10.2139/ssrn.6864494"
+  },
+  "published_seen": "2026-12-01T00:08:12Z",
+  "score": 18,
+  "source": "Colloids and Surfaces A: Physicochemical and Engineering Aspects",
+  "tier": "transferable",
+  "title": "Joule heating driven PVDF membrane with synergistically reinforced hydrophilic-oleophilic heterogeneous structure for high-efficiency demulsification",
+  "top": false,
+  "topics": [
+   "joule"
+  ],
+  "url": "https://doi.org/10.1016/j.colsurfa.2026.141309",
+  "via": "Crossref",
+  "watch": [],
+  "why": [
+   "Joule heat"
+  ],
+  "zh_brief": "该研究开发了一种原位焦耳热PVDF复合膜，具有亲水-疏水异质结构，通过静电纺丝和真空沉积制造。通过掺入PEG和还原氧化石墨烯（rGO）导电网络，膜表现出快速电热响应，在50 V下15 s内达到178.8 ℃。除沫由主动物理化学机制控制，其中局部焦耳热急剧降低重油粘度并动态降低热力学润湿势垒，而原位极化的PVDF基质强烈压缩带负电液滴的双电层（EDL）。这种热-电-结构协同作用从根本上打破了胶体热力学平衡，驱动小分散液滴快速碰撞和聚结成大油簇以实现瞬时分离，达到98.4%的除沫效率。此外，通过主动减轻界面胶体污染，该膜在100小时连续分离中保持约120 KL/(m2·h)的优异累积通量，为复杂、高粘度废水修复提供了一种高度耐用的范例。",
+  "zh_method": "未交代供热方式",
+  "zh_obj": "过程待核实",
+  "zh_title": "焦耳热驱动PVDF膜具有协同增强的亲水-疏水异质结构用于高效除沫"
+ },
  "10.1016/j.comptc.2026.116140": {
   "ab_check_v": 2,
   "ab_result": "partial",
@@ -6318,6 +7286,56 @@
   "zh_obj": "过程待核实",
   "zh_title": "快速加热条件下木质纤维素生物质与煤中纤维组分及碱金属的协同作用"
  },
+ "10.1016/j.desal.2026.120471": {
+  "ab_check_v": 2,
+  "ab_result": "retry",
+  "ab_source_checked_at": {
+   "Crossref": "2026-12-01",
+   "Europe PMC": "2026-12-01",
+   "OpenAlex": "2026-12-01"
+  },
+  "ab_sources_checked": [
+   "Crossref",
+   "Europe PMC",
+   "OpenAlex"
+  ],
+  "ab_try": "2026-12-01",
+  "abstract": "",
+  "authors": [
+   "Jenn Fang Su",
+   "Minh-Son Hoang",
+   "Yuan-Chun Ye"
+  ],
+  "brief_by": "glm-4.7-flash",
+  "brief_from": "title",
+  "brief_v": 4,
+  "cross": false,
+  "date": "2026-11",
+  "doi": "10.1016/j.desal.2026.120471",
+  "first_seen": "2026-12-01T00:08:12Z",
+  "id": "10.1016/j.desal.2026.120471",
+  "kind": "journal",
+  "origin": "回填",
+  "score": 21,
+  "source": "Desalination",
+  "tier": "transferable",
+  "title": "Selective electrochemical nitrate reduction to ammonium by a homogeneous multi-element catalyst via Joule heating synthesis",
+  "top": false,
+  "topics": [
+   "nh3",
+   "joule"
+  ],
+  "url": "https://doi.org/10.1016/j.desal.2026.120471",
+  "via": "Crossref",
+  "watch": [],
+  "why": [
+   "nitrate reduction",
+   "Joule heat"
+  ],
+  "zh_method": "电化学驱动，不等于床层焦耳热",
+  "zh_obj": "电化学硝酸盐还原",
+  "zh_title": "通过闪蒸焦耳热合成实现均相多元素催化剂选择性电化学硝酸根还原制铵"
+ },
  "10.1016/j.ecmx.2026.102431": {
   "ab_check_v": 2,
   "ab_result": "found",
@@ -6452,6 +7470,54 @@
   "zh_obj": "制氨路线未明确",
   "zh_title": "平衡食物-环境-经济：结合生物炭的氮还原的多标准评估在垄作-沟作地膜覆盖系统下"
  },
+ "10.1016/j.electacta.2026.149708": {
+  "ab_check_v": 2,
+  "ab_result": "retry",
+  "ab_source_checked_at": {
+   "Crossref": "2026-12-01",
+   "Europe PMC": "2026-12-01",
+   "OpenAlex": "2026-12-01"
+  },
+  "ab_sources_checked": [
+   "Crossref",
+   "Europe PMC",
+   "OpenAlex"
+  ],
+  "ab_try": "2026-12-01",
+  "abstract": "",
+  "authors": [
+   "Hao Li",
+   "Ling-Ling Shan",
+   "Shao-Wei Bian"
+  ],
+  "brief_by": "glm-4-flash-250414",
+  "brief_from": "title",
+  "brief_v": 4,
+  "cross": false,
+  "date": "2026-11",
+  "doi": "10.1016/j.electacta.2026.149708",
+  "first_seen": "2026-12-01T00:08:12Z",
+  "id": "10.1016/j.electacta.2026.149708",
+  "kind": "journal",
+  "origin": "回填",
+  "score": 9,
+  "source": "Electrochimica Acta",
+  "tier": "background",
+  "title": "Cu⁺/Co²⁺ dual-active sites in hollow Co₃O₄ nanocages boost electrocatalytic nitrate reduction for waste-to-ammonia conversion",
+  "top": false,
+  "topics": [
+   "nh3"
+  ],
+  "url": "https://doi.org/10.1016/j.electacta.2026.149708",
+  "via": "Crossref",
+  "watch": [],
+  "why": [
+   "nitrate reduction"
+  ],
+  "zh_method": "电化学驱动，不等于床层焦耳热",
+  "zh_obj": "电化学硝酸盐还原",
+  "zh_title": "中空 Co₃O₄ 纳米笼中的 Cu⁺/Co²⁺ 双活性位点促进电催化硝酸盐还原用于废物转化为氨气"
+ },
  "10.1016/j.enchem.2026.100214": {
   "ab_check_v": 2,
   "ab_result": "partial",
@@ -6507,6 +7573,52 @@
   "zh_method": "电化学驱动，不等于床层焦耳热",
   "zh_obj": "电化学硝酸盐还原",
   "zh_title": "氟介导的 Cu 纳米簇双重配位调控用于硝酸盐到氨的电合成"
+ },
+ "10.1016/j.energy.2026.142670": {
+  "ab_check_v": 2,
+  "ab_result": "retry",
+  "ab_source_checked_at": {
+   "Europe PMC": "2026-12-01",
+   "OpenAlex": "2026-12-01"
+  },
+  "ab_sources_checked": [
+   "Europe PMC",
+   "OpenAlex"
+  ],
+  "ab_try": "2026-12-01",
+  "abstract": "",
+  "authors": [
+   "Zexin Nie",
+   "Ziwang Lu",
+   "Guangyu Tian"
+  ],
+  "brief_by": "glm-4-flash-250414",
+  "brief_from": "title",
+  "brief_v": 4,
+  "cross": false,
+  "date": "2026-11",
+  "doi": "10.1016/j.energy.2026.142670",
+  "first_seen": "2026-12-01T00:08:12Z",
+  "id": "10.1016/j.energy.2026.142670",
+  "kind": "journal",
+  "origin": "回填",
+  "score": 9,
+  "source": "Energy",
+  "tier": "background",
+  "title": "System performance implications of accounting for ammonia decomposition dynamics in the energy management strategy of a heavy-duty series hybrid vehicle",
+  "top": false,
+  "topics": [
+   "nh3"
+  ],
+  "url": "https://doi.org/10.1016/j.energy.2026.142670",
+  "via": "Crossref",
+  "watch": [],
+  "why": [
+   "ammonia decomposition"
+  ],
+  "zh_method": "未交代供热方式",
+  "zh_obj": "氨分解制氢",
+  "zh_title": "在重型串联混合动力汽车能量管理策略中考虑氨气分解动力学对系统性能的影响"
  },
  "10.1016/j.est.2026.125896": {
   "ab_check_v": 2,
@@ -6718,6 +7830,159 @@
   "zh_obj": "氨分解制氢",
   "zh_title": "氨介导储能：电化学途径"
  },
+ "10.1016/j.fuel.2026.139283": {
+  "ab_check_v": 2,
+  "ab_result": "retry",
+  "ab_source_checked_at": {
+   "Europe PMC": "2026-12-01",
+   "OpenAlex": "2026-12-01"
+  },
+  "ab_sources_checked": [
+   "Europe PMC",
+   "OpenAlex"
+  ],
+  "ab_try": "2026-12-01",
+  "abstract": "",
+  "authors": [
+   "Kun Yang",
+   "Zihan Zhang",
+   "Yifan Dou",
+   "Lixin Zhang",
+   "Ruina Shi",
+   "Yan Qu",
+   "Wei Song",
+   "Zhipeng Wang",
+   "Guisheng Qi",
+   "Imran Shakir",
+   "Xuping Sun",
+   "Luchao Yue"
+  ],
+  "brief_by": "glm-4-flash-250414",
+  "brief_from": "title",
+  "brief_v": 4,
+  "cross": false,
+  "date": "2026-11",
+  "doi": "10.1016/j.fuel.2026.139283",
+  "first_seen": "2026-12-01T00:08:12Z",
+  "id": "10.1016/j.fuel.2026.139283",
+  "kind": "journal",
+  "origin": "回填",
+  "score": 9,
+  "source": "Fuel",
+  "tier": "background",
+  "title": "Dual electronic modulation in cobalt oxides via cerium doping for highly selective nitrate to ammonia electrosynthesis",
+  "top": false,
+  "topics": [
+   "nh3"
+  ],
+  "url": "https://doi.org/10.1016/j.fuel.2026.139283",
+  "via": "Crossref",
+  "watch": [],
+  "why": [
+   "nitrate to ammonia"
+  ],
+  "zh_method": "电化学驱动，不等于床层焦耳热",
+  "zh_obj": "电化学硝酸盐还原",
+  "zh_title": "通过铈掺杂对钴氧化物进行双电子调制用于高选择性硝酸盐到氨的电合成"
+ },
+ "10.1016/j.fuel.2026.139286": {
+  "ab_check_v": 2,
+  "ab_result": "retry",
+  "ab_source_checked_at": {
+   "Europe PMC": "2026-12-01",
+   "OpenAlex": "2026-12-01"
+  },
+  "ab_sources_checked": [
+   "Europe PMC",
+   "OpenAlex"
+  ],
+  "ab_try": "2026-12-01",
+  "abstract": "",
+  "authors": [
+   "Huimin Ren",
+   "Yun Zhao",
+   "Zelong Luo",
+   "Erjiang Hu",
+   "Geyuan Yin",
+   "Zuohua Huang"
+  ],
+  "brief_by": "glm-4-flash-250414",
+  "brief_from": "title",
+  "brief_v": 4,
+  "cross": false,
+  "date": "2026-11",
+  "doi": "10.1016/j.fuel.2026.139286",
+  "first_seen": "2026-12-01T00:08:12Z",
+  "id": "10.1016/j.fuel.2026.139286",
+  "kind": "journal",
+  "origin": "回填",
+  "score": 9,
+  "source": "Fuel",
+  "tier": "background",
+  "title": "Experimental and theoretical study of BaZrO3 supported Ru-Ni catalysts for ammonia decomposition reaction",
+  "top": false,
+  "topics": [
+   "nh3"
+  ],
+  "url": "https://doi.org/10.1016/j.fuel.2026.139286",
+  "via": "Crossref",
+  "watch": [],
+  "why": [
+   "ammonia decomposition"
+  ],
+  "zh_method": "未交代供热方式",
+  "zh_obj": "氨分解制氢；涉及Ru/钌体系",
+  "zh_title": "BaZrO3 负载 Ru-Ni 催化剂对氨分解反应的实验和理论研究"
+ },
+ "10.1016/j.fuel.2026.139358": {
+  "ab_check_v": 2,
+  "ab_result": "retry",
+  "ab_source_checked_at": {
+   "Europe PMC": "2026-12-01",
+   "OpenAlex": "2026-12-01"
+  },
+  "ab_sources_checked": [
+   "Europe PMC",
+   "OpenAlex"
+  ],
+  "ab_try": "2026-12-01",
+  "abstract": "",
+  "authors": [
+   "Abduljabar Al-Sayoud",
+   "Zuhair Alyousef",
+   "Umer Aizaz",
+   "Mohammad H.M. Ahmad",
+   "Ahmed Alasseel",
+   "Emad Al-Shafei"
+  ],
+  "brief_by": "glm-4-flash-250414",
+  "brief_from": "title",
+  "brief_v": 4,
+  "cross": false,
+  "date": "2026-11",
+  "doi": "10.1016/j.fuel.2026.139358",
+  "first_seen": "2026-12-01T00:08:12Z",
+  "id": "10.1016/j.fuel.2026.139358",
+  "kind": "journal",
+  "origin": "回填",
+  "score": 9,
+  "source": "Fuel",
+  "tier": "background",
+  "title": "Cobalt-based catalysts on 13X zeolite for efficient ammonia cracking to hydrogen",
+  "top": false,
+  "topics": [
+   "nh3"
+  ],
+  "url": "https://doi.org/10.1016/j.fuel.2026.139358",
+  "via": "Crossref",
+  "watch": [],
+  "why": [
+   "ammonia cracking"
+  ],
+  "zh_method": "未交代供热方式",
+  "zh_obj": "氨分解制氢",
+  "zh_title": "13X 沸石负载的钴基催化剂用于高效的氨分解制氢"
+ },
  "10.1016/j.fuel.2026.142079": {
   "ab_check_v": 2,
   "ab_result": "partial",
@@ -6780,7 +8045,7 @@
   "ab_source_checked_at": {
    "Crossref": "2026-11-20",
    "Europe PMC": "2026-11-29",
-   "OpenAlex": "2026-11-29",
+   "OpenAlex": "2026-12-01",
    "Semantic Scholar": "2026-11-26"
   },
   "ab_sources_checked": [
@@ -6789,7 +8054,7 @@
    "OpenAlex",
    "Semantic Scholar"
   ],
-  "ab_try": "2026-11-29",
+  "ab_try": "2026-12-01",
   "abstract": "",
   "authors": [
    "Mengyu Jin",
@@ -6934,7 +8199,7 @@
   "ab_result": "partial",
   "ab_source_checked_at": {
    "Europe PMC": "2026-11-29",
-   "OpenAlex": "2026-11-29",
+   "OpenAlex": "2026-12-01",
    "Semantic Scholar": "2026-11-26"
   },
   "ab_sources_checked": [
@@ -6942,7 +8207,7 @@
    "OpenAlex",
    "Semantic Scholar"
   ],
-  "ab_try": "2026-11-29",
+  "ab_try": "2026-12-01",
   "abstract": "",
   "authors": [
    "Yihan Zheng",
@@ -6989,17 +8254,18 @@
  },
  "10.1016/j.fuel.2026.142305": {
   "ab_check_v": 2,
-  "ab_result": "partial",
+  "ab_result": "found",
   "ab_source_checked_at": {
    "Europe PMC": "2026-11-29",
-   "OpenAlex": "2026-11-29"
+   "OpenAlex": "2026-12-01"
   },
   "ab_sources_checked": [
    "Europe PMC",
    "OpenAlex"
   ],
-  "ab_try": "2026-11-29",
-  "abstract": "",
+  "ab_try": "2026-12-01",
+  "abstract": "Green methanol production from CO 2 and renewable H 2 is a promising Power-to-X route, but conventional fixed-bed reactors suffer from high thermal inertia, which limits operational flexibility. In this study, we synthesized a magnetically heated catalyst for CO 2 hydrogenation to methanol in which the heating and catalytic functions are decoupled, enabling direct heating in an alternating magnetic field while preserving properties of the Cu/ZnO active phase. Ferromagnetic CoFe nanoparticles were encapsulated within an aluminosilicate shell to create magnetic support, onto which Cu and ZnO active phases were deposited. Three catalysts with different Cu/ZnO loadings were synthesized and characterized by STEM, XRD, BET, VSM, XPS and chemisorption. All catalysts exhibited strong ferromagnetic properties and could rapidly heat under an alternating magnetic field. Catalytic testing was performed in a custom-built induction-heated reactor at 30–50 bar, 200–300 °C, and varying flow rates. The best-performing catalyst exhibited a weight-time yield of approximately 0.11 g MeOH /g cat ·h and a methanol selectivity up to 50 %. Dynamic experiments demonstrated continued methanol production over 100 consecutive heating/cooling cycles, although the highest methanol WTY in each cycle decreased depending on the cycle duration. The magnetic-heating capacity remained unchanged during cycling. These results demonstrate the feasibility of incorporating magnetic heating into methanol synthesis and highlight its potential for flexible, electrified methanol production.",
+  "abstract_source": "OpenAlex",
   "authors": [
    "Anej Blažič",
    "Anja Sedminek",
@@ -7010,8 +8276,8 @@
    "Ilja Gasan Osojnik Črnivec",
    "Janvit Teržan"
   ],
-  "brief_by": "glm-4-flash-250414",
-  "brief_from": "title",
+  "brief_by": "glm-4.7-flash",
+  "brief_from": "abstract",
   "brief_v": 4,
   "cross": false,
   "date": "2026-11-28",
@@ -7034,6 +8300,7 @@
   "why": [
    "magnetically heat"
   ],
+  "zh_brief": "为克服固定床反应器热惯性大的问题，研究制备了磁加热 Cu/ZnO 催化剂，将加热和催化功能解耦。CoFe 纳米颗粒被封装在铝硅酸盐壳中形成磁性载体，负载 Cu 和 ZnO 活性相。在 30–50 bar、200–300 °C 条件下测试，最佳催化剂甲醇重量时间产率约为 0.11 g MeOH /g cat ·h，选择性高达 50%。在 100 次加热/冷却循环中持续产甲醇，且磁加热容量保持不变。",
   "zh_method": "未交代供热方式",
   "zh_obj": "其他催化反应",
   "zh_title": "在磁加热 Cu/ZnO 催化剂上对 CO2 进行动态电解制甲醇"
@@ -7141,6 +8408,19 @@
   "zh_title": "超越 M−Nx 配位：通过 Mo–Au d–d 相互作用实现局部电荷重分布以促进高效电化学氮还原"
  },
  "10.1016/j.fuel.2026.142460": {
+  "ab_check_v": 2,
+  "ab_result": "retry",
+  "ab_source_checked_at": {
+   "Crossref": "2026-12-01",
+   "Europe PMC": "2026-12-01",
+   "OpenAlex": "2026-12-01"
+  },
+  "ab_sources_checked": [
+   "Crossref",
+   "Europe PMC",
+   "OpenAlex"
+  ],
+  "ab_try": "2026-12-01",
   "abstract": "",
   "authors": [
    "Mingrui Ma",
@@ -7421,11 +8701,11 @@
  },
  "10.1016/j.ijhydene.2026.158665": {
   "ab_check_v": 2,
-  "ab_result": "not_found",
+  "ab_result": "found",
   "ab_source_checked_at": {
    "Crossref": "2026-11-24",
    "Europe PMC": "2026-11-24",
-   "OpenAlex": "2026-11-24",
+   "OpenAlex": "2026-12-01",
    "Semantic Scholar": "2026-11-24"
   },
   "ab_sources_checked": [
@@ -7434,15 +8714,16 @@
    "OpenAlex",
    "Semantic Scholar"
   ],
-  "ab_try": "2026-11-24",
-  "abstract": "",
+  "ab_try": "2026-12-01",
+  "abstract": "Triply periodic minimal surface (TPMS) structures as a catalyst carrier are a perspective solution for compact reformers due to their high surface to volume ratio. In this work, the ammonia decomposition process is numerically investigated in a Schwarz-P TPMS-based reformer (10 mm unit cell) coated with a Ni / Al 2 O 3 catalyst. Catalyst layer thicknesses from 125 to 1000 μ m were analyzed across 623–923 K. The numerical predictions of ammonia conversion were validated against reference experimental data for a Ni / Al 2 O 3 catalyst from the references, demonstrating strong agreement with a mean absolute percentage deviation of less than 7%. The results show that catalyst layer thickness significantly influences reformer performance, particularly up to 500 μ m . However, further increases in thickness yield minimal improvements in ammonia decomposition process. This behavior indicates that for thicknesses greater than 500 μ m , the process becomes limited by internal mass transfer resistance, preventing the effective utilization of the additional catalyst volume.",
+  "abstract_source": "OpenAlex",
   "authors": [
    "Viacheslav Papkov",
    "Leonid Tartakovsky",
    "Dmitry Pashchenko"
   ],
   "brief_by": "glm-4.7-flash",
-  "brief_from": "title",
+  "brief_from": "abstract",
   "brief_v": 4,
   "cross": false,
   "date": "2026-11-24",
@@ -7465,6 +8746,7 @@
   "why": [
    "ammonia decomposition"
   ],
+  "zh_brief": "数值研究了 Schwarz-P TPMS 结构重整器中 Ni/Al2O3 催化剂层厚度（125 至 1000 μm）对氨分解传质的影响。在 623–923 K 范围内，模拟结果与参考实验数据吻合良好（平均绝对百分比偏差小于 7%）。结果表明，催化剂层厚度显著影响性能，但在 500 μm 以上时，由于内部传质阻力限制，进一步增加厚度对氨分解过程改善有限。",
   "zh_method": "未交代供热方式",
   "zh_obj": "氨分解制氢",
   "zh_title": "基于 TPMS 的重整器用于氨分解：Schwarz-P 拓扑下 Ni/Al2O3 催化剂厚度对传热传质的影响"
@@ -7688,7 +8970,7 @@
   "ab_source_checked_at": {
    "Crossref": "2026-11-09",
    "Europe PMC": "2026-11-29",
-   "OpenAlex": "2026-11-29",
+   "OpenAlex": "2026-12-01",
    "Semantic Scholar": "2026-11-26"
   },
   "ab_sources_checked": [
@@ -7697,7 +8979,7 @@
    "OpenAlex",
    "Semantic Scholar"
   ],
-  "ab_try": "2026-11-29",
+  "ab_try": "2026-12-01",
   "abstract": "",
   "authors": [
    "Mingfan Zhang",
@@ -7741,7 +9023,7 @@
   "ab_source_checked_at": {
    "Crossref": "2026-11-13",
    "Europe PMC": "2026-11-29",
-   "OpenAlex": "2026-11-29",
+   "OpenAlex": "2026-12-01",
    "Semantic Scholar": "2026-11-26"
   },
   "ab_sources_checked": [
@@ -7750,7 +9032,7 @@
    "OpenAlex",
    "Semantic Scholar"
   ],
-  "ab_try": "2026-11-29",
+  "ab_try": "2026-12-01",
   "abstract": "",
   "authors": [
    "Kangyao Sun",
@@ -8103,6 +9385,107 @@
   "zh_method": "电化学驱动，不等于床层焦耳热",
   "zh_obj": "电化学硝酸盐还原",
   "zh_title": "引导活性氢用于硝酸盐还原制氨的多维战略综述"
+ },
+ "10.1016/j.jcis.2026.140773": {
+  "ab_check_v": 2,
+  "ab_result": "found",
+  "ab_source_checked_at": {
+   "Europe PMC": "2026-12-01",
+   "OpenAlex": "2026-12-01"
+  },
+  "ab_sources_checked": [
+   "Europe PMC",
+   "OpenAlex"
+  ],
+  "ab_try": "2026-12-01",
+  "abstract": "The electrocatalytic nitrate reduction reaction (NO 3 RR) is a promising ammonia (NH 3 ) synthesis route, addressing nitrate pollution and avoiding the high energy consumption of the Haber-Bosch process. However, low selectivity, slow kinetics, and hydrogen evolution reaction (HER) competition limit the practical application of NO 3 RR. Herein, a tandem electrocatalyst Cu 0.2 Ni 0.2 @CT-700 was constructed via in-situ growth of Cu 0.2 Ni 0.2 bimetallic particles within carbon tubes (CTs), which were derived from low-cost halloysite nanotubes (HNTs). Under neutral conditions, Cu 0.2 Ni 0.2 @CT-700 achieved a Faradaic efficiency (FE) of 94.8% and an NH 3 yield of 17.2 mg h -1 cm -2 . The minimally changed NH 3 yield and FE after 18 cycles as well as consistent current density after operation in a flow cell (at an industrial current density of 470 mA cm -2 ) for 163 h demonstrated the excellent stability of Cu 0.2 Ni 0.2 @CT-700. Based on the mechanism investigation, Cu sites adsorbed and reduced nitrate (NO 3 - ) to nitrite (NO 2 - ), while Ni sites generated adsorbed hydrogen ( ⁎ H) via Volmer step to promote NO 2 - hydrogenation. Density functional theory (DFT) calculations confirmed that defects in CTs reduced NO 3 RR energy barriers and suppressed the HER. The abundant carbon defects, confinement effect, high hydrophilicity and conductivity of CTs derived from HNTs synergistically contributed to the enhanced NO 3 RR performance of Cu 0.2 Ni 0.2 @CT-700. Moreover, Cu 0.2 Ni 0.2 @CT-700 also exhibited excellent electrochemical performance as the cathode in the fabricated Zn-NO 3 - battery and achieved a maximum power density of 9.6 mW cm -2 . This work not only offers a cost-effective approach for constructing high-efficiency NO 3 RR catalysts, but also paves a new path for the utilization of HNTs in the electrocatalysis field.",
+  "abstract_source": "Europe PMC",
+  "authors": [
+   "Hao Zhang",
+   "Pengfei Zhang",
+   "Xin Yan",
+   "Hongji Zhang",
+   "Xiangchao Zhang",
+   "Yiguo Su",
+   "Chunfang Du"
+  ],
+  "brief_by": "glm-4-flash-250414",
+  "brief_from": "abstract",
+  "brief_v": 4,
+  "cross": false,
+  "date": "2026-11",
+  "doi": "10.1016/j.jcis.2026.140773",
+  "first_seen": "2026-12-01T00:08:12Z",
+  "id": "10.1016/j.jcis.2026.140773",
+  "kind": "journal",
+  "origin": "回填",
+  "score": 9,
+  "source": "Journal of Colloid and Interface Science",
+  "tier": "background",
+  "title": "Halloysite nanotube-templated carbon tubes confined copper‑nickel tandem sites: Interface synergy-boosted electrocatalytic nitrate-to-ammonia reduction",
+  "top": false,
+  "topics": [
+   "nh3"
+  ],
+  "url": "https://doi.org/10.1016/j.jcis.2026.140773",
+  "via": "Crossref",
+  "watch": [],
+  "why": [
+   "Haber-Bosch"
+  ],
+  "zh_brief": "电催化硝酸盐还原反应（NO3RR）是一种有前景的氨（NH3）合成路线，解决硝酸盐污染并避免哈伯-博施过程的高能耗。然而，低选择性、慢动力学和析氢反应（HER）竞争限制了 NO3RR 的实际应用。本研究构建了通过原位生长在碳管（CTs）内 Cu0.2Ni0.2双金属颗粒的串联电催化剂 Cu0.2Ni0.2@CT-700，碳管源自低成本埃洛石纳米管（HNTs）。在中性条件下，Cu0.2Ni0.2@CT-700 实现了 94.8% 的法拉第效率（FE）和 17.2 mg h-1 cm-2 的 NH3 产率。18 次循环后 NH3 产率和 FE 变化不大，以及 163 小时在流动池中运行（工业电流密度为 470 mA cm-2）后电流密度保持稳定，证明了 Cu0.2Ni0.2@CT-700 的优异稳定性。机制研究表明，Cu 位点吸附并还原硝酸盐（NO3-）至亚硝酸盐（NO2-），而 Ni 位点通过",
+  "zh_method": "电化学驱动，不等于床层焦耳热",
+  "zh_obj": "电化学硝酸盐还原；涉及Fe/铁体系",
+  "zh_title": "埃洛石纳米管模板碳管限域铜-镍串联位点：界面协同增强的电催化硝酸盐至氨还原"
+ },
+ "10.1016/j.jcis.2026.140835": {
+  "ab_check_v": 2,
+  "ab_result": "found",
+  "ab_source_checked_at": {
+   "Europe PMC": "2026-12-01",
+   "OpenAlex": "2026-12-01"
+  },
+  "ab_sources_checked": [
+   "Europe PMC",
+   "OpenAlex"
+  ],
+  "ab_try": "2026-12-01",
+  "abstract": "Here we report the construction of ultrafine ruthenium (Ru) nanoparticles anchored on cerium dioxide (CeO 2 ) supports with different morphologies (nanorods, nanopolyhedrons and nanocubes) tune the metal-support interfacial structure for boosting ammonia decomposition activity. The ultrafine Ru nanoparticles anchored on CeO 2 nanorods (Ru/CeO 2 -NR) exhibit the best catalytic activity toward ammonia decomposition, achieving a high hydrogen (H 2 ) yield rate of 1907 ± 18 mmol H2 g Ru -1 min -1 at 450 °C and 2368 ± 27 mmol H2 g Ru -1 min -1 at 500 °C with a gas hourly space velocity (GHSV) of 36,000 mL g cat. -1 h -1 , as well as excellent durability over a 100-h test. Comprehensive characterization results demonstrate that, in contrast to CeO 2 nanopolyhedrons enclosed by (100) and (111) facets and nanocubes enclosed by (100) facet, CeO 2 nanorods with dominantly exposed (111) and (110) facets can greatly trigger the electronic metal-support interaction (EMSI), leading to the formation of abundant oxygen vacancies (O v ) and enhanced electron transfer from Ru nanoparticle to CeO 2 -NR, consequently creating numerous interfacial active structures (Ru δ+ -O v -Ce 3+ ). These structures not only stabilize the Ru species to avoid sintering, but also endow the catalyst with greatly enhanced ammonia decomposition activity. On the one hand, the interfacial structures enable a largely increased number of basic sites and enhanced electron-donating capacity of Ru/CeO 2 -NR, which is beneficial for catalyzing ammonia activation and promoting NN recombination and desorption. On the other hand, the interfacial active sites with positively charged Ru species can effectively weaken the RuH bond strength, facilitating hydrogen desorption and migration at the Ru-CeO 2 interface, thus alleviating hydrogen poisoning and further accelerating reaction kinetics. This study provides insights into metal-support interface engineering for catalyst design in ammonia decomposition.",
+  "abstract_source": "Europe PMC",
+  "authors": [
+   "Shu Tang",
+   "Wenyi Li",
+   "Ya Wang",
+   "Haimin Zhang"
+  ],
+  "brief_by": "glm-4-flash-250414",
+  "brief_from": "abstract",
+  "brief_v": 4,
+  "cross": false,
+  "date": "2026-11",
+  "doi": "10.1016/j.jcis.2026.140835",
+  "first_seen": "2026-12-01T00:08:12Z",
+  "id": "10.1016/j.jcis.2026.140835",
+  "kind": "journal",
+  "origin": "回填",
+  "score": 9,
+  "source": "Journal of Colloid and Interface Science",
+  "tier": "background",
+  "title": "Regulating ammonia decomposition activity by engineering interface structure of ultrafine ruthenium nanoparticles anchored on cerium dioxide with different morphologies",
+  "top": false,
+  "topics": [
+   "nh3"
+  ],
+  "url": "https://doi.org/10.1016/j.jcis.2026.140835",
+  "via": "Crossref",
+  "watch": [],
+  "why": [
+   "ammonia decomposition"
+  ],
+  "zh_brief": "本研究报道了构建不同形貌（纳米棒、纳米多面体和纳米立方体）的二氧化铈（CeO2）载体上锚定的超细钌（Ru）纳米粒子，调节金属-载体界面结构以增强氨分解活性。锚定在 CeO2 纳米棒（Ru/CeO2-NR）上的超细 Ru 纳米粒子表现出最佳的催化活性，在 450 °C 和 500 °C、气体时空速（GHSV）为 36,000 mL gcat.-1 h-1 下，实现了 1907 ± 18 mmol H2 gRu-1 min-1 和 2368 ± 27 mmol H2 gRu-1 min-1 的高氢（H2）产率率，并在 100 小时测试中表现出优异的耐久性。综合表征结果表明，与被（100）和（111）晶面包围的 CeO2 纳米多面体和被（100）晶面包围的 CeO2 纳米立方体不同，具有主要暴露（111）和（110）晶面的 CeO2 纳米棒可以极大地触发电子金属-载体相互作用（EMSI），导致丰",
+  "zh_method": "未交代供热方式",
+  "zh_obj": "氨分解制氢；涉及Ru/钌体系",
+  "zh_title": "通过调控超细钌纳米粒子锚定在不同形貌二氧化铈上的界面结构来调节氨分解活性"
  },
  "10.1016/j.jcis.2026.141853": {
   "ab_check_v": 2,
@@ -8619,6 +10002,60 @@
   "zh_obj": "过程待核实",
   "zh_title": "异化硝酸还原为铵的微生物生态学及其对氮归宿的影响"
  },
+ "10.1016/j.jechem.2026.08.007": {
+  "ab_check_v": 2,
+  "ab_result": "retry",
+  "ab_source_checked_at": {
+   "Europe PMC": "2026-12-01",
+   "OpenAlex": "2026-12-01"
+  },
+  "ab_sources_checked": [
+   "Europe PMC",
+   "OpenAlex"
+  ],
+  "ab_try": "2026-12-01",
+  "abstract": "",
+  "authors": [
+   "Hewei Zhang",
+   "Zifan Zhu",
+   "Wei Wu",
+   "Jiajian Lin",
+   "Jiabei Song",
+   "Yutong Niu",
+   "Jinyu Ye",
+   "Abdullah N. Alodhayb",
+   "Yixi Zhuang",
+   "Zhou Chen",
+   "Wei Cheng"
+  ],
+  "brief_by": "glm-4-flash-250414",
+  "brief_from": "title",
+  "brief_v": 4,
+  "cross": false,
+  "date": "2026-11",
+  "doi": "10.1016/j.jechem.2026.08.007",
+  "first_seen": "2026-12-01T00:08:12Z",
+  "id": "10.1016/j.jechem.2026.08.007",
+  "kind": "journal",
+  "origin": "回填",
+  "score": 9,
+  "source": "Journal of Energy Chemistry",
+  "tier": "background",
+  "title": "Room-temperature synthesis of high-entropy metal sulfide nanobelts for electrocatalytic nitrate reduction",
+  "top": false,
+  "topics": [
+   "nh3"
+  ],
+  "url": "https://doi.org/10.1016/j.jechem.2026.08.007",
+  "via": "Crossref",
+  "watch": [],
+  "why": [
+   "nitrate reduction"
+  ],
+  "zh_method": "电化学驱动，不等于床层焦耳热",
+  "zh_obj": "电化学硝酸盐还原",
+  "zh_title": "室温合成高熵金属硫化物纳米带用于电催化硝酸盐还原"
+ },
  "10.1016/j.jechem.2026.10.046": {
   "ab_check_v": 2,
   "ab_result": "partial",
@@ -8782,7 +10219,7 @@
   "ab_source_checked_at": {
    "Crossref": "2026-11-12",
    "Europe PMC": "2026-11-29",
-   "OpenAlex": "2026-11-29",
+   "OpenAlex": "2026-12-01",
    "Semantic Scholar": "2026-11-26"
   },
   "ab_sources_checked": [
@@ -8791,7 +10228,7 @@
    "OpenAlex",
    "Semantic Scholar"
   ],
-  "ab_try": "2026-11-29",
+  "ab_try": "2026-12-01",
   "abstract": "",
   "authors": [
    "Xin Lin",
@@ -8835,6 +10272,48 @@
   "zh_method": "焦耳热用于制备",
   "zh_obj": "材料制备/结构调控",
   "zh_title": "闪蒸焦耳热驱动的 NiCoFe 中熵合金的制备具有 Mn 尾部定制的局部配位用于高效的氢生产和生物燃料升级"
+ },
+ "10.1016/j.jelechem.2026.120506": {
+  "abstract": "In order to carry out electrochemical nitrate reduction efficiently, the catalytic electrodes should be able to initiate the reaction at the surface of the electrode and further catalyze the transformation of the intermediates of nitrate to ammonia. In this work, Fe was added to a CuCo electrodeposited frame to fabricate CuCoFe/Ni foam cathodes for nitrate-to-ammonia conversion to further enhance intermediate hydrogenation and catalyst mass utilization. The CuCoFe electrode obtained by direct current (DC) electrodeposition removed 96.0% of NO3-N in 1 h and the maximum NO2-N accumulation was 4.5% with a faradaic efficiency of NH3 of 91.0%. The catalyst architecture was also controlled by pulse-reverse potential electrodeposition which reduced the amount of deposited catalyst and enhanced the electrochemically active surface area and interfacial charge transfer. The optimized pulse-reverse CuCoFe catalyst achieved the highest NO3-N removal of 96.82%, the lowest NO2-N peak of 3.75% and the lowest NH3 production mass normalized of 0.408 mmol h-1 mg-1, which is about 1.9 times that of the directly deposited CuCoFe electrode. Based on structural and electrochemical characterization, along with studies of the reduction of nitrite, it is suggested that the improved performance is due to the combined activities of Cu, Co and Fe. Cu promotes the activation of NO3 and the formation of NO2, while Co/Fe sites promote further hydrogenation of NO2, leading to greater consumption of the intermediate and increased selectivity towards ammonia. This design using Fe as a catalyst offers a potential mass efficient and intermediate-conversion approach to nitrate remediation and ammonia recovery with non-noble-metal electrodes.",
+  "authors": [
+   "Hossain Md Shamim",
+   "Linfeng Zhou",
+   "Hong-Shuang Li",
+   "Kaipei Qiu"
+  ],
+  "brief_by": "glm-4-flash-250414",
+  "brief_from": "abstract",
+  "brief_v": 4,
+  "cross": false,
+  "date": "2026-11",
+  "doi": "10.1016/j.jelechem.2026.120506",
+  "first_seen": "2026-10-29T08:07:55Z",
+  "id": "10.1016/j.jelechem.2026.120506",
+  "kind": "journal",
+  "origin": "回填",
+  "preprint": {
+   "id": "10.2139/ssrn.7070298",
+   "source": "SSRN",
+   "url": "https://doi.org/10.2139/ssrn.7070298"
+  },
+  "published_seen": "2026-12-01T00:08:12Z",
+  "score": 9,
+  "source": "Journal of Electroanalytical Chemistry",
+  "tier": "background",
+  "title": "Pulse electrodeposited Cu-Co-Fe trimetallic catalysts for highly efficient and selective electrochemical nitrate reduction to ammonia",
+  "top": false,
+  "topics": [
+   "nh3"
+  ],
+  "url": "https://doi.org/10.1016/j.jelechem.2026.120506",
+  "via": "Crossref",
+  "watch": [],
+  "why": [
+   "NH3 production"
+  ],
+  "zh_brief": "脉冲电沉积 Cu-Co-Fe 三金属催化剂用于高效和选择性地电化学将硝酸盐还原为氨。通过在 CuCo 电沉积骨架中添加 Fe 制备 CuCoFe/Ni 泡沫阴极，以进一步增强中间氢化和催化剂质量利用率。直接电流（DC）电沉积的 CuCoFe 电极在 1 小时内去除 96.0% 的 NO3-N，最大 NO2-N 积累为 4.5%，氨的法拉第效率为 91.0%。催化剂结构也通过脉冲反向电位电沉积进行控制，减少了沉积催化剂的量，并增强了电化学活性表面积和界面电荷转移。优化的脉冲反向 CuCoFe 催化剂实现了 96.82% 的 NO3-N 去除，NO2-N 峰值最低为 3.75%，氨生产质量归一化为 0.408 mmol h-1 mg-1，约为直接沉积 CuCoFe 电极的 1.9 倍。基于结构和电化学表征，以及亚硝酸盐还原研究，表明改进的性能是由于 Cu、Co 和 Fe 的综合活性。Cu 促进",
+  "zh_method": "电化学驱动，不等于床层焦耳热",
+  "zh_obj": "电化学硝酸盐还原；涉及Fe/铁体系"
  },
  "10.1016/j.jenvman.2026.131297": {
   "abstract": "With cumulative spent lithium-ion battery (LIB) waste projected to exceed 11 million tonnes by 2030, rapid and low-carbon regeneration technologies are increasingly important for securing secondary resources. Joule heating provides heating and cooling rates of 103-105 K s-1 and millisecond-to-second thermal exposure, enabling impurity removal, lattice reconstruction and non-equilibrium defect regulation while limiting prolonged diffusion and side reactions. This review critically synthesizes Joule heating-enabled recycling, regeneration and upcycling of spent LIB anodes and cathodes, together with the underlying mechanisms, industrial barriers and environmental implications. Representative graphite-regeneration studies report >99% removal of Li and transition metal contaminants using only 0.1 M HCl, with regenerated or upcycled graphite delivering approximately 351-459 mAh·g-1. For cathodes, Joule heating direct regeneration restored spent LiCoO2 from 103.9 to 133 mAh·g-1 within 8 s. Quantitative TEA and LCA further indicate that representative graphite regeneration routes require approximately 1.05-15.38 MJ kg-1 and cost $1.48-5.79 kg-1, with greenhouse gas (GHG) reductions of up to 98% depending on the comparator and system boundary. Joule heating assisted cathode recycling has reported 72-82% lower GHG emissions than conventional benchmarks. However, most demonstrations remain at laboratory or gram scale. This review identifies spent graphite regeneration as the most immediately deployable field and cathode direct regeneration as a high-value but more feedstock-sensitive target, while emphasizing adaptive process control, transparent LCA/TEA boundaries and responsible scale-up as priorities for industrial translation.",
@@ -9189,11 +10668,11 @@
  },
  "10.1016/j.jhazmat.2026.144333": {
   "ab_check_v": 2,
-  "ab_result": "not_found",
+  "ab_result": "found",
   "ab_source_checked_at": {
    "Crossref": "2026-11-24",
-   "Europe PMC": "2026-11-24",
-   "OpenAlex": "2026-11-24",
+   "Europe PMC": "2026-12-01",
+   "OpenAlex": "2026-12-01",
    "Semantic Scholar": "2026-11-24"
   },
   "ab_sources_checked": [
@@ -9202,8 +10681,9 @@
    "OpenAlex",
    "Semantic Scholar"
   ],
-  "ab_try": "2026-11-24",
-  "abstract": "",
+  "ab_try": "2026-12-01",
+  "abstract": "Traditionally, recycling spent lithium iron phosphate (SLFP) requires energy-intensive calcination to eliminate organic binders and enhance metal leaching. We completely bypassed pre-calcination by co-treating SLFP with fly ash (FA) using an ultra-rapid, low-carbon flash Joule heating (FJH) strategy. Changes in Fe speciation and in the detectable crystallinity of the SLFP-FA mixture after FJH were examined. The results demonstrated that products prepared with pre-calcined SLFP showed more pronounced crystalline reflections and lower Al and Fe leaching efficiencies, while Li leaching remained high. After FJH at 1800 °C for 8 s, 99.66% of Al, 76.02% of Fe, and 99.89% of Li were leached. Conversely, pre-calcination decreased the leaching rates of Al and Fe to 63.52% and 45.84%. XPS results suggest that Fe 2 + and Li + may contribute to charge compensation and network modification during aluminosilicate transformation. This study establishes that the \"no-calcination-FJH\" paradigm achieves exceptional energy efficiency and highly selective co-utilization of dual-hazardous wastes, offering a transformative, low-carbon pathway for sustainable resource recovery.'",
+  "abstract_source": "Europe PMC",
   "authors": [
    "Siqi Jiang",
    "Bonan Liu",
@@ -9212,7 +10692,7 @@
    "Aimin Li"
   ],
   "brief_by": "glm-4.7-flash",
-  "brief_from": "title",
+  "brief_from": "abstract",
   "brief_v": 4,
   "cross": false,
   "date": "2026-11",
@@ -9221,9 +10701,9 @@
   "id": "10.1016/j.jhazmat.2026.144333",
   "kind": "journal",
   "origin": "日常",
-  "score": 6,
+  "score": 18,
   "source": "Journal of Hazardous Materials",
-  "tier": "background",
+  "tier": "transferable",
   "title": "Bypassing Pre-Calcination: Ultra-Fast Co-Vitrification of Spent LiFePO4 and Fly Ash under Flash Joule Heating",
   "top": false,
   "topics": [
@@ -9235,8 +10715,9 @@
   "why": [
    "Joule Heat"
   ],
+  "zh_brief": "研究采用闪蒸焦耳热策略共处理废锂铁磷酸盐与飞灰，绕过了传统的预煅烧步骤。在 1800 °C 下加热 8 秒后，实现了 99.66% 的 Al、76.02% 的 Fe 和 99.89% 的 Li 的浸出率，显著优于预煅烧工艺。XPS 结果表明 Fe2+ 和 Li+ 在铝硅酸盐转化过程中起到电荷补偿和网络修饰的作用。",
   "zh_method": "焦耳热用于制备",
-  "zh_obj": "材料制备/结构调控",
+  "zh_obj": "材料制备/结构调控；涉及Fe/铁体系",
   "zh_title": "绕过预煅烧：闪蒸焦耳热下废 LiFePO4 和飞灰的超快速钴玻璃化"
  },
  "10.1016/j.jiec.2026.11.006": {
@@ -9386,6 +10867,50 @@
   "zh_method": "电化学驱动，不等于床层焦耳热",
   "zh_obj": "其他催化反应",
   "zh_title": "通过钴单原子增强的 Cu-Cu2O 矩阵异质界面优化氮中间体亲和力和加氢过程用于氨电合成"
+ },
+ "10.1016/j.jpowsour.2026.241060": {
+  "ab_check_v": 2,
+  "ab_result": "retry",
+  "ab_source_checked_at": {
+   "Europe PMC": "2026-12-01",
+   "OpenAlex": "2026-12-01"
+  },
+  "ab_sources_checked": [
+   "Europe PMC",
+   "OpenAlex"
+  ],
+  "ab_try": "2026-12-01",
+  "abstract": "",
+  "authors": [
+   "Jia Yu",
+   "Kaiqiang Xu",
+   "Sheng Han"
+  ],
+  "brief_by": "glm-4-flash-250414",
+  "brief_from": "title",
+  "brief_v": 4,
+  "cross": false,
+  "date": "2026-11",
+  "doi": "10.1016/j.jpowsour.2026.241060",
+  "first_seen": "2026-12-01T00:08:12Z",
+  "id": "10.1016/j.jpowsour.2026.241060",
+  "kind": "journal",
+  "origin": "回填",
+  "score": 6,
+  "source": "Journal of Power Sources",
+  "tier": "background",
+  "title": "N-doped carbon-supported Co-Nx nanoclusters for efficient oxygen reduction in direct ammonia borane fuel cells",
+  "top": false,
+  "topics": [
+   "nh3"
+  ],
+  "url": "https://doi.org/10.1016/j.jpowsour.2026.241060",
+  "via": "Crossref",
+  "watch": [],
+  "why": [],
+  "zh_method": "未交代供热方式",
+  "zh_obj": "氨硼烷水解；涉及碳材料",
+  "zh_title": "氮掺杂碳负载的钴-Nx纳米簇用于直接氨硼烷燃料电池中的高效氧还原"
  },
  "10.1016/j.jpowsour.2026.241904": {
   "ab_check_v": 2,
@@ -9540,13 +11065,58 @@
   "zh_method": "未交代供热方式",
   "zh_obj": "过程待核实"
  },
+ "10.1016/j.matlet.2026.141436": {
+  "ab_check_v": 2,
+  "ab_result": "retry",
+  "ab_source_checked_at": {
+   "Europe PMC": "2026-12-01",
+   "OpenAlex": "2026-12-01"
+  },
+  "ab_sources_checked": [
+   "Europe PMC",
+   "OpenAlex"
+  ],
+  "ab_try": "2026-12-01",
+  "abstract": "",
+  "authors": [
+   "Qihai Lu",
+   "Yaotong Ma",
+   "Jijie Zhao",
+   "Junmei Liu"
+  ],
+  "brief_by": "glm-4-flash-250414",
+  "brief_from": "title",
+  "brief_v": 4,
+  "cross": false,
+  "date": "2026-11",
+  "doi": "10.1016/j.matlet.2026.141436",
+  "first_seen": "2026-12-01T00:08:12Z",
+  "id": "10.1016/j.matlet.2026.141436",
+  "kind": "journal",
+  "origin": "回填",
+  "score": 6,
+  "source": "Materials Letters",
+  "tier": "background",
+  "title": "Controlled synthesis of Sb2O3-Sb2S3 core-shell nanospheres for enhanced ammonia gas sensing",
+  "top": false,
+  "topics": [
+   "nh3"
+  ],
+  "url": "https://doi.org/10.1016/j.matlet.2026.141436",
+  "via": "Crossref",
+  "watch": [],
+  "why": [],
+  "zh_method": "未交代供热方式",
+  "zh_obj": "氨相关分离/检测/资源系统（非制氨反应证据）",
+  "zh_title": "可控合成 Sb2O3-Sb2S3 核壳纳米球以增强氨气传感"
+ },
  "10.1016/j.matlet.2026.141936": {
   "ab_check_v": 2,
   "ab_result": "partial",
   "ab_source_checked_at": {
    "Crossref": "2026-11-03",
    "Europe PMC": "2026-11-29",
-   "OpenAlex": "2026-11-29",
+   "OpenAlex": "2026-12-01",
    "Semantic Scholar": "2026-11-26"
   },
   "ab_sources_checked": [
@@ -9555,7 +11125,7 @@
    "OpenAlex",
    "Semantic Scholar"
   ],
-  "ab_try": "2026-11-29",
+  "ab_try": "2026-12-01",
   "abstract": "",
   "authors": [
    "Zichun Wang",
@@ -9599,7 +11169,7 @@
   "ab_source_checked_at": {
    "Crossref": "2026-11-17",
    "Europe PMC": "2026-11-29",
-   "OpenAlex": "2026-11-29",
+   "OpenAlex": "2026-12-01",
    "Semantic Scholar": "2026-11-26"
   },
   "ab_sources_checked": [
@@ -9608,7 +11178,7 @@
    "OpenAlex",
    "Semantic Scholar"
   ],
-  "ab_try": "2026-11-29",
+  "ab_try": "2026-12-01",
   "abstract": "",
   "authors": [
    "Huiming Ning",
@@ -9743,6 +11313,146 @@
   "zh_method": "电化学驱动，不等于床层焦耳热",
   "zh_obj": "其他催化反应；涉及Fe/铁体系",
   "zh_title": "快速焦耳加热实现氟掺杂铜电催化剂用于CO2电还原增强C–C偶联"
+ },
+ "10.1016/j.mattod.2026.103526": {
+  "ab_check_v": 2,
+  "ab_result": "retry",
+  "ab_source_checked_at": {
+   "Europe PMC": "2026-12-01",
+   "OpenAlex": "2026-12-01"
+  },
+  "ab_sources_checked": [
+   "Europe PMC",
+   "OpenAlex"
+  ],
+  "ab_try": "2026-12-01",
+  "abstract": "",
+  "authors": [
+   "Muyun Zheng",
+   "Lichen Yang",
+   "Yuchi Wan",
+   "Zheng-Hong Huang",
+   "Feiyu Kang",
+   "Ruitao Lv"
+  ],
+  "brief_by": "glm-4-flash-250414",
+  "brief_from": "title",
+  "brief_v": 4,
+  "cross": false,
+  "date": "2026-11",
+  "doi": "10.1016/j.mattod.2026.103526",
+  "first_seen": "2026-12-01T00:08:12Z",
+  "id": "10.1016/j.mattod.2026.103526",
+  "kind": "journal",
+  "origin": "回填",
+  "score": 6,
+  "source": "Materials Today",
+  "tier": "background",
+  "title": "Coordination effect modulates surface metal coverage for boosting nitrate electroreduction to ammonia",
+  "top": false,
+  "topics": [
+   "nh3"
+  ],
+  "url": "https://doi.org/10.1016/j.mattod.2026.103526",
+  "via": "Crossref",
+  "watch": [],
+  "why": [],
+  "zh_method": "电化学驱动，不等于床层焦耳热",
+  "zh_obj": "电化学硝酸盐还原",
+  "zh_title": "配位效应调节表面金属覆盖度以提升硝酸电还原为氨"
+ },
+ "10.1016/j.mcat.2026.116307": {
+  "ab_check_v": 2,
+  "ab_result": "retry",
+  "ab_source_checked_at": {
+   "Europe PMC": "2026-12-01",
+   "OpenAlex": "2026-12-01"
+  },
+  "ab_sources_checked": [
+   "Europe PMC",
+   "OpenAlex"
+  ],
+  "ab_try": "2026-12-01",
+  "abstract": "",
+  "authors": [
+   "Atiya Banerjee",
+   "Yu Yuan",
+   "Shengli Zou"
+  ],
+  "brief_by": "glm-4-flash-250414",
+  "brief_from": "title",
+  "brief_v": 4,
+  "cross": false,
+  "date": "2026-11",
+  "doi": "10.1016/j.mcat.2026.116307",
+  "first_seen": "2026-12-01T00:08:12Z",
+  "id": "10.1016/j.mcat.2026.116307",
+  "kind": "journal",
+  "origin": "回填",
+  "score": 9,
+  "source": "Molecular Catalysis",
+  "tier": "background",
+  "title": "Cooperative H₂ activation by N₂-bound boron-containing frustrated Lewis pairs: theoretical insights into initial step leading to N2 reduction",
+  "top": false,
+  "topics": [
+   "nh3"
+  ],
+  "url": "https://doi.org/10.1016/j.mcat.2026.116307",
+  "via": "Crossref",
+  "watch": [],
+  "why": [
+   "N2 reduction"
+  ],
+  "zh_method": "未交代供热方式",
+  "zh_obj": "过程待核实",
+  "zh_title": "协同 H₂ 活化：含氮硼杂化的 frustrated Lewis 对合作活化：理论洞察氮还原初始步骤"
+ },
+ "10.1016/j.mcat.2026.116351": {
+  "ab_check_v": 2,
+  "ab_result": "retry",
+  "ab_source_checked_at": {
+   "Europe PMC": "2026-12-01",
+   "OpenAlex": "2026-12-01"
+  },
+  "ab_sources_checked": [
+   "Europe PMC",
+   "OpenAlex"
+  ],
+  "ab_try": "2026-12-01",
+  "abstract": "",
+  "authors": [
+   "Pradeep Kumar Yadav",
+   "Shreepad Gunge",
+   "Laltu Chandra",
+   "Goutam Deo"
+  ],
+  "brief_by": "glm-4-flash-250414",
+  "brief_from": "title",
+  "brief_v": 4,
+  "cross": false,
+  "date": "2026-11",
+  "doi": "10.1016/j.mcat.2026.116351",
+  "first_seen": "2026-12-01T00:08:12Z",
+  "id": "10.1016/j.mcat.2026.116351",
+  "kind": "journal",
+  "origin": "回填",
+  "score": 9,
+  "source": "Molecular Catalysis",
+  "tier": "background",
+  "title": "Ni loading and Fe-modification in high temperature calcined Ni-Al2O3 catalysts for efficient NH3 decomposition",
+  "top": false,
+  "topics": [
+   "nh3"
+  ],
+  "url": "https://doi.org/10.1016/j.mcat.2026.116351",
+  "via": "Crossref",
+  "watch": [],
+  "why": [
+   "NH3 decomposition"
+  ],
+  "zh_method": "未交代供热方式",
+  "zh_obj": "过程待核实",
+  "zh_title": "Ni 负载和 Fe 修饰的高温焙烧 Ni-Al2O3 催化剂用于高效 NH3 分解"
  },
  "10.1016/j.mcat.2026.116400": {
   "ab_check_v": 2,
@@ -10059,6 +11769,56 @@
   "zh_method": "未交代供热方式",
   "zh_obj": "其他催化反应"
  },
+ "10.1016/j.mtphys.2026.102239": {
+  "ab_check_v": 2,
+  "ab_result": "retry",
+  "ab_source_checked_at": {
+   "Europe PMC": "2026-12-01",
+   "OpenAlex": "2026-12-01"
+  },
+  "ab_sources_checked": [
+   "Europe PMC",
+   "OpenAlex"
+  ],
+  "ab_try": "2026-12-01",
+  "abstract": "",
+  "authors": [
+   "Xuan Zhang",
+   "Xuguang An",
+   "Jing Zhang",
+   "Qian Liu",
+   "Lisi Xie",
+   "Zhao Li",
+   "Xiaolei Li",
+   "Weitang Yao",
+   "Qingquan Kong"
+  ],
+  "brief_by": "glm-4-flash-250414",
+  "brief_from": "title",
+  "brief_v": 4,
+  "cross": false,
+  "date": "2026-11",
+  "doi": "10.1016/j.mtphys.2026.102239",
+  "first_seen": "2026-12-01T00:08:12Z",
+  "id": "10.1016/j.mtphys.2026.102239",
+  "kind": "journal",
+  "origin": "回填",
+  "score": 6,
+  "source": "Materials Today Physics",
+  "tier": "background",
+  "title": "Self-supported Fe-doped CoMoO4 nanoarray as high-efficiency electrocatalyst for the electrochemical reduction of nitrite to ammonia",
+  "top": false,
+  "topics": [
+   "nh3"
+  ],
+  "url": "https://doi.org/10.1016/j.mtphys.2026.102239",
+  "via": "Crossref",
+  "watch": [],
+  "why": [],
+  "zh_method": "电化学驱动，不等于床层焦耳热",
+  "zh_obj": "电化学亚硝酸盐还原；涉及Fe/铁体系",
+  "zh_title": "自支撑的 Fe 掺杂 CoMoO4 纳米阵列作为高效电催化剂用于亚硝酸盐电化学还原为氨"
+ },
  "10.1016/j.mtsust.2026.101498": {
   "ab_check_v": 2,
   "ab_result": "not_found",
@@ -10146,6 +11906,100 @@
   "zh_obj": "氨分解制氢",
   "zh_title": "使用不完全搅拌反应器网络方法模拟氨燃烧器排放"
  },
+ "10.1016/j.seppur.2026.139673": {
+  "ab_check_v": 2,
+  "ab_result": "retry",
+  "ab_source_checked_at": {
+   "Europe PMC": "2026-12-01",
+   "OpenAlex": "2026-12-01"
+  },
+  "ab_sources_checked": [
+   "Europe PMC",
+   "OpenAlex"
+  ],
+  "ab_try": "2026-12-01",
+  "abstract": "",
+  "authors": [
+   "Onyeagoro Robinson Uzochukwu",
+   "Lin Chen",
+   "Xuanxing Chen",
+   "Muhaned Maysrah",
+   "Liang Zhu"
+  ],
+  "brief_by": "glm-4-flash-250414",
+  "brief_from": "title",
+  "brief_v": 4,
+  "cross": false,
+  "date": "2026-11",
+  "doi": "10.1016/j.seppur.2026.139673",
+  "first_seen": "2026-12-01T00:08:12Z",
+  "id": "10.1016/j.seppur.2026.139673",
+  "kind": "journal",
+  "origin": "回填",
+  "score": 6,
+  "source": "Separation and Purification Technology",
+  "tier": "background",
+  "title": "Ammonia stripping and water recovery in a three-compartment membrane distillation system with in situ lithium carbonate precipitation",
+  "top": false,
+  "topics": [
+   "nh3"
+  ],
+  "url": "https://doi.org/10.1016/j.seppur.2026.139673",
+  "via": "Crossref",
+  "watch": [],
+  "why": [],
+  "zh_method": "未交代供热方式",
+  "zh_obj": "氨相关分离/检测/资源系统（非制氨反应证据）",
+  "zh_title": "三室膜蒸馏系统中氨解吸和水回收：原位碳酸锂沉淀"
+ },
+ "10.1016/j.seppur.2026.139821": {
+  "ab_check_v": 2,
+  "ab_result": "retry",
+  "ab_source_checked_at": {
+   "Europe PMC": "2026-12-01",
+   "OpenAlex": "2026-12-01"
+  },
+  "ab_sources_checked": [
+   "Europe PMC",
+   "OpenAlex"
+  ],
+  "ab_try": "2026-12-01",
+  "abstract": "",
+  "authors": [
+   "Jing Zhang",
+   "Dongxu Han",
+   "Yuyu Wang",
+   "Boxia Liu",
+   "Zhi Song"
+  ],
+  "brief_by": "glm-4-flash-250414",
+  "brief_from": "title",
+  "brief_v": 4,
+  "cross": false,
+  "date": "2026-11",
+  "doi": "10.1016/j.seppur.2026.139821",
+  "first_seen": "2026-12-01T00:08:12Z",
+  "id": "10.1016/j.seppur.2026.139821",
+  "kind": "journal",
+  "origin": "回填",
+  "score": 9,
+  "source": "Separation and Purification Technology",
+  "tier": "background",
+  "title": "P-d orbital hybridization induced electronic reconfiguration at the CuIn heterointerface for electrocatalytic nitrate reduction to ammonia",
+  "top": false,
+  "topics": [
+   "nh3"
+  ],
+  "url": "https://doi.org/10.1016/j.seppur.2026.139821",
+  "via": "Crossref",
+  "watch": [],
+  "why": [
+   "nitrate reduction"
+  ],
+  "zh_method": "电化学驱动，不等于床层焦耳热",
+  "zh_obj": "电化学硝酸盐还原",
+  "zh_title": "P-d 轨道杂化诱导 CuIn 异质界面电子重构用于电催化硝酸还原为氨"
+ },
  "10.1016/j.seppur.2026.141004": {
   "ab_check_v": 2,
   "ab_result": "found",
@@ -10200,11 +12054,11 @@
  },
  "10.1016/j.seppur.2026.141054": {
   "ab_check_v": 2,
-  "ab_result": "not_found",
+  "ab_result": "retry",
   "ab_source_checked_at": {
    "Crossref": "2026-11-24",
-   "Europe PMC": "2026-11-24",
-   "OpenAlex": "2026-11-24",
+   "Europe PMC": "2026-12-01",
+   "OpenAlex": "2026-12-01",
    "Semantic Scholar": "2026-11-24"
   },
   "ab_sources_checked": [
@@ -10213,7 +12067,7 @@
    "OpenAlex",
    "Semantic Scholar"
   ],
-  "ab_try": "2026-11-24",
+  "ab_try": "2026-12-01",
   "abstract": "",
   "authors": [
    "Rui Wang",
@@ -10285,13 +12139,61 @@
   "zh_obj": "氨分解制氢",
   "zh_title": "销售氢、氨和甲醇的每小时碳强度在排放感知调度下"
  },
+ "10.1016/j.snb.2026.140191": {
+  "ab_check_v": 2,
+  "ab_result": "found",
+  "ab_source_checked_at": {
+   "OpenAlex": "2026-12-01"
+  },
+  "ab_sources_checked": [
+   "OpenAlex"
+  ],
+  "ab_try": "2026-12-01",
+  "abstract": "Achieving selective and stable ammonia sensing with graphene remains challenging because covalent functionalization, while enhancing molecular anchoring, typically introduces irreversible defects that lead to hydrogen interference and structural degradation. Here, we present a defect-controlled covalent anchoring strategy that enables hydrogen-interference-suppressed and Joule-heating-stable ammonia detection using chemical vapor deposited (CVD) graphene. By combining optimized UV–ozone pretreatment with a post-reduction process, cobalt(II) 2,9,16,23-tetra(carboxy)phthalocyanine (CoPc) can be immobilized without significantly damaging the graphene lattice, forming well-defined covalent bonds while maintaining high carrier mobility. The resulting sensor shows < 5 % performance degradation over 100 days, effectively suppresses hydrogen and humidity interference, and achieves an ultralow detection limit of 37.9 ppb for NH 3 with a fast response/recovery (87 s/5 min at 473 K). X-ray absorption near-edge structure and molecular dynamics simulations reveal a lying-flat CoPc configuration and suppressed molecular diffusion, clarifying the origin of long-term stability and selective NH 3 response. Moreover, the covalently modified graphene endures strong electric fields, enabling self-Joule-heated, low-power operation without external heaters. This defect-controlled covalent functionalization concept offers a potentially transferable route to chemically robust and energy-efficient graphene platforms for IoT-based environmental and healthcare diagnostics.",
+  "abstract_source": "OpenAlex",
+  "authors": [
+   "Yuxiang Shen",
+   "Jun Terao",
+   "Tomohiro Iwai",
+   "Ryo Toyoshima",
+   "Ken Uchida"
+  ],
+  "brief_by": "glm-4.7-flash",
+  "brief_from": "abstract",
+  "brief_v": 4,
+  "cross": false,
+  "date": "2026-11",
+  "doi": "10.1016/j.snb.2026.140191",
+  "first_seen": "2026-12-01T00:08:12Z",
+  "id": "10.1016/j.snb.2026.140191",
+  "kind": "journal",
+  "origin": "回填",
+  "score": 18,
+  "source": "Sensors and Actuators B: Chemical",
+  "tier": "transferable",
+  "title": "Defect-controlled covalent anchoring of graphene for hydrogen-interference-suppressed and Joule-heating-stable ammonia detection",
+  "top": false,
+  "topics": [
+   "joule"
+  ],
+  "url": "https://doi.org/10.1016/j.snb.2026.140191",
+  "via": "Crossref",
+  "watch": [],
+  "why": [
+   "Joule-heat"
+  ],
+  "zh_brief": "提出了一种缺陷控制的共价锚定策略，利用化学气相沉积石墨烯实现氨气检测。通过优化紫外-臭氧预处理和后还原过程，将钴(II)四羧基酞菁固定在石墨烯上，形成共价键的同时保持高载流子迁移率。该传感器在 100 天内性能下降小于 5%，有效抑制氢气和湿度干扰，检测限低至 37.9 ppb，且无需外部加热器即可实现自焦耳加热。",
+  "zh_method": "反应阶段焦耳/电阻供热",
+  "zh_obj": "过程待核实；涉及碳材料",
+  "zh_title": "缺陷控制的共价锚定石墨烯用于氢干扰抑制和焦耳加热稳定的氨气检测"
+ },
  "10.1016/j.surfcoat.2026.134133": {
   "ab_check_v": 2,
   "ab_result": "partial",
   "ab_source_checked_at": {
    "Crossref": "2026-11-09",
    "Europe PMC": "2026-11-29",
-   "OpenAlex": "2026-11-29",
+   "OpenAlex": "2026-12-01",
    "Semantic Scholar": "2026-11-26"
   },
   "ab_sources_checked": [
@@ -10300,7 +12202,7 @@
    "OpenAlex",
    "Semantic Scholar"
   ],
-  "ab_try": "2026-11-29",
+  "ab_try": "2026-12-01",
   "abstract": "",
   "authors": [
    "Junren Xiang",
@@ -10338,6 +12240,57 @@
   "zh_method": "未交代供热方式",
   "zh_obj": "材料制备/结构调控；涉及原子层沉积",
   "zh_title": "挡板诱导的解团聚实现旋转原子层沉积中的均匀纳米颗粒涂层"
+ },
+ "10.1016/j.surfin.2026.111023": {
+  "ab_check_v": 2,
+  "ab_result": "retry",
+  "ab_source_checked_at": {
+   "Europe PMC": "2026-12-01",
+   "OpenAlex": "2026-12-01"
+  },
+  "ab_sources_checked": [
+   "Europe PMC",
+   "OpenAlex"
+  ],
+  "ab_try": "2026-12-01",
+  "abstract": "",
+  "authors": [
+   "Zeyu Wang",
+   "Lili Sun",
+   "Xiaowei Chen",
+   "Xiangxuan Meng",
+   "Weiwei Zhang",
+   "Wolong Li",
+   "Yongcun Li",
+   "Yong Wang"
+  ],
+  "brief_by": "glm-4-flash-250414",
+  "brief_from": "title",
+  "brief_v": 4,
+  "cross": false,
+  "date": "2026-11",
+  "doi": "10.1016/j.surfin.2026.111023",
+  "first_seen": "2026-12-01T00:08:12Z",
+  "id": "10.1016/j.surfin.2026.111023",
+  "kind": "journal",
+  "origin": "回填",
+  "score": 9,
+  "source": "Surfaces and Interfaces",
+  "tier": "background",
+  "title": "Structure activity relationships of 3d transition metal single atom catalysts on g-C2N2 for nitrogen reduction reaction: A DFT study",
+  "top": false,
+  "topics": [
+   "nh3"
+  ],
+  "url": "https://doi.org/10.1016/j.surfin.2026.111023",
+  "via": "Crossref",
+  "watch": [],
+  "why": [
+   "nitrogen reduction reaction"
+  ],
+  "zh_method": "未交代供热方式",
+  "zh_obj": "制氨路线未明确",
+  "zh_title": "3d 过渡金属单原子催化剂在 g-C2N2 上对氮还原反应的结构-活性关系：一种 DFT 研究"
  },
  "10.1016/j.surfin.2026.111204": {
   "ab_check_v": 2,
@@ -12349,27 +14302,28 @@
  },
  "10.1038/s41598-026-83080-7": {
   "ab_check_v": 2,
-  "ab_result": "retry",
+  "ab_result": "found",
   "ab_source_checked_at": {
    "Crossref": "2026-11-29",
    "Europe PMC": "2026-11-29",
-   "OpenAlex": "2026-11-29"
+   "OpenAlex": "2026-12-01"
   },
   "ab_sources_checked": [
    "Crossref",
    "Europe PMC",
    "OpenAlex"
   ],
-  "ab_try": "2026-11-29",
-  "abstract": "",
+  "ab_try": "2026-12-01",
+  "abstract": "A directly heated catalytic bed, in which a resistive film beneath a Pt-Pd washcoat on a ceramic honeycomb heats the catalyst by the Joule effect, was evaluated for the oxidation of toluene and acetaldehyde. The catalyst surface temperature varied linearly with the applied voltage (T = 5.3 V − 117.1, R 2 = 0.998) and reached about 80–90% of its steady-state rise within 10 min. At a space velocity of 3609 h −1 ​​,90% destruction of toluene and acetaldehyde required specific energy inputs of 0.12 and 0.16 kWh m −2 , respectively. Destruction efficiency decreased with increasing inlet concentration and space velocity. CO remained below 2 ppm in all runs. Toluene was converted to CO 2 with 78–86% selectivity, whereas acetaldehyde required a catalyst temperature of at least 250 °C for more than 90% CO 2 selectivity, and up to 36% of its carbon formed partially oxidized intermediates below 220 °C. Water vapor (0.3–2.0 vol%) slightly delayed the light-off of toluene but did not affect steady-state performance at 200 °C or above. The apparent activation energies were 41 ± 10 kJ mol −1 for toluene and 30 ± 12 kJ mol −1 for acetaldehyde; these values are influenced by external and internal mass transfer. Direct Joule heating offers rapid and precisely controllable VOC abatement, provided that the bed is pre-heated and operated at a temperature chosen for mineralization rather than for destruction alone.",
+  "abstract_source": "OpenAlex",
   "authors": [
    "Chung-Liang Chang",
    "Cheng-Ping Chang",
    "Hung-Ting Chen",
    "Tser-Sheng Lin"
   ],
-  "brief_by": "glm-4-flash-250414",
-  "brief_from": "title",
+  "brief_by": "glm-4.7-flash",
+  "brief_from": "abstract",
   "brief_v": 4,
   "cross": false,
   "date": "2026-11-29",
@@ -12392,8 +14346,9 @@
   "why": [
    "Joule heat"
   ],
+  "zh_brief": "在陶瓷蜂窝载体上涂覆 Pt-Pd 洗涂层的催化床通过焦耳效应加热，用于氧化甲苯和乙醛。催化床表面温度随施加电压线性变化，在 10 分钟内达到约 80–90% 的稳态升温。在空速为 3609 h−1 时，甲苯和乙醛的 90% 破坏所需比能量输入分别为 0.12 和 0.16 kWh m−2。CO 浓度始终低于 2 ppm，甲苯转化选择率为 78–86%，乙醛在 250 °C 以上时 CO2 选择性超过 90%。",
   "zh_method": "反应阶段焦耳/电阻供热",
-  "zh_obj": "过程待核实",
+  "zh_obj": "其他催化反应",
   "zh_title": "利用焦耳热直接加热催化床进行挥发性有机化合物的高效去除"
  },
  "10.1038/s41893-026-01981-x": {
@@ -14244,7 +16199,7 @@
   "ab_result": "partial",
   "ab_source_checked_at": {
    "Europe PMC": "2026-11-29",
-   "OpenAlex": "2026-11-29",
+   "OpenAlex": "2026-12-01",
    "Semantic Scholar": "2026-11-26"
   },
   "ab_sources_checked": [
@@ -14252,7 +16207,7 @@
    "OpenAlex",
    "Semantic Scholar"
   ],
-  "ab_try": "2026-11-29",
+  "ab_try": "2026-12-01",
   "abstract": "",
   "authors": [
    "Sébastien Paloc",
@@ -15393,6 +17348,19 @@
   "zh_title": "揭示M₂CO₂ MXene负载单原子催化剂硝酸盐电还原活性起源：结合DFT和机器学习研究"
  },
  "10.56042/ijpap.v64i11.34156": {
+  "ab_check_v": 2,
+  "ab_result": "retry",
+  "ab_source_checked_at": {
+   "Crossref": "2026-12-01",
+   "Europe PMC": "2026-12-01",
+   "OpenAlex": "2026-12-01"
+  },
+  "ab_sources_checked": [
+   "Crossref",
+   "Europe PMC",
+   "OpenAlex"
+  ],
+  "ab_try": "2026-12-01",
   "abstract": "",
   "authors": [],
   "brief_by": "glm-4.7-flash",
