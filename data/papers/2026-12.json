@@ -1,4 +1,131 @@
 {
+ "10.1002/aenm.71858": {
+  "abstract": "Interfacial hydrogen spillover and reverse hydrogen spillover bypasses conventional localized scaling relations by spatiotemporally decoupling H * generation from consumption. Using the “Source-Pump-Channel-Sink” framework and thermodynamic and kinetic descriptors, this review examines how interfacial hydrogen transfer can be regulated. This orchestration maximizes atom economy to drive oriented contaminant transformation, accelerating resource-recovering sustainability. ABSTRACT Electrochemical reduction offers a promising strategy for sustainable wastewater treatment and resource recovery. However, the practical efficiency is constrained by kinetic and spatial mismatches among the generation, interfacial transport, and consumption of surface-adsorbed atomic hydrogen ( H *). Hydrogen spillover and reverse hydrogen spillover provide an effective avenue to break these linear scaling limitations by decoupling donor-site H * formation from acceptor-site hydrogenation. This review examines the thermodynamic and kinetic descriptors governing hydrogen generation, transfer, and utilization. The “Source-Pump-Channel-Sink” (SPCS) cooperative framework is proposed to quantitatively describe flux transport and provide testable criteria for evaluating the role of each functional domain. Furthermore, characterization methodologies, including operando spectroscopy, electrochemical measurements, isotope experiments, spatially resolved methods, and multiscale calculations, are critically organized into an evidence hierarchy to demarcate intersite H * migration from localized proton-coupled electron transfer, solvent-mediated proton relays, and bifunctional catalysis. Representative applications across nitrate valorization, dehalogenation, metal-nitrate batteries, and organic upcycling are benchmarked, with emphasis on real-wastewater matrix resilience, downstream product separation, and techno-economic sustainability. Finally, strategic priorities are outlined for sub-nanometer operando visualization, dynamic electrified-interface modeling, and data-driven autonomous catalyst design. This review provides insights into H * chemistry and guides the development of electrocatalytic strategies for sustainable wastewater treatment and resource recovery.",
+  "authors": [
+   "Haorui Tuo",
+   "Tongcai Liu",
+   "Nan Li",
+   "Yun Shen",
+   "Yao Xu",
+   "Huiling Liu",
+   "Jiabin Chen",
+   "Xuefei Zhou",
+   "Yalei Zhang"
+  ],
+  "brief_by": "glm-4.7-flash",
+  "brief_from": "abstract",
+  "brief_v": 4,
+  "cross": false,
+  "date": "2026-12-01",
+  "doi": "10.1002/aenm.71858",
+  "first_seen": "2026-12-02T18:12:36Z",
+  "id": "10.1002/aenm.71858",
+  "kind": "journal",
+  "origin": "日常",
+  "score": 10,
+  "source": "Advanced Energy Materials",
+  "tier": "background",
+  "title": "Hydrogen Spillover for Electrocatalytic Wastewater Treatment and Resource Recovery",
+  "top": true,
+  "topics": [
+   "nh3"
+  ],
+  "url": "https://doi.org/10.1002/aenm.71858",
+  "via": "RSS·Advanced Energy Materials",
+  "watch": [],
+  "why": [],
+  "zh_brief": "综述了界面氢溢流和逆向氢溢流如何通过时空解耦 H* 生成与消耗来绕过传统的局域标度关系。利用“源-泵-通道-汇”框架和热力学/动力学描述符，探讨了如何调控界面氢转移以最大化原子经济性。文章还组织了表征方法，并涵盖了硝酸盐增值、脱卤、金属-硝酸盐电池和有机升级回收等代表性应用。",
+  "zh_method": "电化学驱动，不等于床层焦耳热",
+  "zh_obj": "电化学硝酸盐还原",
+  "zh_title": "用于电催化废水处理与资源回收的氢溢流"
+ },
+ "10.1002/anie.7520506": {
+  "abstract": "Electrochemical spongification is uncovered as an intrinsic physical failure mode in phase-transforming bismuth electrocatalysts during nitrate-to-hydroxylamine reduction. An asymmetric electrochemical breathing strategy is developed to dynamically reconstruct the dense BiOCl template, achieving an ultra-durable 380-hour operational lifespan with a record hydroxylamine yield rate of 4.29 mmol h −1 cm −2 and 71.7% Faradaic efficiency. ABSTRACT Electrocatalytic nitrate-to-hydroxylamine (NH 2 OH) conversion offers a sustainable route for reactive nitrogen upcycling. Metallic bismuth (Bi) is intrinsically active for this reaction, yet undergoes severe structural degradation under continuous electrolysis—a failure mode we identify as electrochemical spongification, wherein the compact Bi framework cathodically relaxes into an electrically disconnected porous network. Herein, we report an “asymmetric electrochemical breathing” strategy that effectively decouples long-term catalytic durability from structural failure. Using pulsed potentials between −1.36 and +1.24 V versus the reversible hydrogen electrode (RHE), BiOCl nanosheets serve as a dynamic template, delivering a high Faradaic efficiency of 71.7% and a yield rate of 4.29 mmol h −1 cm −2 , among the highest reported for NH 2 OH electrosynthesis. Experimental and theoretical insights reveal that BiOCl rapidly reduces in situ to dense metallic Bi to drive efficient nitrate reduction. Crucially, a brief anodic pulse reconstructs the framework before irreversible degradation occurs, enabling continuous structural rejuvenation for over 380 h. This dynamic reconstruction strategy successfully suppresses the Faradaic efficiency decay rate by two orders of magnitude, establishing a robust paradigm for stabilizing highly active yet metastable electrocatalysts.",
+  "authors": [
+   "Xiao‐Bin Ye",
+   "Xue‐Bo Liu",
+   "Xiang Hou",
+   "Zhi‐Biao Cao",
+   "Fei‐Yang Ding",
+   "Min‐Min Xu",
+   "Feng Zhang",
+   "Jing‐Hui He"
+  ],
+  "brief_by": "glm-4.7-flash",
+  "brief_from": "abstract",
+  "brief_v": 4,
+  "cross": false,
+  "date": "2026-12-01",
+  "doi": "10.1002/anie.7520506",
+  "first_seen": "2026-12-02T18:12:36Z",
+  "id": "10.1002/anie.7520506",
+  "kind": "journal",
+  "origin": "日常",
+  "score": 10,
+  "source": "Angewandte Chemie",
+  "tier": "background",
+  "title": "Reversing Electrochemical Spongification by Asymmetric Breathing for 380‐hour Hydroxylamine Electrosynthesis",
+  "top": true,
+  "topics": [
+   "nh3"
+  ],
+  "url": "https://doi.org/10.1002/anie.7520506",
+  "via": "RSS·Angewandte Chemie",
+  "watch": [],
+  "why": [
+   "nitrate reduction"
+  ],
+  "zh_brief": "提出了一种非对称电化学呼吸策略，动态重构致密的 BiOCl 模板，实现了 380 小时的超长寿命和 4.29 mmol h−1 cm−2 的羟胺产率。实验和理论表明，BiOCl 在原位快速还原为致密金属 Bi 以驱动硝酸盐还原。关键的阳极脉冲在不可逆降解前重构框架，使法拉第效率衰减率降低了两个数量级。",
+  "zh_method": "电化学驱动，不等于床层焦耳热",
+  "zh_obj": "电化学硝酸盐还原",
+  "zh_title": "通过非对称呼吸逆转电化学海绵化以实现 380 小时羟胺电合成"
+ },
+ "10.1002/anie.8536600": {
+  "abstract": "Time-resolved in situ x-ray absorption spectroscopy and DFTB-based molecular dynamics simulations identify direct hydrogen atom transfer from ethanol to lattice oxygen as the elementary step of laser-driven reduction in NiCo 2 O 4 . While this transfer is facile, the subsequent release of lattice oxygen is entropy-driven and becomes accessible only at transient local temperatures of order 10 3 K, so that laser fluence sets the extent of reduction. ABSTRACT Pulsed laser irradiation (PLI) is widely used to synthesize metal-based functional materials in solution, yet the molecular-level mechanism by which a laser pulse reduces a metal-oxide precursor has remained unresolved. Here we combine time-resolved in situ x-ray absorption spectroscopy (TR-XAS) at both the Co and Ni K-edges with density-functional tight-binding molecular dynamics (DFTB-MD) simulations to investigate the laser-driven transformation of NiCo 2 O 4 into a metallic NiCo alloy in ethanol. Considering the results from TR-XAS and DFTB-MD simulations, the reduction is initiated by hydrogen atom transfer from the α -C─H bond of ethanol to a surface lattice oxygen, generating an α -hydroxyethyl radical; the oxygen is subsequently released as water and the alcohol is dehydrogenated to acetaldehyde. Even though the initial hydrogen transfer is facile, the release of lattice oxygen is entropy-driven and becomes accessible only at temperatures of order 10 3 K, so that the extent of reduction is governed by the transient local temperature and hence by the laser fluence: complete reduction occurs at fluences ≥100 mJ/pulse, yielding a metallic surface that achieves a Faradaic efficiency of 86.6% for NH 3 formation in electrochemical nitrate reduction. These findings establish a mechanistic framework for the rational control of PLI-synthesized metal-based electrocatalysts.",
+  "authors": [
+   "Woo Hyeok Kim",
+   "Sieon Jung",
+   "Ahreum Min",
+   "Raja Arumugam Senthil",
+   "Juhyeon Park",
+   "Wonil Seo",
+   "Seung Yeon Choi",
+   "Junu Bae",
+   "Cheolhee Yang",
+   "In‐hui Hwang",
+   "Joonghan Kim",
+   "Tae Wu Kim",
+   "Myong Yong Choi"
+  ],
+  "brief_by": "glm-4.7-flash",
+  "brief_from": "abstract",
+  "brief_v": 4,
+  "cross": false,
+  "date": "2026-12-01",
+  "doi": "10.1002/anie.8536600",
+  "first_seen": "2026-12-02T18:12:36Z",
+  "id": "10.1002/anie.8536600",
+  "kind": "journal",
+  "origin": "日常",
+  "score": 10,
+  "source": "Angewandte Chemie",
+  "tier": "background",
+  "title": "Direct Observation of Radical‐Mediated Oxide‐to‐Alloy Transformation in Solution Under Pulsed Laser Irradiation",
+  "top": true,
+  "topics": [
+   "nh3"
+  ],
+  "url": "https://doi.org/10.1002/anie.8536600",
+  "via": "RSS·Angewandte Chemie",
+  "watch": [],
+  "why": [
+   "nitrate reduction"
+  ],
+  "zh_brief": "结合时间分辨原位 X 射线吸收光谱和 DFTB 分子动力学模拟，研究了乙醇中 NiCo2O4 向金属 NiCo 合金的激光驱动转变。研究确定氢原子从乙醇 α-C─H 键转移到晶格氧是初级步骤，随后晶格氧释放。尽管初始转移容易，但晶格氧释放是熵驱动的，仅在约 10^3 K 的瞬时局部温度下发生。完全还原发生在通量 ≥100 mJ/pulse 时，表面在电化学硝酸盐还原中实现了 86.6% 的法拉第效率。",
+  "zh_method": "电化学驱动，不等于床层焦耳热",
+  "zh_obj": "电化学硝酸盐还原",
+  "zh_title": "脉冲激光照射下溶液中氧化物向合金转变的自由基介导直接观测"
+ },
  "10.1002/smll.77009": {
   "abstract": "ABSTRACT The electrocatalytic synthesis of ammonia (NH 3 ) offers a sustainable alternative to the traditional Haber‐Bosch process. The benefit is amplified when NH 3 is produced from nitrate reduction (NO 3 − RR) because it simultaneously addresses NO 3 − pollution in water sources. Given that the NO 3 − RR to NH 3 is a complex eight‐electron transfer process, developing highly active, selective, and stable catalysts is crucial. In this study, we developed a cobalt (Co) oxide‐derived hydroxide catalyst for selective and stable NO 3 − RR to NH 3 . Our approach involves growing an oxide layer on the surface of metallic Co foam, followed by electrochemical reduction in alkaline conditions to promote reconstruction of the surface into a Co(OH) 2 ‐containing state. The catalyst delivered a remarkable NH 3 Faradaic efficiency (F.E.) of 97.1% with a total current density of 390 mA cm −2 at ‐0.4 V vs the reversible hydrogen electrode (RHE), along with a notable yield rate of 2.2 mmol h −1 cm −2 . A 50‐hour stability in a membrane electrode assembly (MEA) cell was further demonstrated. We attribute the selective and stable performance of our catalyst to the presence of the stable Co(OH) 2 ‐containing surface derived from cobalt oxide. This work offers valuable insights into the surface reconstruction of oxide‐derived catalysts and a straightforward approach for catalyst optimization.",
   "authors": [
@@ -179,6 +306,46 @@
   "zh_obj": "光催化硝酸盐转化",
   "zh_title": "设计分子内三元碳氮同质结用于太阳能驱动硝酸盐到氨转化"
  },
+ "10.1021/acscatal.6c05089": {
+  "abstract": "Abstract Oxidation-assisted ammonia decomposition offers a promising route to enable autothermal H2 production, yet understanding of how oxygen reshapes this coupled process remains limited by the lack of spatially resolved characterization of reaction regimes. In this work, axial species and temperature profiles are measured along a Rh/Al2O3 monolith channel under fuel-rich conditions and complemented by DFT calculations. A distinct spatial transition is observed: O2 is consumed in a narrow upstream zone through selective catalytic oxidation, after which the remaining NH3 decomposes endothermically to N2 and H2. An increasing fuel-to-oxygen equivalence ratio compresses the oxidation zone toward the inlet and expands the decomposition-dominated region, while raising the temperature causes the two zones to overlap, with upstream H2 formation exceeding that from pure decomposition due to thermal coupling. N2O and NO are effectively converted to N2 above 200 °C at the reactor outlet, resulting in the near-unity N2 selectivity. DFT analysis traces the spatial transition to pathway-dependent oxygen effects on the Rh surface: O*/OH*-assisted oxidation proceeds with energy barriers well below those of decomposition, whereas oxygen pre-coverage simultaneously raises the N–H cleavage barriers and lowers the H*–H* and N*–N* recombination barriers, redirecting the rate-determining step from N2 formation to initial NH3 activation. These results are consolidated into regime maps that relate the oxidation–decomposition boundary to the temperature, equivalence ratio, and axial position, providing fundamental insights and design guidance for autothermal NH3 reforming into H2.",
+  "authors": [
+   "Fanggang Zhang",
+   "Jie Pan",
+   "Daniel Hodonj",
+   "Landong Li",
+   "Patrick Lott",
+   "Ran Sui",
+   "Olaf Deutschmann"
+  ],
+  "brief_by": "glm-4.7-flash",
+  "brief_from": "abstract",
+  "brief_v": 4,
+  "cross": false,
+  "date": "2026-12-02",
+  "doi": "10.1021/acscatal.6c05089",
+  "first_seen": "2026-12-02T18:12:36Z",
+  "id": "10.1021/acscatal.6c05089",
+  "kind": "journal",
+  "origin": "日常",
+  "score": 13,
+  "source": "ACS Catalysis",
+  "tier": "background",
+  "title": "How Oxygen Reshapes Ammonia Decomposition over Rh/Al2O3: Spatially Resolved Regime Transition and DFT Insights",
+  "top": true,
+  "topics": [
+   "nh3"
+  ],
+  "url": "https://doi.org/10.1021/acscatal.6c05089",
+  "via": "Crossref",
+  "watch": [],
+  "why": [
+   "Ammonia Decomposition"
+  ],
+  "zh_brief": "在富燃料条件下测量了 Rh/Al2O3 单体通道内的轴向物种和温度分布，并结合 DFT 计算。研究发现 O2 在上游狭窄区域被选择性催化氧化消耗，随后剩余 NH3 进行吸热分解。提高燃料-氧当量比会压缩氧化区，而升高温度导致两区重叠，上游 H2 生成量超过纯分解。DFT 分析表明，O*/OH* 辅助氧化的能垒远低于分解，且氧预覆盖改变了反应决速步。",
+  "zh_method": "未交代供热方式",
+  "zh_obj": "氨分解制氢",
+  "zh_title": "氧如何重塑 Rh/Al2O3 上氨分解：空间分辨的相变与 DFT 深度洞察"
+ },
  "10.1039/d6ay01566b": {
   "abstract": "Reliable quantification of low concentrations of gaseous ammonia remains a major challenge in electrochemical nitrogen reduction studies. Most established ammonia detection methods and trapping protocols have been developed for aqueous...",
   "authors": [
@@ -336,5 +503,86 @@
   "zh_method": "未交代供热方式",
   "zh_obj": "过程待核实",
   "zh_title": "流化加热与焦耳热制备的污泥快速热解生物炭的对比研究"
+ },
+ "10.3390/iron1010005": {
+  "abstract": "Iron-containing zeolites are used for selective oxidation, the reduction of nitrogen oxide emissions, adsorption and Fenton-type water treatment. Their properties are determined less by the total iron content than by its form: framework Fe(III), isolated or paired extra-framework cations, oxo-clusters, or oxide nanoparticles. This critical review asks how far this form can be controlled, rather than merely observed. It follows iron through the stages that decide it: the synthesis gel, introduction into a finished zeolite (ion exchange, impregnation, gas-phase, solid-state, ultrasound-, mechanochemical- and microwave-assisted routes), thermal activation, and operation. We separately identified the species from species that are only assumed and assess how firmly each is linked to function. Control is best established for the host and for activation: the framework topology and aluminum distribution define the sites available to iron, and Al pairs cap the number of bare Fe(II) centers. For most introduction routes, the share of iron in each form is not reported, no ultrasound study isolates the treatment as the only variable, and common characterization methods are blind to Fe(II) or to remote pairs, so that species counts and active-site counts are not the same quantity. We conclude with open problems and a short set of reporting recommendations.",
+  "authors": [
+   "Vitalii Petranovskii",
+   "Victor Alfredo Reyes-Villegas",
+   "Jesús Isaías de León-Ramírez",
+   "Joel Antúnez-García",
+   "Inocente Rodríguez-Iznaga",
+   "Fabian N. Murrieta-Rico",
+   "Margarita Lizeth Alvarado-Noguez"
+  ],
+  "brief_by": "glm-4.7-flash",
+  "brief_from": "abstract",
+  "brief_v": 4,
+  "cross": false,
+  "date": "2026-12-02",
+  "doi": "10.3390/iron1010005",
+  "first_seen": "2026-12-02T18:12:36Z",
+  "id": "10.3390/iron1010005",
+  "kind": "journal",
+  "origin": "日常",
+  "score": 6,
+  "source": "Iron",
+  "tier": "background",
+  "title": "Controlling Iron Speciation in Zeolites: A Critical Review of Preparation Routes and Structure–Function Relationships",
+  "top": false,
+  "topics": [
+   "nh3"
+  ],
+  "url": "https://doi.org/10.3390/iron1010005",
+  "via": "Crossref",
+  "watch": [],
+  "why": [
+   "reduction of nitrogen"
+  ],
+  "zh_brief": "综述了沸石中铁物种（骨架 Fe(III)、孤立或成对的外框架阳离子、氧簇或氧化物纳米颗粒）的制备控制及其结构-功能关系。文章追踪了铁在合成凝胶、引入、热活化及操作阶段的变化，指出控制主要取决于宿主拓扑结构和铝分布。由于表征方法的局限性，物种计数与活性位点计数往往不同。文章最后提出了开放问题和报告建议。",
+  "zh_method": "未交代供热方式",
+  "zh_obj": "制氨路线未明确；涉及Fe/铁体系",
+  "zh_title": "控制沸石中铁的物种：制备路线与结构-功能关系的关键综述"
+ },
+ "10.3390/w18233028": {
+  "abstract": "Electrocatalytic nitrate reduction to ammonia offers a promising power-to-chemical strategy for simultaneous nitrate-N remediation and ammonia valorization. However, the efficient conversion of nitrate to ammonia remains challenging due to the difficulty in regulating the coordination environment of catalytic active sites and the reaction pathways. Herein, a nitrogen and phosphorus co-doped biochar-based Cu single-atom catalyst (NP-C-Cu) was successfully synthesized from agricultural and forestry wastes. Multidimensional characterizations confirm that Cu atoms are stably anchored within the carbon skeleton via Cu-N-P coordination bonds, exhibiting exceptional structural stability. The optimized NP-C-Cu0.6 catalyst achieves a low overpotential of 0.25 V and a double-layer capacitance of 12.25 mF cm−2. In a three-dimensional electrocatalytic system, the reaction follows first-order kinetics, achieving 99.9% nitrate-N (NO3−-N) removal and 50% ammonia-N (NH4+-N) yield within 240 min, with an energy consumption of 0.48 kWh g−1 and a Faradaic efficiency of 24.51%. Mechanistic studies reveal a dual pathway involving direct electron transfer and indirect hydrogenation by active hydrogen species (H*). These findings highlight the potential of NP-C-Cu for efficient nitrate-to-ammonia conversion and provide insights into the design of biochar-based catalysts for nitrate wastewater treatment and resource recovery.",
+  "authors": [
+   "Lihao Zhang",
+   "Jiawei Wan",
+   "Yinxing Lu",
+   "Dandan Wang",
+   "Zongqiang Zhu",
+   "Meina Liang",
+   "Honghu Zeng",
+   "Yinian Zhu"
+  ],
+  "brief_by": "glm-4.7-flash",
+  "brief_from": "abstract",
+  "brief_v": 4,
+  "cross": false,
+  "date": "2026-12-02",
+  "doi": "10.3390/w18233028",
+  "first_seen": "2026-12-02T18:12:36Z",
+  "id": "10.3390/w18233028",
+  "kind": "journal",
+  "origin": "日常",
+  "score": 9,
+  "source": "Water",
+  "tier": "background",
+  "title": "Construction of Atomically Dispersed Cu-N-P Active Sites and the Mechanism for Electrocatalytic Nitrate Reduction to Ammonia",
+  "top": false,
+  "topics": [
+   "nh3"
+  ],
+  "url": "https://doi.org/10.3390/w18233028",
+  "via": "Crossref",
+  "watch": [],
+  "why": [
+   "nitrate to ammonia"
+  ],
+  "zh_brief": "从农林废弃物合成了氮磷共掺杂生物炭基 Cu 单原子催化剂 (NP-C-Cu)。多维表征证实 Cu 原子通过 Cu-N-P 配位键稳定锚定在碳骨架中。优化后的 NP-C-Cu0.6 具有低过电位 0.25 V 和双电层电容 12.25 mF cm−2。在三维电催化系统中，反应遵循一级动力学，在 240 min 内实现了 99.9% 的 NO3−-N 去除和 50% 的 NH4+-N 产率，法拉第效率为 24.51%。",
+  "zh_method": "电化学驱动，不等于床层焦耳热",
+  "zh_obj": "电化学硝酸盐还原",
+  "zh_title": "原子分散 Cu-N-P 活性位的构建与电催化硝酸盐还原制氨的机理"
  }
 }
