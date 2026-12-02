@@ -43,14 +43,6 @@
  "cloud_imported": "2026-10-28T22:01:44Z",
  "history": [
   {
-   "at": "2026-11-01T17:08:18Z",
-   "errors": {
-    "补摘要": "部分请求失败（其余正常）：Semantic Scholar"
-   },
-   "new": 2,
-   "push": []
-  },
-  {
    "at": "2026-11-02T02:28:20Z",
    "errors": {
     "补摘要": "部分请求失败（其余正常）：Semantic Scholar"
@@ -598,11 +590,22 @@
    "push": [
     "serverchan:ok"
    ]
+  },
+  {
+   "at": "2026-12-02T09:02:35Z",
+   "errors": {
+    "arXiv": "FetchError: HTTP 403 @ https://export.arxiv.org/api/query?search_query=abs%3A%22atomic+layer+deposition%22+AND+%28abs%3Acatalyst+OR+abs%3Acatalysis+OR+a",
+    "补摘要": "部分请求失败（其余正常）：Semantic Scholar、Europe PMC"
+   },
+   "new": 5,
+   "push": [
+    "serverchan:ok"
+   ]
   }
  ],
  "initialized": true,
  "last_daily_status": {
-  "at": "2026-12-01T11:45:08Z",
+  "at": "2026-12-02T09:02:35Z",
   "push": [
    "serverchan:ok"
   ],
@@ -611,13 +614,13 @@
     "calls": 20,
     "err": "",
     "fails": 0,
-    "n": 1308
+    "n": 1231
    },
    "OpenAlex": {
-    "calls": 5,
-    "err": "本次停用：HTTP 429（日常检索第 5 次）",
-    "fails": 1,
-    "n": 26
+    "calls": 12,
+    "err": "",
+    "fails": 0,
+    "n": 22
    },
    "RSS · Advanced Energy Materials": {
     "calls": 1,
@@ -659,7 +662,7 @@
     "calls": 1,
     "err": "",
     "fails": 0,
-    "n": 71
+    "n": 73
    },
    "RSS · Nature": {
     "calls": 1,
@@ -741,25 +744,25 @@
    },
    "arXiv": {
     "calls": 3,
-    "err": "",
-    "fails": 0,
+    "err": "FetchError: HTTP 403 @ https://export.arxiv.org/api/query?search_query=abs%3A%22atomic+layer+deposition%22+AND+%28abs%3Acatalyst+OR+abs%3Acatalysis+OR+a",
+    "fails": 3,
     "n": 0
    },
    "补摘要": {
     "calls": 1,
     "err": "部分请求失败（其余正常）：Semantic Scholar、Europe PMC",
     "fails": 0,
-    "n": 6
+    "n": 186
    }
   },
-  "中文简介": "新写 12 篇",
-  "新增相关": 12,
+  "中文简介": "新写 3 篇",
+  "新增相关": 5,
   "模式": "日常",
-  "补摘要": "6/180",
-  "达到推送标准": 2
+  "补摘要": "186/526",
+  "达到推送标准": 1
  },
- "last_push_at": "2026-12-01T11:45:08Z",
- "last_run": "2026-12-01T11:45:08Z",
+ "last_push_at": "2026-12-02T09:02:35Z",
+ "last_run": "2026-12-02T09:02:35Z",
  "rebackfill": {
   "done": [
    "2024-01",

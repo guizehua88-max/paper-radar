@@ -1,4 +1,44 @@
 {
+ "10.1002/smll.77009": {
+  "abstract": "ABSTRACT The electrocatalytic synthesis of ammonia (NH 3 ) offers a sustainable alternative to the traditional Haber‐Bosch process. The benefit is amplified when NH 3 is produced from nitrate reduction (NO 3 − RR) because it simultaneously addresses NO 3 − pollution in water sources. Given that the NO 3 − RR to NH 3 is a complex eight‐electron transfer process, developing highly active, selective, and stable catalysts is crucial. In this study, we developed a cobalt (Co) oxide‐derived hydroxide catalyst for selective and stable NO 3 − RR to NH 3 . Our approach involves growing an oxide layer on the surface of metallic Co foam, followed by electrochemical reduction in alkaline conditions to promote reconstruction of the surface into a Co(OH) 2 ‐containing state. The catalyst delivered a remarkable NH 3 Faradaic efficiency (F.E.) of 97.1% with a total current density of 390 mA cm −2 at ‐0.4 V vs the reversible hydrogen electrode (RHE), along with a notable yield rate of 2.2 mmol h −1 cm −2 . A 50‐hour stability in a membrane electrode assembly (MEA) cell was further demonstrated. We attribute the selective and stable performance of our catalyst to the presence of the stable Co(OH) 2 ‐containing surface derived from cobalt oxide. This work offers valuable insights into the surface reconstruction of oxide‐derived catalysts and a straightforward approach for catalyst optimization.",
+  "authors": [
+   "Laura Quinones Gomez",
+   "Guorui Gao",
+   "Hamed Heidarpour",
+   "Gelson T. da Silva",
+   "Anh N. Nguyen",
+   "Sukhjot Kaur",
+   "Cao‐Thang Dinh"
+  ],
+  "brief_by": "glm-4-flash-250414",
+  "brief_from": "abstract",
+  "brief_v": 4,
+  "cross": false,
+  "date": "2026-12-01",
+  "doi": "10.1002/smll.77009",
+  "first_seen": "2026-12-02T09:02:35Z",
+  "id": "10.1002/smll.77009",
+  "kind": "journal",
+  "origin": "日常",
+  "score": 9,
+  "source": "Small",
+  "tier": "background",
+  "title": "Selective Electrochemical Nitrate Reduction to Ammonia Over Oxide‐Derived Cobalt Catalysts",
+  "top": false,
+  "topics": [
+   "nh3"
+  ],
+  "url": "https://doi.org/10.1002/smll.77009",
+  "via": "Crossref",
+  "watch": [],
+  "why": [
+   "synthesis of ammonia"
+  ],
+  "zh_brief": "研究对象为钴氧化物衍生氢氧化物催化剂，通过在钴泡沫表面生长氧化物层并在碱性条件下电化学还原重构表面为含 Co(OH)2 状态，用于选择性稳定硝酸盐还原制备氨。催化剂在 -0.4 V vs RHE 下 NH3 法拉第效率达 97.1%，总电流密度 390 mA cm^-2，产率速率 2.2 mmol h^-1 cm^-2，在膜电极组件中稳定运行 50 小时。",
+  "zh_method": "电化学驱动，不等于床层焦耳热",
+  "zh_obj": "电化学硝酸盐还原",
+  "zh_title": "氧化物衍生钴催化剂在电化学硝酸盐还原制备氨方面的选择性研究"
+ },
  "10.1016/j.cclet.2026.113743": {
   "ab_check_v": 2,
   "ab_result": "retry",
@@ -138,5 +178,153 @@
   "zh_method": "光驱动",
   "zh_obj": "光催化硝酸盐转化",
   "zh_title": "设计分子内三元碳氮同质结用于太阳能驱动硝酸盐到氨转化"
+ },
+ "10.1039/d6ay01566b": {
+  "abstract": "Reliable quantification of low concentrations of gaseous ammonia remains a major challenge in electrochemical nitrogen reduction studies. Most established ammonia detection methods and trapping protocols have been developed for aqueous...",
+  "authors": [
+   "Jan Trputec",
+   "Ana Herceg",
+   "Nik Maselj",
+   "Kristijan Vidović",
+   "Bostjan Genorio",
+   "Jan Bitenc",
+   "Andrijana Marojević",
+   "Nejc Hodnik",
+   "Primoz Jovanovic"
+  ],
+  "cross": false,
+  "date": "2026-12-01",
+  "doi": "10.1039/d6ay01566b",
+  "first_seen": "2026-12-02T09:02:35Z",
+  "id": "10.1039/d6ay01566b",
+  "kind": "journal",
+  "origin": "日常",
+  "score": 9,
+  "source": "Analytical Methods",
+  "tier": "background",
+  "title": "Quantification of Gas Phase Ammonia with Liquid Chromatography using Benzaldehyde Derivatization: Application to Lithium-Mediated Nitrogen Reduction",
+  "top": false,
+  "topics": [
+   "nh3"
+  ],
+  "url": "https://doi.org/10.1039/d6ay01566b",
+  "via": "Crossref",
+  "watch": [],
+  "why": [
+   "Lithium-Mediated Nitrogen"
+  ],
+  "zh_method": "电化学驱动，不等于床层焦耳热",
+  "zh_obj": "电化学氮还原"
+ },
+ "10.1039/d6ta07785d": {
+  "abstract": "Pd-based metallenes are promising electrocatalysts for the nitrogen reduction reaction (NRR) because of their high conductivity, abundant low-coordination sites, and tunable surface electronic structures. However, simultaneously regulating N2 activation and...",
+  "authors": [
+   "Yunfan Wang",
+   "Guozheng Wang",
+   "Yiyan Zhu",
+   "Borui Feng",
+   "Xinyi Liu",
+   "Min Fang",
+   "Igor Ying Zhang",
+   "Wei Liu"
+  ],
+  "brief_by": "glm-4-flash-250414",
+  "brief_from": "abstract",
+  "brief_v": 4,
+  "cross": false,
+  "date": "2026-12-01",
+  "doi": "10.1039/d6ta07785d",
+  "first_seen": "2026-12-02T09:02:35Z",
+  "id": "10.1039/d6ta07785d",
+  "kind": "journal",
+  "origin": "日常",
+  "score": 6,
+  "source": "Journal of Materials Chemistry A",
+  "tier": "background",
+  "title": "Element-Dependent Strain Regulation of Nitrogen Reduction on Pd-Based Single-Atom Alloy Metallenes",
+  "top": false,
+  "topics": [
+   "nh3"
+  ],
+  "url": "https://doi.org/10.1039/d6ta07785d",
+  "via": "Crossref",
+  "watch": [],
+  "why": [
+   "nitrogen reduction reaction"
+  ],
+  "zh_brief": "研究对象为 Pd 基单原子合金金属烯，作为氮还原反应 (NRR) 电催化剂，因其高导电性、丰富的低配位位点和可调表面电子结构而具有潜力。研究通过元素依赖性应变调控 N2 活化和 NRR 性能，揭示动态催化剂演化机制。",
+  "zh_method": "电化学驱动，不等于床层焦耳热",
+  "zh_obj": "电化学氮还原",
+  "zh_title": "Pd 基单原子合金金属烯中氮还原的元素依赖性应变调控"
+ },
+ "10.1051/e3sconf/202676003003": {
+  "abstract": "Ammonia is vital for industry and agriculture and a promising zero-carbon energy carrier. However, its production via the Haber-Bosch process is energy-intensive with high carbon emissions. Electrocatalytic synthesis through nitrate reduction (e-NO3RR) and nitrogen reduction (NRR) offers a green, mild-condition alternative. This review summarizes recent progress, firstly analyzing the thermodynamic advantages of shifting from NRR to nitrate reduction. It then dissects three catalyst design strategies: copper-accelerated structural reconstruction, electronic/coordination tuning of metal-organic frameworks, and defect engineering of amorphous carbon materials. Operando characterization and DFT calculations reveal dynamic catalyst evolution mechanisms. Future directions, including ammonia synthesis coupled with biomass oxidation and systems integration are discussed, aiming to guide the design of high-performance, high-selectivity electrocatalysts. Ammonia can be produced through electrocatalytic nitrate reduction (e-NO3RR), which not only utilizes the nitrate pollutants present in industrial or agricultural wastewater to achieve the goal of “transforming waste into treasure”, but also has the potential to be coupled with renewable energy electricity, promoting the green manufacturing of ammonia as a zero-carbon energy storage carrier.",
+  "authors": [
+   "Jiawang Song",
+   "Yuhao Weng"
+  ],
+  "cross": false,
+  "date": "2026-12-01",
+  "doi": "10.1051/e3sconf/202676003003",
+  "first_seen": "2026-12-02T09:02:35Z",
+  "id": "10.1051/e3sconf/202676003003",
+  "kind": "journal",
+  "origin": "日常",
+  "score": 9,
+  "source": "E3S Web of Conferences",
+  "tier": "background",
+  "title": "Electrocatalyst Design for Sustainable Ammonia Synthesis: From Structural Reconstruction and MOF Modulation to Amorphous Materials",
+  "top": false,
+  "topics": [
+   "nh3"
+  ],
+  "url": "https://doi.org/10.1051/e3sconf/202676003003",
+  "via": "Crossref",
+  "watch": [],
+  "why": [
+   "Ammonia Synthesis"
+  ],
+  "zh_method": "电化学驱动，不等于床层焦耳热",
+  "zh_obj": "电化学硝酸盐还原；涉及碳材料"
+ },
+ "10.1061/joeedu.eeeng-8907": {
+  "abstract": "Abstract Rapid pyrolysis offers a potential route for the large-scale conversion of municipal sludge into char. In this study, chars produced by fluidized heating and Joule heating were compared at final temperatures of 600°C, 700°C, and 800°C. The comparison included proximate composition, nitrogen adsorption-desorption behavior, crystalline structure, and surface functional groups. For both heating methods, 700°C provided the most favorable overall balance among the measured properties. Fluidized-heating char produced at 700°C exhibited the highest specific surface area ( 54.46 m 2 / g ) and a comparatively developed pore structure. Nitrogen-containing surface species were retained in the fluidized-heating char, which may be relevant to soil-related applications, although application performance was not directly evaluated in this study. Joule heating promoted the formation of more ordered carbon structures but produced chars with lower specific surface areas and a greater contribution from sulfur-containing surface species, including thiophenic sulfur. These results show that the two rapid-heating routes produce chars with distinct structural and chemical characteristics and therefore may be suited to different downstream uses.",
+  "authors": [
+   "Bosen Zhang",
+   "Yonglei Li",
+   "Ziyang Li",
+   "Meiling Yang",
+   "Ruiqing Li",
+   "Zhihao Zheng",
+   "Cuiping Wang"
+  ],
+  "brief_by": "glm-4-flash-250414",
+  "brief_from": "abstract",
+  "brief_v": 4,
+  "cross": false,
+  "date": "2026-12-01",
+  "doi": "10.1061/joeedu.eeeng-8907",
+  "first_seen": "2026-12-02T09:02:35Z",
+  "id": "10.1061/joeedu.eeeng-8907",
+  "kind": "journal",
+  "origin": "日常",
+  "score": 18,
+  "source": "Journal of Environmental Engineering",
+  "tier": "transferable",
+  "title": "Comparative Insights on Sludge Fast Pyrolysis Biochar via Fluidized Heating and Joule Heating",
+  "top": false,
+  "topics": [
+   "joule"
+  ],
+  "url": "https://doi.org/10.1061/joeedu.eeeng-8907",
+  "via": "Crossref",
+  "watch": [],
+  "why": [
+   "Joule Heat"
+  ],
+  "zh_brief": "研究对象为污泥，通过流化加热和焦耳热在 600°C、700°C 和 800°C 下制备生物炭，对比了其近端组成、氮吸附-脱附行为、晶体结构和表面官能团。结果显示 700°C 下制备的生物炭性能最优，流化加热制备的生物炭比表面积最大 (54.46 m^2/g)，氮含表面物种得以保留，可能适用于土壤相关应用；焦耳热促进碳结构有序化但比表面积较低，含硫表面物种增多。",
+  "zh_method": "未交代供热方式",
+  "zh_obj": "过程待核实",
+  "zh_title": "流化加热与焦耳热制备的污泥快速热解生物炭的对比研究"
  }
 }
