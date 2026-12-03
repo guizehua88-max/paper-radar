@@ -43,16 +43,6 @@
  "cloud_imported": "2026-10-28T22:01:44Z",
  "history": [
   {
-   "at": "2026-11-02T20:48:05Z",
-   "errors": {
-    "补摘要": "部分请求失败（其余正常）：Semantic Scholar"
-   },
-   "new": 10,
-   "push": [
-    "serverchan:ok"
-   ]
-  },
-  {
    "at": "2026-11-03T03:55:12Z",
    "errors": {
     "补摘要": "部分请求失败（其余正常）：Semantic Scholar"
@@ -602,30 +592,42 @@
    },
    "new": 6,
    "push": []
+  },
+  {
+   "at": "2026-12-03T13:28:11Z",
+   "errors": {
+    "补摘要": "部分请求失败（其余正常）：Semantic Scholar、Europe PMC"
+   },
+   "new": 15,
+   "push": [
+    "serverchan:ok"
+   ]
   }
  ],
  "initialized": true,
  "last_daily_status": {
-  "at": "2026-12-02T18:12:36Z",
-  "push": [],
+  "at": "2026-12-03T13:28:11Z",
+  "push": [
+   "serverchan:ok"
+  ],
   "sources": {
    "Crossref": {
     "calls": 20,
     "err": "",
     "fails": 0,
-    "n": 1178
+    "n": 1248
    },
    "OpenAlex": {
-    "calls": 1,
-    "err": "本次停用：HTTP 429（日常检索第 1 次）",
-    "fails": 1,
-    "n": 0
+    "calls": 12,
+    "err": "",
+    "fails": 0,
+    "n": 34
    },
    "RSS · Advanced Energy Materials": {
     "calls": 1,
     "err": "",
     "fails": 0,
-    "n": 209
+    "n": 97
    },
    "RSS · Advanced Functional Materials": {
     "calls": 1,
@@ -739,7 +741,7 @@
     "calls": 1,
     "err": "",
     "fails": 0,
-    "n": 86
+    "n": 39
    },
    "arXiv": {
     "calls": 3,
@@ -751,17 +753,17 @@
     "calls": 1,
     "err": "部分请求失败（其余正常）：Semantic Scholar、Europe PMC",
     "fails": 0,
-    "n": 11
+    "n": 161
    }
   },
-  "中文简介": "新写 6 篇",
-  "新增相关": 6,
+  "中文简介": "新写 14 篇",
+  "新增相关": 15,
   "模式": "日常",
-  "补摘要": "11/400",
-  "达到推送标准": 0
+  "补摘要": "161/451",
+  "达到推送标准": 4
  },
- "last_push_at": "2026-12-02T09:02:35Z",
- "last_run": "2026-12-02T18:12:36Z",
+ "last_push_at": "2026-12-03T13:28:11Z",
+ "last_run": "2026-12-03T13:28:11Z",
  "rebackfill": {
   "done": [
    "2024-01",

@@ -15408,6 +15408,46 @@
   "zh_obj": "氨分解制氢",
   "zh_title": "通过氮配置工程解耦反应路径调节与电子调控以增强氨分解"
  },
+ "10.1063/5.0360773": {
+  "abstract": "Ammonia (NH3) is a key chemical feedstock and a potential carbon-free energy carrier. The nitrogen reduction reaction (NRR) driven by electrocatalysis or photocatalysis offers a sustainable route for NH3 synthesis, but achieving switchable dual-mode functionality in a single catalyst remains a challenge. Using first-principles calculations, we identify W-MoSe2/Sc2CO2 ferroelectric heterostructure as a candidate for both electrocatalytic and photocatalytic NRR. In the upward polarization (P↑) state, the system exhibits near-metallic behavior, which facilitates efficient charge transfer and yields a low limiting potential of −0.28 V for electrocatalytic NRR via the enzymatic pathway. Upon polarization reversal to the downward (P↓) state, the system becomes semiconducting with band edge alignment suitable for visible-light-driven photocatalytic NRR through the consecutive pathway, with a photogenerated potential of −0.47 V providing a thermodynamic driving force for reaction. The nonvolatile and reversible polarization switching enables bidirectional interconversion between the two catalytic states. These results establish a design strategy for polarization-switchable catalysts and elucidate the electronic origin of ferroelectric switching in this heterostructure.",
+  "authors": [
+   "Meiqiu Xie",
+   "Jiayao Feng",
+   "Xinyu Zhang",
+   "Xiaopeng Li",
+   "Xiaolong Xu",
+   "Yun Da",
+   "Xing’ao Li"
+  ],
+  "brief_by": "glm-4-flash-250414",
+  "brief_from": "abstract",
+  "brief_v": 4,
+  "cross": false,
+  "date": "2026-11-30",
+  "doi": "10.1063/5.0360773",
+  "first_seen": "2026-12-03T13:28:11Z",
+  "id": "10.1063/5.0360773",
+  "kind": "journal",
+  "origin": "日常",
+  "score": 9,
+  "source": "Applied Physics Letters",
+  "tier": "background",
+  "title": "Polarization-switchable electrocatalytic and photocatalytic NRR in W-MoSe2/Sc2CO2 heterostructure",
+  "top": false,
+  "topics": [
+   "nh3"
+  ],
+  "url": "https://doi.org/10.1063/5.0360773",
+  "via": "OpenAlex",
+  "watch": [],
+  "why": [
+   "NH3 synthesis"
+  ],
+  "zh_brief": "研究对象为 W-MoSe2/Sc2CO2 铁电异质结，关键方法为第一性原理计算，主要结果为该异质结可实现电催化和光催化 NRR。向上偏振 (P↑) 状态下，系统呈近金属行为，通过酶促途径的电催化 NRR 限制电位为 −0.28 V。向下偏振 (P↓) 状态下，系统变为半导体，带边对齐适合可见光驱动光催化 NRR，光生电位为 −0.47 V 提供反应热力学驱动力。非易失性和可逆的偏振切换使两种催化状态双向转换。",
+  "zh_method": "光驱动",
+  "zh_obj": "光催化固氮",
+  "zh_title": "W-MoSe2/Sc2CO2 异质结中偏振可切换的电催化和光催化 NRR"
+ },
  "10.1080/00103624.2026.2762883": {
   "ab_check_v": 2,
   "ab_result": "found",
@@ -16002,7 +16042,7 @@
    "OpenAlex"
   ],
   "ab_try": "2026-12-01",
-  "abstract": "",
+  "abstract": "These files contain an exemplar Haber Bosch simulation for process level investigations and a Python script to investigate the extent to which radial gradients result in deviations from adiabatic behaviour as a function of the production scales investigated. See README file for more information on how to use the files.",
   "authors": [
    "Cameron Mumtaz-Wong",
    "L Torrente-Murciano"
