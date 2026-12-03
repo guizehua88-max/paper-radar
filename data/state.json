@@ -43,16 +43,6 @@
  "cloud_imported": "2026-10-28T22:01:44Z",
  "history": [
   {
-   "at": "2026-11-03T03:55:12Z",
-   "errors": {
-    "补摘要": "部分请求失败（其余正常）：Semantic Scholar"
-   },
-   "new": 5,
-   "push": [
-    "serverchan:ok"
-   ]
-  },
-  {
    "at": "2026-11-03T18:28:02Z",
    "errors": {
     "补摘要": "部分请求失败（其余正常）：Semantic Scholar"
@@ -602,11 +592,22 @@
    "push": [
     "serverchan:ok"
    ]
+  },
+  {
+   "at": "2026-12-03T22:05:28Z",
+   "errors": {
+    "arXiv": "FetchError: HTTP 429 @ https://export.arxiv.org/api/query?search_query=abs%3A%22atomic+layer+deposition%22+AND+%28abs%3Acatalyst+OR+abs%3Acatalysis+OR+a",
+    "补摘要": "部分请求失败（其余正常）：Semantic Scholar"
+   },
+   "new": 4,
+   "push": [
+    "serverchan:ok"
+   ]
   }
  ],
  "initialized": true,
  "last_daily_status": {
-  "at": "2026-12-03T13:28:11Z",
+  "at": "2026-12-03T22:05:28Z",
   "push": [
    "serverchan:ok"
   ],
@@ -615,7 +616,7 @@
     "calls": 20,
     "err": "",
     "fails": 0,
-    "n": 1248
+    "n": 1255
    },
    "OpenAlex": {
     "calls": 12,
@@ -663,7 +664,7 @@
     "calls": 1,
     "err": "",
     "fails": 0,
-    "n": 73
+    "n": 74
    },
    "RSS · Nature": {
     "calls": 1,
@@ -735,7 +736,7 @@
     "calls": 1,
     "err": "",
     "fails": 0,
-    "n": 36
+    "n": 39
    },
    "RSS · Science Advances": {
     "calls": 1,
@@ -745,25 +746,25 @@
    },
    "arXiv": {
     "calls": 3,
-    "err": "",
-    "fails": 0,
+    "err": "FetchError: HTTP 429 @ https://export.arxiv.org/api/query?search_query=abs%3A%22atomic+layer+deposition%22+AND+%28abs%3Acatalyst+OR+abs%3Acatalysis+OR+a",
+    "fails": 3,
     "n": 0
    },
    "补摘要": {
     "calls": 1,
-    "err": "部分请求失败（其余正常）：Semantic Scholar、Europe PMC",
+    "err": "部分请求失败（其余正常）：Semantic Scholar",
     "fails": 0,
-    "n": 161
+    "n": 138
    }
   },
-  "中文简介": "新写 14 篇",
-  "新增相关": 15,
+  "中文简介": "新写 4 篇",
+  "新增相关": 4,
   "模式": "日常",
-  "补摘要": "161/451",
-  "达到推送标准": 4
+  "补摘要": "138/459",
+  "达到推送标准": 2
  },
- "last_push_at": "2026-12-03T13:28:11Z",
- "last_run": "2026-12-03T13:28:11Z",
+ "last_push_at": "2026-12-03T22:05:28Z",
+ "last_run": "2026-12-03T22:05:28Z",
  "rebackfill": {
   "done": [
    "2024-01",

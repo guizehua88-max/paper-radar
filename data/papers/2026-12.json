@@ -537,6 +537,43 @@
   "zh_obj": "氨分解制氢",
   "zh_title": "外加热氨分解反应器中尺度依赖催化剂几何形状性能的多尺度 CFD 研究"
  },
+ "10.1016/j.jhazmat.2026.144429": {
+  "abstract": "",
+  "authors": [
+   "Jingnan Liu",
+   "Fan Yang",
+   "Qijun Zhang",
+   "Guangwen Hu",
+   "Yufeng Wu"
+  ],
+  "brief_by": "glm-4-flash-250414",
+  "brief_from": "title",
+  "brief_v": 4,
+  "cross": false,
+  "date": "2026-12",
+  "doi": "10.1016/j.jhazmat.2026.144429",
+  "first_seen": "2026-12-03T22:05:28Z",
+  "id": "10.1016/j.jhazmat.2026.144429",
+  "kind": "journal",
+  "origin": "日常",
+  "score": 18,
+  "source": "Journal of Hazardous Materials",
+  "tier": "transferable",
+  "title": "Flash Joule heating-coupled hydrothermal upcycling of Al/Si-rich leaching residue from polishing powder waste into NaA zeolite for efficient heavy metal removal",
+  "top": false,
+  "topics": [
+   "joule"
+  ],
+  "url": "https://doi.org/10.1016/j.jhazmat.2026.144429",
+  "via": "Crossref",
+  "watch": [],
+  "why": [
+   "Joule heat"
+  ],
+  "zh_method": "焦耳热用于制备",
+  "zh_obj": "材料制备/结构调控",
+  "zh_title": "闪蒸焦耳热耦合水热升级处理抛光粉末废料中的 Al/Si 富余浸出残渣制备 NaA 分子筛用于高效重金属去除"
+ },
  "10.1016/j.surfin.2026.111478": {
   "ab_check_v": 2,
   "ab_result": "not_found",
@@ -1064,6 +1101,47 @@
   "zh_obj": "制氨路线未明确；涉及Fe/铁体系",
   "zh_title": "通过结合铁和硼的滴灌和叶面施用来评估低寒桃树园中氮素减少 25% 的可行性"
  },
+ "10.1093/ce/zkag089": {
+  "abstract": "Abstract The electrocatalytic nitrate reduction reaction offers a sustainable route for ammonia synthesis while simultaneously addressing nitrate pollution in wastewater. However, the practical application of the nitrate reduction reaction is severely constrained by the competing hydrogen evolution reaction and the complex eight-electron transfer process, which limits the ammonia selectivity and Faradaic efficiency. Herein, we report the in-situ assembly of graphdiyne (GDY) layers on MnOOH nanosheets, constructing well-defined heterostructured interfaces (MnOOH@GDY) through a simple two-step strategy involving electrochemical deposition of MnOOH on carbon cloth followed by in-situ growth of GDY at 110 °C for 10 h. The newly formed heterointerface features strong sp-C∼Mn bonds and non-integer charge transfer between GDY and Mn atoms, which significantly enhances electrical conductivity, increases the number of active sites, and facilitates interfacial charge transfer. The intimate interfacial coupling also modulates the local electronic structure of Mn sites, benefiting to the efficient and selective conversion of nitrate to ammonia while effectively suppressing the competing hydrogen evolution reaction. Benefiting from these synergistic advantages, the MnOOH@GDY electrode achieves a high NH3 yield rate of 1450.79 μmol h-1 cm-2 at -1.13 V vs. reversible hydrogen electrode and a Faradaic efficiency of 99.69% at -0.73 V vs. reversible hydrogen electrode in alkaline electrolyte. Controlling experiments confirm that the produced ammonia originates exclusively from nitrate reduction. This work provides a general approach to constructing GDY-based heterostructured interfaces for high-performance ammonia production from wastewater under ambient conditions.",
+  "authors": [
+   "Shitong Wang",
+   "Qi Wang",
+   "Yiwen Hu",
+   "Qian Xiao",
+   "Kai Wang",
+   "Wanchen Sun",
+   "Hao Zhang",
+   "Yurui Xue"
+  ],
+  "brief_by": "glm-4-flash-250414",
+  "brief_from": "abstract",
+  "brief_v": 4,
+  "cross": false,
+  "date": "2026-12-03",
+  "doi": "10.1093/ce/zkag089",
+  "first_seen": "2026-12-03T22:05:28Z",
+  "id": "10.1093/ce/zkag089",
+  "kind": "journal",
+  "origin": "日常",
+  "score": 9,
+  "source": "Clean Energy",
+  "tier": "background",
+  "title": "In-Situ Assembly of Graphdiyne/MnOOH Heterostructured Interfaces for Efficient Nitrate-to-Ammonia Conversion",
+  "top": false,
+  "topics": [
+   "nh3"
+  ],
+  "url": "https://doi.org/10.1093/ce/zkag089",
+  "via": "Crossref",
+  "watch": [],
+  "why": [
+   "ammonia synthesis"
+  ],
+  "zh_brief": "电催化硝酸盐还原反应为可持续的氨合成路线，同时解决废水中的硝酸盐污染。然而，实际应用受竞争的析氢反应和复杂的八电子转移过程限制，限制了氨选择性和法拉第效率。本研究通过电化学沉积 MnOOH 在碳布上，然后在 110 °C 下原位生长图炔 (GDY) 10 小时，构建 MnOOH@GDY 异质结构界面。新形成的异界面具有强 sp-C∼Mn 键和非整数电荷转移，显著增强电导率，增加活性位点，促进界面电荷转移。紧密的界面耦合也调节 Mn 位点的局部电子结构，有利于高效选择性地将硝酸盐转化为氨，同时有效抑制竞争的析氢反应。MnOOH@GDY 电极在 -1.13 V vs. 可逆氢电极下实现 1450.79 μmol h-1 cm-2 的高 NH3 产率，在 -0.73 V vs. 可逆氢电极下法拉第效率为 99.69%。控制实验确认产生的氨完全来自硝酸盐还原。这项工作提供了一种构建 GDY 基异质",
+  "zh_method": "电化学驱动，不等于床层焦耳热",
+  "zh_obj": "电化学硝酸盐还原；涉及碳材料",
+  "zh_title": "原位组装图炔/MnOOH 异质结构界面用于高效硝酸盐至氨转化"
+ },
  "10.3390/iron1010005": {
   "abstract": "Iron-containing zeolites are used for selective oxidation, the reduction of nitrogen oxide emissions, adsorption and Fenton-type water treatment. Their properties are determined less by the total iron content than by its form: framework Fe(III), isolated or paired extra-framework cations, oxo-clusters, or oxide nanoparticles. This critical review asks how far this form can be controlled, rather than merely observed. It follows iron through the stages that decide it: the synthesis gel, introduction into a finished zeolite (ion exchange, impregnation, gas-phase, solid-state, ultrasound-, mechanochemical- and microwave-assisted routes), thermal activation, and operation. We separately identified the species from species that are only assumed and assess how firmly each is linked to function. Control is best established for the host and for activation: the framework topology and aluminum distribution define the sites available to iron, and Al pairs cap the number of bare Fe(II) centers. For most introduction routes, the share of iron in each form is not reported, no ultrasound study isolates the treatment as the only variable, and common characterization methods are blind to Fe(II) or to remote pairs, so that species counts and active-site counts are not the same quantity. We conclude with open problems and a short set of reporting recommendations.",
   "authors": [
@@ -1103,6 +1181,83 @@
   "zh_method": "未交代供热方式",
   "zh_obj": "制氨路线未明确；涉及Fe/铁体系",
   "zh_title": "控制沸石中铁的物种：制备路线与结构-功能关系的关键综述"
+ },
+ "10.3390/nitrogen7040145": {
+  "abstract": "Nitrogen losses associated with denitrification can reduce nitrogen-use efficiency (NUE) and pose a significant challenge to sustainable rice production. Understanding the diversity and distribution of nitrogen-cycling bacteria is important for identifying microorganisms potentially involved in soil nitrogen transformations. However, information on these microbial communities in Philippine rice fields remains limited. This study characterized the bacterial community composition, particularly nitrifying and denitrifying taxa, in rice fields in Guimba, Nueva Ecija (GNE), and Mangatarem (MP) and Sual (SP), Pangasinan, Philippines. Three replicate soil samples were collected from each site and analyzed separately for selected soil physicochemical properties. For 16S rRNA gene amplicon sequencing, the three replicate samples from each site were pooled and homogenized to produce one composite sample per site. The bacterial community profiles revealed differences in taxonomic composition among the three sites. The GNE site exhibited higher relative abundances of Proteobacteria (22%) and Nitrospirae (5%) than the two Pangasinan sites. In contrast, Acidobacteria was the dominant phylum in MP and SP, accounting for 51% and 33% of the respective bacterial communities. Nitrospirae represented approximately 1% of the bacterial community in both Pangasinan sites. These site-level patterns coincided with differences in soil physicochemical properties, particularly soil pH, with Nitrospirae showing a higher relative abundance in near-neutral soils and Acidobacteria being relatively more abundant in slightly acidic soils. Bradyrhizobium, a genus containing species with denitrification capabilities, was detected at all sites and exhibited the highest relative abundance in MP (0.4%), suggesting the presence of taxa potentially involved in denitrification. Additionally, culture-dependent isolation and preliminary screening yielded candidate bacterial isolates for further investigation of their nitrogen-cycling capabilities. These findings provide preliminary insights into the distribution of bacterial taxa potentially involved in soil nitrogen transformations and identify candidate microorganisms for subsequent functional characterization.",
+  "authors": [
+   "Arcee C. Tabing",
+   "Ariel G. Mactal",
+   "Marilou M. Sarong",
+   "Constancio A. Asis",
+   "Yuichi Saeki",
+   "Maria Luisa T. Mason"
+  ],
+  "brief_by": "glm-4-flash-250414",
+  "brief_from": "abstract",
+  "brief_v": 4,
+  "cross": false,
+  "date": "2026-12-03",
+  "doi": "10.3390/nitrogen7040145",
+  "first_seen": "2026-12-03T22:05:28Z",
+  "id": "10.3390/nitrogen7040145",
+  "kind": "journal",
+  "origin": "日常",
+  "score": 6,
+  "source": "Nitrogen",
+  "tier": "background",
+  "title": "16s rRNA Gene Amplicon Sequence Profiling of Nitrifying and Denitrifying Bacteria in Philippine Rice Soils: Insights for Sustainable Nitrogen Management",
+  "top": false,
+  "topics": [
+   "nh3"
+  ],
+  "url": "https://doi.org/10.3390/nitrogen7040145",
+  "via": "Crossref",
+  "watch": [],
+  "why": [],
+  "zh_brief": "与反硝化相关的氮损失会降低氮肥利用效率 (NUE)，对可持续水稻生产构成重大挑战。了解氮循环细菌的多样性和分布对于识别可能参与土壤氮转化的微生物很重要。然而，菲律宾水稻田中这些微生物群落的信息仍然有限。本研究表征了菲律宾 Guimba、Nueva Ecija (GNE)、Mangatarem (MP) 和 Sual (SP) 水稻田中细菌群落组成，特别是硝化和反硝化类群。每个地点收集三个重复土壤样品，分别分析选定的土壤理化性质。对于 16S rRNA 基因扩增子测序，每个地点的三个重复样品混合均匀，产生一个复合样品。细菌群落分析显示三个地点的类群组成存在差异。GNE 地点 Proteobacteria (22%) 和 Nitrospirae (5%) 的相对丰度高于两个 Pangasinan 地点。相反，MP 和 SP 中 Acidobacteria 是优势门，分别占细菌群落的 51% 和",
+  "zh_method": "未交代供热方式",
+  "zh_obj": "氨相关分离/检测/资源系统（非制氨反应证据）",
+  "zh_title": "菲律宾水稻土壤中硝化菌和反硝化菌的 16s rRNA 基因扩增子序列分析：可持续氮管理的启示"
+ },
+ "10.3390/physchem6040078": {
+  "abstract": "Pt/C electrocatalysts for the ammonia oxidation reaction (AOR) were synthesized by pulse-controlled Flash Joule Heating (PC-FJH) using electrical discharge pulses and characterized by XRD, TEM, Raman spectroscopy, ex situ FTIR, cyclic voltammetry and direct ammonia fuel cell tests. XRD showed progressive formation of the face-centered cubic Pt phase with increasing pulse number, while TEM revealed improved nanoparticle dispersion up to 200 pulses, followed by agglomeration at 250 pulses. Raman spectra indicated minimal changes in the carbon support, suggesting that its structural integrity was largely preserved during the ultrafast synthesis. Electrochemical tests showed that Pt/C-200 exhibited an ammonia oxidation onset potential of approximately −0.47 V vs. Ag/AgCl, approximately 70 mV lower than that of commercial Pt/C, together with the highest activity among the PC-FJH catalysts (20.8 mA mgPt−1, ≈48% of the BASF® benchmark). FTIR detected nitrogen-containing species in the electrolyte, consistent with the proposed reaction pathway. Pt/C-200 also presented the widest operating potential window, reduced nitrate/nitrite signals, and the highest maximum power density (3.56 mW cm−2), indicating promising performance for direct ammonia fuel cells.",
+  "authors": [
+   "Lucas Stano Junqueira",
+   "Felippe Gouvêa da Conceição",
+   "Nivaldo Gomes Pereira Filho",
+   "Gabriel de Almeida Silvestrin",
+   "Almir Oliveira Neto",
+   "Victoria Amatheus Maia"
+  ],
+  "brief_by": "glm-4-flash-250414",
+  "brief_from": "abstract",
+  "brief_v": 4,
+  "cross": false,
+  "date": "2026-12-02",
+  "doi": "10.3390/physchem6040078",
+  "first_seen": "2026-12-03T22:05:28Z",
+  "id": "10.3390/physchem6040078",
+  "kind": "journal",
+  "origin": "日常",
+  "score": 18,
+  "source": "Physchem",
+  "tier": "transferable",
+  "title": "Pulse-Controlled Flash Joule Heating Synthesis of Pt/C Electrocatalysts for Enhanced Ammonia Electrooxidation in Alkaline Media",
+  "top": false,
+  "topics": [
+   "joule",
+   "nh3"
+  ],
+  "url": "https://doi.org/10.3390/physchem6040078",
+  "via": "Crossref",
+  "watch": [],
+  "why": [
+   "Joule Heat"
+  ],
+  "zh_brief": "Pt/C 电催化剂用于氨氧化反应 (AOR) 的合成通过脉冲控制闪蒸焦耳热 (PC-FJH) 进行，并使用放电脉冲表征，方法包括 XRD、TEM、拉曼光谱、原位 FTIR、循环伏安法和直接氨燃料电池测试。XRD 显示随着脉冲次数增加，面心立方 Pt 相逐渐形成，TEM 显示 200 脉冲时纳米颗粒分散性改善，250 脉冲时发生团聚。拉曼光谱显示碳载体变化微小，表明其结构完整性在超快合成过程中基本保持。电化学测试显示 Pt/C-200 的氨氧化起始电位约为 -0.47 V vs. Ag/AgCl，比商业 Pt/C 低 70 mV，活性最高 (20.8 mA mgPt−1, ≈48% 的 BASF® 基准)。FTIR 检测到电解质中的含氮物种，与提出的反应途径一致。Pt/C-200 还表现出最宽的工作电位窗口，减少的硝酸盐/亚硝酸盐信号，以及最高的最大功率密度 (3.56 mW cm−2)，表",
+  "zh_method": "焦耳热用于制备",
+  "zh_obj": "电化学硝酸盐还原；涉及碳材料",
+  "zh_title": "脉冲控制闪蒸焦耳热合成 Pt/C 电催化剂用于增强碱性介质中氨的氧化"
  },
  "10.3390/w18233028": {
   "abstract": "Electrocatalytic nitrate reduction to ammonia offers a promising power-to-chemical strategy for simultaneous nitrate-N remediation and ammonia valorization. However, the efficient conversion of nitrate to ammonia remains challenging due to the difficulty in regulating the coordination environment of catalytic active sites and the reaction pathways. Herein, a nitrogen and phosphorus co-doped biochar-based Cu single-atom catalyst (NP-C-Cu) was successfully synthesized from agricultural and forestry wastes. Multidimensional characterizations confirm that Cu atoms are stably anchored within the carbon skeleton via Cu-N-P coordination bonds, exhibiting exceptional structural stability. The optimized NP-C-Cu0.6 catalyst achieves a low overpotential of 0.25 V and a double-layer capacitance of 12.25 mF cm−2. In a three-dimensional electrocatalytic system, the reaction follows first-order kinetics, achieving 99.9% nitrate-N (NO3−-N) removal and 50% ammonia-N (NH4+-N) yield within 240 min, with an energy consumption of 0.48 kWh g−1 and a Faradaic efficiency of 24.51%. Mechanistic studies reveal a dual pathway involving direct electron transfer and indirect hydrogenation by active hydrogen species (H*). These findings highlight the potential of NP-C-Cu for efficient nitrate-to-ammonia conversion and provide insights into the design of biochar-based catalysts for nitrate wastewater treatment and resource recovery.",
