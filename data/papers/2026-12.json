@@ -85,6 +85,89 @@
   "zh_obj": "过程待核实",
   "zh_title": "熵驱动的亚稳态非晶态钌团簇相捕获用于高功率和耐用的阴离子交换膜燃料电池"
  },
+ "10.1002/adma.75935": {
+  "abstract": "ABSTRACT Plasma‐electrocatalytic tandem synthesis offers a promising mild route to NH 3 from air and water, yet efficient operation requires simultaneous rapid electron transport, interfacial water activation, and selective hydrogenation of NO x − intermediates. Here, a conductive‐active support synergy is realized by embedding highly dispersed Cu species within a CrO x framework on electrospun carbon nanofibers (CuCrO x /CNFs). The continuous CNF scaffold provides efficient electron‐transport pathways, while the local Cu‐CrO x environment couples interfacial water regulation with nitrogen‐intermediate conversion. Structural analyses support the incorporation of predominantly O‐coordinated, highly dispersed Cu species into CrO x . CuCrO x /CNFs delivers an NH 3 Faradaic efficiency of ≈97% and a production rate of ≈89.25 mg cm −2 h −1 at −0.9 V (vs. RHE) for NO 2 − reduction. Potential‐dependent in situ infrared spectroscopy reveals enrichment of strongly hydrogen‐bonded interfacial water under cathodic polarization. Differential electrochemical mass spectrometry and density functional theory calculations indicate that the Cu─CrO x structure facilitates surface *H generation and lowers the thermodynamic requirement for the *NO → *HNO step. Using an authentic plasma‐derived NO x − absorbate, the catalyst maintains a Faradaic efficiency above 90% and a production rate of ≈100 mg cm −2 h −1 at 1 A cm −2 for 7 d. Recovery of NH 3 /NH 4 Cl and techno‐economic analysis highlight the potential of this process.",
+  "authors": [
+   "Lin Gu",
+   "Guohua Yao",
+   "Jinmei Xie",
+   "Ziyang Wu",
+   "Jianping Yang"
+  ],
+  "brief_by": "glm-4.7-flash",
+  "brief_from": "abstract",
+  "brief_v": 4,
+  "cross": false,
+  "date": "2026-12-04",
+  "doi": "10.1002/adma.75935",
+  "first_seen": "2026-12-04T11:31:09Z",
+  "id": "10.1002/adma.75935",
+  "kind": "journal",
+  "origin": "日常",
+  "score": 13,
+  "source": "Advanced Materials",
+  "tier": "background",
+  "title": "Electron–Hydrogen–Nitrogen Relay on CuCrO x /Carbon Nanofibers for Ampere‐Level Ammonia Synthesis From Water and Air",
+  "top": true,
+  "topics": [
+   "nh3"
+  ],
+  "url": "https://doi.org/10.1002/adma.75935",
+  "via": "Crossref",
+  "watch": [],
+  "why": [
+   "Ammonia Synthesis"
+  ],
+  "zh_brief": "通过在静电纺丝碳纳米纤维上的CrO x 框架内嵌入高度分散的Cu物种，实现了导电-活性载体协同作用。CuCrO x /CNFs在-0.9 V下对NO2-还原的NH3法拉第效率约为97%，产率约为89.25 mg cm−2 h−1。原位红外光谱显示阴极极化下强氢键界面水的富集。",
+  "zh_method": "电化学驱动，不等于床层焦耳热",
+  "zh_obj": "等离子体制氨；涉及碳材料",
+  "zh_title": "CuCrO x /碳纳米纤维上用于从水和空气制备安培级氨气的电子-氢-氮中继"
+ },
+ "10.1002/adma.75973": {
+  "abstract": "ABSTRACT Electrocatalytic nitric oxide reduction reaction (NORR) to ammonia (NH 3 ) powered by renewable electricity represents a promising alternative to conventional ammonia synthesis. However, Cu‐based catalysts typically suffer from low Faradaic efficiency for NH 3 production under ambient conditions at ampere‐level current densities. Herein, the Ni 1 Cu dilute alloy catalyst achieves an NH 3 partial current density of 1427.7 mA cm −2 at −0.25 V versus RHE, along with a yield rate of 10.7 mmol h −1 cm −2 , a Faradaic efficiency of 93.6%, and a single‐pass conversion of 60.9% for NO‐to‐NH 3 in a flow cell. In situ infrared spectroscopy characterization and theoretical calculations reveal that the incorporation of Ni species promotes the activation of H 2 O on the Cu catalyst surface, facilitating the generation of active hydrogen and thereby lowering the kinetic barrier for the *NO‐to‐*NOH hydrogenation step. When extended to a membrane electrode assembly (MEA) electrolyzer, the Ni 1 Cu catalyst delivers an NH 3 yield rate of 12.9 mmol h −1 cm −2 at a current density of 2 A cm −2 , with a corresponding Faradaic efficiency of 86.1% and a full‐cell energy efficiency of 22.9%. Furthermore, techno‐economic analysis validates the feasibility of the process and outlines potential strategies for future cost reduction.",
+  "authors": [
+   "Zhaodong Niu",
+   "Shaowei Zhang",
+   "Xiaotong Li",
+   "Qinglong Wang",
+   "Xinhui Guo",
+   "Yuwei Su",
+   "Xiaomin Zhang",
+   "Dunfeng Gao",
+   "Zhangquan Peng",
+   "Hefei Li",
+   "Tianfu Liu",
+   "Guoxiong Wang"
+  ],
+  "brief_by": "glm-4.7-flash",
+  "brief_from": "abstract",
+  "brief_v": 4,
+  "cross": false,
+  "date": "2026-12-03",
+  "doi": "10.1002/adma.75973",
+  "first_seen": "2026-12-04T11:31:09Z",
+  "id": "10.1002/adma.75973",
+  "kind": "journal",
+  "origin": "日常",
+  "score": 10,
+  "source": "Advanced Materials",
+  "tier": "background",
+  "title": "Ni─Cu Dilute Alloy Facilitated Water Activation Enables Ampere‐Level NO Electroreduction to Ammonia",
+  "top": true,
+  "topics": [
+   "nh3"
+  ],
+  "url": "https://doi.org/10.1002/adma.75973",
+  "via": "Crossref",
+  "watch": [],
+  "why": [
+   "ammonia synthesis"
+  ],
+  "zh_brief": "Ni1Cu 稀合金催化剂在 -0.25 V vs RHE 下实现了 1427.7 mA cm-2 的 NH3 部分电流密度和 93.6% 的法拉第效率。原位红外光谱和理论计算表明，Ni 物种促进了 H2O 在 Cu 表面的活化。在膜电极组件电解槽中，该催化剂在 2 A cm-2 下提供 12.9 mmol h-1 cm-2 的 NH3 产率。",
+  "zh_method": "电化学驱动，不等于床层焦耳热",
+  "zh_obj": "制氨路线未明确",
+  "zh_title": "Ni─Cu 稀合金促进水活化实现安培级 NO 电还原制氨"
+ },
  "10.1002/admt.71481": {
   "abstract": "ABSTRACT α ‐MgAgSb is a leading candidate for p‐type, near‐room‐temperature thermoelectrics and offers a less toxic alternative to conventional Bi 2 Te 3 ‐based systems. In this study, we aim to engineer MgAgSb/Cu heterointerfaces at the particle boundaries of bulk α ‐MgAgSb by means of powder Atomic Layer Deposition (ALD), with the goal of modifying scattering mechanisms and thereby improving the thermoelectric figure of merit. Powder ALD is a vapor‐phase deposition method that produces uniform, conformal coatings on high‐surface‐area, three‐dimensional substrates, making it highly suited for depositing secondary phases onto thermoelectric powders. Metallic Cu is deposited onto α ‐MgAgSb powders, aiming to improve charge transport between particles in the consolidated material by reducing the electrical resistance at interfaces. Although ALD yields discrete Cu nanoparticles on the powder surfaces, the resulting materials exhibit degraded thermoelectric performance. Microstructural characterization identifies Sb‐rich and Cu‐rich colocalized areas that trigger partial decomposition of the α ‐MgAgSb matrix and impede carrier transport. These observations indicate that, under the processing conditions employed here, Cu introduced via powder ALD is chemically incompatible with α ‐MgAgSb. More generally, this work underscores the critical role of interfacial chemical stability in thermoelectric boundary engineering.",
   "authors": [
@@ -161,6 +244,91 @@
   "zh_method": "电化学驱动，不等于床层焦耳热",
   "zh_obj": "电化学硝酸盐还原",
   "zh_title": "用于电催化废水处理与资源回收的氢溢流"
+ },
+ "10.1002/aic.70781": {
+  "abstract": "Abstract Magnesium hydride (MgH 2 ) is a promising candidate for high‐capacity solid‐state hydrogen storage, yet its practical application is strictly limited by the enormous energy input during dehydrogenation. Herein, we propose an ultrafast and energy‐efficient electrothermal dehydrogenation (EdeH) strategy of MgH 2 utilizing internal joule heating to achieve precise and rapid heat supply. We achieved ultrafast heating to target dehydrogenation temperatures at a second‐level heating rate (3.3°C/s). Compared to conventional external heating mode, the EdeH strategy drastically shortened the duration of dehydrogenation time by 83.5% and significantly lowered the net specific energy consumption by approximately 99.4%. Time‐resolved structural analyses (XRD, Raman, electron microscopy, and resistance measurements) revealed a unique dehydrogenation induction period, during which phase transition from MgH 2 to metallic Mg creates an in‐situ thermal bridge that lowers the internal thermal resistance. Meanwhile, the rapid temperature control of joule heating enables precise hydrogen release with the required amount, exhibiting significant potential for on‐site applications.",
+  "authors": [
+   "Yan Zheng",
+   "Chaojian Zhang",
+   "Fang Liu",
+   "Zhenhua Li",
+   "Mingfei Shao",
+   "Yao Shi",
+   "Wei Chen",
+   "Chengeng Li",
+   "Xue Duan"
+  ],
+  "brief_by": "glm-4.7-flash",
+  "brief_from": "abstract",
+  "brief_v": 4,
+  "cross": false,
+  "date": "2026-12-03",
+  "doi": "10.1002/aic.70781",
+  "first_seen": "2026-12-04T11:31:09Z",
+  "id": "10.1002/aic.70781",
+  "kind": "journal",
+  "origin": "日常",
+  "score": 18,
+  "source": "AIChE Journal",
+  "tier": "transferable",
+  "title": "Ultrafast and energy‐efficient dehydrogenation of magnesium hydride via internal joule heating",
+  "top": false,
+  "topics": [
+   "joule"
+  ],
+  "url": "https://doi.org/10.1002/aic.70781",
+  "via": "Crossref",
+  "watch": [],
+  "why": [
+   "joule heat"
+  ],
+  "zh_brief": "利用内部焦耳热提出了一种超快且节能的镁氢化物电热脱氢策略，实现了精确且快速的加热。该方法在秒级加热速率（3.3°C/s）下达到目标脱氢温度，与传统外部加热相比，脱氢时间缩短了83.5%，净比能耗降低了约99.4%。",
+  "zh_method": "未交代供热方式",
+  "zh_obj": "其他催化反应",
+  "zh_title": "利用内部焦耳热实现镁氢化物超快且节能的脱氢"
+ },
+ "10.1002/anie.6117440": {
+  "abstract": "ABSTRACT Current syntheses of ethylamines largely rely on ammonia (NH 3 )‐centered processes. However, NH 3 production via the Haber–Bosch process is highly energy‐ and carbon‐intensive, and its thermodynamic stability typically necessitates noble‐metal‐catalyzed systems for subsequent C─N bond formation. Here, we report a one‐vessel, sequential mechanochemical ball‐milling process for the conversion of nitrogen (N 2 ) and ethanol into ethylamines, bypassing the limitations associated with NH 3 ‐mediated pathways. Experimental results show that an iron–copper (Fe–Cu) bimetallic system affords high selectivity and yield for ethylamines. Under mechanical impact and shear, Fe activates N 2 to form iron nitride (Fe(N*)) intermediates, while Cu promotes ethanol dehydrogenation, enabling the consumption of Fe(N*) and subsequent C─N bond formation with ethanol‐derived intermediates. This work establishes a one‐vessel, sequential mechanochemical pathway for the conversion of N 2 to value‐added ethylamines using non‐noble metals.",
+  "authors": [
+   "Shuming Zhang",
+   "Yue Ma",
+   "Ruiqian Gu",
+   "Tong‐Xing Wang",
+   "Yingnan Zhao",
+   "Rui‐Qi Yao",
+   "Tonghui Wang",
+   "Gao‐Feng Han",
+   "Xing‐You Lang",
+   "Qing Jiang"
+  ],
+  "brief_by": "glm-4.7-flash",
+  "brief_from": "abstract",
+  "brief_v": 4,
+  "cross": false,
+  "date": "2026-12-03",
+  "doi": "10.1002/anie.6117440",
+  "first_seen": "2026-12-04T11:31:09Z",
+  "id": "10.1002/anie.6117440",
+  "kind": "journal",
+  "origin": "日常",
+  "score": 13,
+  "source": "Angewandte Chemie International Edition",
+  "tier": "uncertain",
+  "title": "Mechanochemical Synthesis of Ethylamines From Nitrogen and Ethanol",
+  "top": true,
+  "topics": [
+   "nh3"
+  ],
+  "url": "https://doi.org/10.1002/anie.6117440",
+  "via": "Crossref",
+  "watch": [],
+  "why": [
+   "Haber-Bosch"
+  ],
+  "zh_brief": "报告了一种一釜、顺序机械化学球磨工艺，将氮和乙醇转化为乙胺，绕过了NH3介导途径的限制。实验结果表明，Fe-Cu双金属体系对乙胺具有高选择性和产率。在机械冲击和剪切作用下，Fe活化N2形成铁氮化物中间体，Cu促进乙醇脱氢，实现了C-N键的形成。",
+  "zh_method": "机械力驱动",
+  "zh_obj": "机械化学制氨；涉及Fe/铁体系",
+  "zh_title": "通过机械化学合成从氮和乙醇制备乙胺"
  },
  "10.1002/anie.7520506": {
   "abstract": "Electrochemical spongification is uncovered as an intrinsic physical failure mode in phase-transforming bismuth electrocatalysts during nitrate-to-hydroxylamine reduction. An asymmetric electrochemical breathing strategy is developed to dynamically reconstruct the dense BiOCl template, achieving an ultra-durable 380-hour operational lifespan with a record hydroxylamine yield rate of 4.29 mmol h −1 cm −2 and 71.7% Faradaic efficiency. ABSTRACT Electrocatalytic nitrate-to-hydroxylamine (NH 2 OH) conversion offers a sustainable route for reactive nitrogen upcycling. Metallic bismuth (Bi) is intrinsically active for this reaction, yet undergoes severe structural degradation under continuous electrolysis—a failure mode we identify as electrochemical spongification, wherein the compact Bi framework cathodically relaxes into an electrically disconnected porous network. Herein, we report an “asymmetric electrochemical breathing” strategy that effectively decouples long-term catalytic durability from structural failure. Using pulsed potentials between −1.36 and +1.24 V versus the reversible hydrogen electrode (RHE), BiOCl nanosheets serve as a dynamic template, delivering a high Faradaic efficiency of 71.7% and a yield rate of 4.29 mmol h −1 cm −2 , among the highest reported for NH 2 OH electrosynthesis. Experimental and theoretical insights reveal that BiOCl rapidly reduces in situ to dense metallic Bi to drive efficient nitrate reduction. Crucially, a brief anodic pulse reconstructs the framework before irreversible degradation occurs, enabling continuous structural rejuvenation for over 380 h. This dynamic reconstruction strategy successfully suppresses the Faradaic efficiency decay rate by two orders of magnitude, establishing a robust paradigm for stabilizing highly active yet metastable electrocatalysts.",
@@ -288,6 +456,42 @@
   "zh_method": "电化学驱动，不等于床层焦耳热",
   "zh_obj": "电化学硝酸盐还原",
   "zh_title": "氧化物衍生钴催化剂在电化学硝酸盐还原制备氨方面的选择性研究"
+ },
+ "10.1002/smm2.70132": {
+  "abstract": "Water electrolysis driven by renewable energy is widely regarded as a key pathway toward a carbon‐neutral energy system. Nevertheless, its large‐scale application remains constrained by the high cost and inadequate catalytic performance of electrocatalysts for hydrogen evolution reaction (HER) and oxygen evolution reaction (OER). In recent years, ultrafast Joule heating technology has gradually overcome the performance limitations associated with traditional heat treatment, due to its unique advantages in introducing non‐equilibrium synthesis pathways, constructing metastable phases, and enriching defect structures. Based on this foundation, the combination of AI‐assisted machine learning and high‐throughput technologies not only precisely elucidates the complex relationships between synthesis parameters and catalytic activity but also establishes a fully closed‐loop process spanning the component prediction, ultrafast preparation, performance feedback, and iterative optimization. This synergistic procedure of algorithm‐driven design and precise synthesis offers a rational design for high‐performance and durable electrocatalytic materials. This review provides a systematical overview of recent progress in Joule heating‐based ultrafast synthesis techniques and AI‐assisted catalyst design for electrochemical water splitting. It highlights emerging opportunities from their interdisciplinary integration and discusses the remaining challenges and future directions for scalable electrocatalyst fabrication and practical green hydrogen production technologies.",
+  "authors": [
+   "Hongyang Wang",
+   "Xiaoya Cui",
+   "Guocheng Lv"
+  ],
+  "brief_by": "glm-4.7-flash",
+  "brief_from": "abstract",
+  "brief_v": 4,
+  "cross": false,
+  "date": "2026-12-01",
+  "doi": "10.1002/smm2.70132",
+  "first_seen": "2026-12-04T11:31:09Z",
+  "id": "10.1002/smm2.70132",
+  "kind": "journal",
+  "origin": "日常",
+  "score": 18,
+  "source": "SmartMat",
+  "tier": "transferable",
+  "title": "AI‐Driven Ultrafast Synthesis of Nanocatalysts for Electrochemical Water Splitting",
+  "top": false,
+  "topics": [
+   "joule"
+  ],
+  "url": "https://doi.org/10.1002/smm2.70132",
+  "via": "OpenAlex",
+  "watch": [],
+  "why": [
+   "Joule heat"
+  ],
+  "zh_brief": "综述了基于闪蒸焦耳热的超快合成技术以及AI辅助的电催化水分解催化剂设计。该综述强调了算法驱动的设计与精确合成相结合的协同过程，为高性能和耐久的电催化材料提供了理性设计，并讨论了大规模电催化剂制造和实际绿色制氢技术的机遇与挑战。",
+  "zh_method": "电化学驱动，不等于床层焦耳热",
+  "zh_obj": "析氢反应",
+  "zh_title": "用于电化学水分解的AI驱动纳米催化剂超快合成"
  },
  "10.1007/s10562-026-05596-x": {
   "ab_check_v": 2,
@@ -798,6 +1002,86 @@
   "zh_obj": "氨相关分离/检测/资源系统（非制氨反应证据）",
   "zh_title": "含Cu(CH3COO)2的金属有机凝胶用于低浓度氨捕获和选择性分离"
  },
+ "10.1021/acssuschemeng.6c11181": {
+  "abstract": "Electrochemical nitrate reduction to ammonia production (NO3RR) is hindered by the difficulty in synchronizing catalytic activity and product selectivity. Herein, a CuxO/CoO/Ag tandem heterogeneous structure with abundant active sites and optimized electron transfer across was developed to solve this problem. This as-prepared tandem heterogeneous achieves a pollutant removal efficiency as high as 94.3%. Further study confirms that this developed tandem structure effectively reduces interface charge transfer resistance, and its uniformly distributed surface potential allows all active sites to work synergistically. In situ characterization confirms that *NOH is a key intermediate, and the overall conversion of NO to NH3 mainly proceeds via the hydrogenation pathway involving *H. The catalyst maintains a stable structure and consistent activity even after prolonged long-term electrolytic operation. This research presents a feasible strategy for developing high-performance NO3RR electrocatalysts, which in turn advances the development of sustainable ammonia synthesis and nitrate-containing wastewater recycling technology.",
+  "authors": [
+   "Jing Wang",
+   "Zichen Liu",
+   "Yue Gui",
+   "Zhuofan Shen",
+   "Changlong Tang",
+   "Li Jin",
+   "Jingru Liang",
+   "Tongming Sun",
+   "Yanfeng Tang",
+   "Minmin Wang"
+  ],
+  "brief_by": "glm-4.7-flash",
+  "brief_from": "abstract",
+  "brief_v": 4,
+  "cross": false,
+  "date": "2026-12-04",
+  "doi": "10.1021/acssuschemeng.6c11181",
+  "first_seen": "2026-12-04T11:31:09Z",
+  "id": "10.1021/acssuschemeng.6c11181",
+  "kind": "journal",
+  "origin": "日常",
+  "score": 9,
+  "source": "ACS Sustainable Chemistry & Engineering",
+  "tier": "background",
+  "title": "Interfacial Charge Modulation of Cu x O/CoO/Ag Ternary Heterostructure Toward High-Efficiency Nitrate Removal and Ammonia Electrosynthesis",
+  "top": false,
+  "topics": [
+   "nh3"
+  ],
+  "url": "https://doi.org/10.1021/acssuschemeng.6c11181",
+  "via": "OpenAlex",
+  "watch": [],
+  "why": [
+   "ammonia synthesis"
+  ],
+  "zh_brief": "研究开发了具有丰富活性位点的 CuxO/CoO/Ag 串联异质结构，实现了 94.3% 的污染物去除效率。该结构有效降低了界面电荷转移电阻，使所有活性位点协同工作。原位表征证实 *NOH 是关键中间体，且反应主要沿涉及 *H 的氢化路径进行。",
+  "zh_method": "电化学驱动，不等于床层焦耳热",
+  "zh_obj": "电化学硝酸盐还原",
+  "zh_title": "面向高效硝酸盐去除与氨电合成的 Cu x O/CoO/Ag 三元异质结构界面电荷调制"
+ },
+ "10.1021/bk-2026-1540.ch002": {
+  "abstract": "Single-atom catalysts (SACs) represent a transformative class of catalytic materials for electrochemical hydrogen generation because of their maximum metal utilization, well-defined coordination environments, tunable electronic structures, and high intrinsic catalytic activity. By anchoring isolated metal atoms on conductive or semiconducting supports, SACs can regulate water dissociation, optimize hydrogen intermediate adsorption, accelerate interfacial charge transfer, and improve the hydrogen evolution reaction (HER) under alkaline, acidic, and neutral conditions. This chapter presents a comprehensive account of the design principles, synthesis methods, advanced characterization, and electrocatalytic applications of SACs for sustainable hydrogen production. Particular emphasis is placed on metal-support interactions, coordination engineering, defect-mediated anchoring, heteroatom doping, and local electronic modulation for stabilizing atomically dispersed active sites. Both noble-metal SACs, including Pt, Ru, Pd, and Rh, and earth-abundant alternatives based on Fe, Co, Ni, Cu, Mo, and Zn are critically discussed with respect to activity, stability, loading, and scalability. Key synthesis routes, such as wet-chemical impregnation, atomic layer deposition, pyrolysis, MOF-derived strategies, defect engineering, and coordination-confined methods, are outlined. The advanced analytical tools, including aberration-corrected HAADF-STEM, X-ray absorption spectroscopy, XPS, EPR, operando spectroscopy, and density functional theory, are highlighted for establishing atomic dispersion, coordination structure, oxidation state, and catalytic evolution under working conditions. The chapter further correlates local atomic configuration, electronic coupling, support conductivity, and reaction intermediates with HER performance. Current limitations, including atom migration, low loading, durability concerns, and mechanistic uncertainty, are addressed. Future directions include scalable fabrication, operando-guided catalyst optimization, AI-assisted discovery, dual-atom catalysts, and integration into practical water-electrolysis devices for efficient green hydrogen production.",
+  "authors": [
+   "Amit Kumar Gautam",
+   "Bhavya Jaksani",
+   "Hafijul Islam",
+   "Ujjwal Pal"
+  ],
+  "brief_by": "glm-4.7-flash",
+  "brief_from": "abstract",
+  "brief_v": 4,
+  "cross": false,
+  "date": "2026-12-03",
+  "doi": "10.1021/bk-2026-1540.ch002",
+  "first_seen": "2026-12-04T11:31:09Z",
+  "id": "10.1021/bk-2026-1540.ch002",
+  "kind": "journal",
+  "origin": "日常",
+  "score": 15,
+  "source": "",
+  "tier": "transferable",
+  "title": "Design, Synthesis and Characterization of Single-Atom Catalysts for Electrocatalytic Hydrogen Generation",
+  "top": false,
+  "topics": [
+   "ald"
+  ],
+  "url": "https://doi.org/10.1021/bk-2026-1540.ch002",
+  "via": "OpenAlex",
+  "watch": [],
+  "why": [
+   "atomic layer deposit"
+  ],
+  "zh_brief": "综述了用于可持续制氢的单原子催化剂的设计原理、合成方法、先进表征和电催化应用。文章重点讨论了金属-载体相互作用、配位工程、缺陷介导锚定、杂原子掺杂和局部电子调制，并对比了贵金属和丰产金属单原子催化剂在活性、稳定性、负载量和可扩展性方面的表现。",
+  "zh_method": "电化学驱动，不等于床层焦耳热",
+  "zh_obj": "析氢反应；涉及Ru/钌体系、Fe/铁体系、原子层沉积",
+  "zh_title": "用于电催化制氢的单原子催化剂的设计、合成与表征"
+ },
  "10.1038/s41563-026-02810-4": {
   "abstract": "Microbial consortia encapsulated in stimulus-responsive polysaccharides form discrete niches that, through their own metabolism, fuse into compartmentalized yet interconnected living materials. These materials support patterning, communication and division of labour, and serve as automated evolutionary platforms or as living seed coatings that aid plant bioremediation and nitrogen fixation.",
   "authors": [
@@ -873,6 +1157,47 @@
   "zh_method": "电化学驱动，不等于床层焦耳热",
   "zh_obj": "电化学氮还原",
   "zh_title": "使用苯甲醛衍生化的液相色谱定量气相氨：在锂介导的氮还原中的应用"
+ },
+ "10.1039/d6ee06628c": {
+  "abstract": "Molecular nitrogen (N₂) is thermodynamically stable and kinetically inert, which fundamentally hinders its direct utilization in chemical synthesis. Non-thermal plasma (NTP) offers an attractive route for nitrogen fixation. However, the...",
+  "authors": [
+   "Xinke Yu",
+   "Yueming Zhang",
+   "Longyi Li",
+   "Lindong Liu",
+   "Gaosi Han",
+   "Dengzhou Jia",
+   "Zhong Lin Wang",
+   "Laipan Zhu"
+  ],
+  "brief_by": "glm-4.7-flash",
+  "brief_from": "abstract",
+  "brief_v": 4,
+  "cross": false,
+  "date": "2026-12-04",
+  "doi": "10.1039/d6ee06628c",
+  "first_seen": "2026-12-04T11:31:09Z",
+  "id": "10.1039/d6ee06628c",
+  "kind": "journal",
+  "origin": "日常",
+  "score": 13,
+  "source": "Energy & Environmental Science",
+  "tier": "background",
+  "title": "Self-powered nitrogen plasma chemical transistor for efficient air nitrogen fixation and carbon-nitrogen coupling",
+  "top": true,
+  "topics": [
+   "nh3"
+  ],
+  "url": "https://doi.org/10.1039/d6ee06628c",
+  "via": "Crossref",
+  "watch": [],
+  "why": [
+   "nitrogen fixation"
+  ],
+  "zh_brief": "针对分子氮热力学稳定和动力学惰性的问题，利用非热等离子体提供氮固定的吸引途径。该研究提出了一种自供电氮等离子体化学晶体管，旨在实现高效的空气氮固定和碳氮耦合。",
+  "zh_method": "等离子体驱动",
+  "zh_obj": "等离子体制氨",
+  "zh_title": "用于高效空气氮固定和碳氮耦合的自供电氮等离子体化学晶体管"
  },
  "10.1039/d6gc06915k": {
   "abstract": "The surge in spent lithium-ion batteries necessitated immediate attention to sustainable recycling of essential materials. Graphite was categorized as a strategic raw material, and its recycling carried substantial economic, social,...",
@@ -1161,6 +1486,39 @@
   "zh_method": "电化学驱动，不等于床层焦耳热",
   "zh_obj": "电化学硝酸盐还原；涉及碳材料",
   "zh_title": "原位组装图炔/MnOOH 异质结构界面用于高效硝酸盐至氨转化"
+ },
+ "10.3390/catal16121089": {
+  "abstract": "Mechanochemical synthesis offers an effective route for preparing and modifying supported oxide catalysts by driving solid-state reactions and regulating defect populations, metal dispersion, and metal–support interfaces, often with reduced solvent consumption. This review focuses primarily on supported oxide catalysts, including metal species and atomically dispersed sites anchored on oxide supports, together with closely related oxide-based composites. Selected metallic, MOF-derived, and other non-oxide systems are discussed only as illustrative examples of mechanochemical activation and active-site regulation rather than as a comprehensive survey of these catalyst classes. However, the relationships among milling conditions, active-site formation, and catalytic performance are still difficult to quantify. We examine mechanical energy transfer, synthesis strategies, milling parameters, and reaction monitoring, emphasizing defect engineering, interfacial regulation, and single-atom catalysts. The review distinguishes structures formed during milling from those generated during subsequent thermal treatment or catalytic operation. We compare activity, selectivity, and stability in the selective catalytic reduction of NOx with ammonia (NH3-SCR), oxidation of carbon monoxide (CO) and volatile organic compounds (VOCs), CO2 conversion, and electrocatalysis. Across these reactions, increased milling intensity, defect abundance, or metal loading does not consistently improve catalytic performance; the coordination, accessibility, and stability of active sites are critical. Challenges include quantitative process characterization, synthesis reproducibility, equipment-derived contamination, continuous processing, and verification of environmental benefits. To relate milling conditions to catalyst performance, researchers need to pair mechanical measurements with time-resolved structural analysis and assess catalytic durability alongside process-level energy and material consumption. Such evidence is needed to identify when mechanochemical routes offer reproducible structural and functional advantages over conventional catalyst preparation.",
+  "authors": [
+   "Yunqi He",
+   "Rui Wang"
+  ],
+  "brief_by": "glm-4.7-flash",
+  "brief_from": "abstract",
+  "brief_v": 4,
+  "cross": false,
+  "date": "2026-12-03",
+  "doi": "10.3390/catal16121089",
+  "first_seen": "2026-12-04T11:31:09Z",
+  "id": "10.3390/catal16121089",
+  "kind": "journal",
+  "origin": "日常",
+  "score": 6,
+  "source": "Catalysts",
+  "tier": "background",
+  "title": "Recent Advances in Mechanochemical Preparation of Supported Oxide Catalysts: Process Control, Active-Site Engineering, and Catalytic Applications",
+  "top": false,
+  "topics": [
+   "nh3"
+  ],
+  "url": "https://doi.org/10.3390/catal16121089",
+  "via": "OpenAlex",
+  "watch": [],
+  "why": [],
+  "zh_brief": "综述了机械化学合成在制备和改性负载型氧化物催化剂方面的有效途径，重点关注缺陷工程、界面调节和单原子催化剂。文章比较了 NH3-SCR、CO 和 VOC 氧化、CO2 转化及电催化反应中的活性、选择性和稳定性。研究指出，增加研磨强度或缺陷丰度并不总能改善催化性能。",
+  "zh_method": "电化学驱动，不等于床层焦耳热",
+  "zh_obj": "机械化学制氨",
+  "zh_title": "机械化学制备负载型氧化物催化剂的最新进展：过程控制、活性位点工程与催化应用"
  },
  "10.3390/iron1010005": {
   "abstract": "Iron-containing zeolites are used for selective oxidation, the reduction of nitrogen oxide emissions, adsorption and Fenton-type water treatment. Their properties are determined less by the total iron content than by its form: framework Fe(III), isolated or paired extra-framework cations, oxo-clusters, or oxide nanoparticles. This critical review asks how far this form can be controlled, rather than merely observed. It follows iron through the stages that decide it: the synthesis gel, introduction into a finished zeolite (ion exchange, impregnation, gas-phase, solid-state, ultrasound-, mechanochemical- and microwave-assisted routes), thermal activation, and operation. We separately identified the species from species that are only assumed and assess how firmly each is linked to function. Control is best established for the host and for activation: the framework topology and aluminum distribution define the sites available to iron, and Al pairs cap the number of bare Fe(II) centers. For most introduction routes, the share of iron in each form is not reported, no ultrasound study isolates the treatment as the only variable, and common characterization methods are blind to Fe(II) or to remote pairs, so that species counts and active-site counts are not the same quantity. We conclude with open problems and a short set of reporting recommendations.",
