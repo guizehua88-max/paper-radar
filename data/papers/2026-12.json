@@ -644,6 +644,43 @@
   "zh_obj": "电化学硝酸盐还原",
   "zh_title": "基于Cu的氧化物电催化剂用于硝酸盐到氨的转化：动态重构、结构工程和光电化学耦合"
  },
+ "10.1016/j.chemphys.2026.113614": {
+  "abstract": "",
+  "authors": [
+   "Jingzhou Wang",
+   "Min Zhang",
+   "Qinglong Fang",
+   "Xumei Zhao",
+   "Caijuan Xia"
+  ],
+  "brief_by": "glm-4.7-flash",
+  "brief_from": "title",
+  "brief_v": 4,
+  "cross": false,
+  "date": "2026-12",
+  "doi": "10.1016/j.chemphys.2026.113614",
+  "first_seen": "2026-12-04T19:43:30Z",
+  "id": "10.1016/j.chemphys.2026.113614",
+  "kind": "journal",
+  "origin": "日常",
+  "score": 9,
+  "source": "Chemical Physics",
+  "tier": "background",
+  "title": "Theoretical study on heteronuclear Fe-based catalysts supported with pyrazine-based graphene for electroreduction of nitrogen into ammonia",
+  "top": false,
+  "topics": [
+   "nh3"
+  ],
+  "url": "https://doi.org/10.1016/j.chemphys.2026.113614",
+  "via": "Crossref",
+  "watch": [],
+  "why": [
+   "reduction of nitrogen"
+  ],
+  "zh_method": "电化学驱动，不等于床层焦耳热",
+  "zh_obj": "电化学氮还原；涉及Fe/铁体系、碳材料",
+  "zh_title": "基于吡嗪基石墨烯负载异核铁基催化剂电还原氮气生成氨的理论研究"
+ },
  "10.1016/j.fuel.2026.142383": {
   "ab_check_v": 2,
   "ab_result": "not_found",
@@ -792,6 +829,51 @@
   "zh_method": "焦耳热用于制备",
   "zh_obj": "材料制备/结构调控",
   "zh_title": "闪蒸焦耳热耦合水热升级处理抛光粉末废料中的 Al/Si 富余浸出残渣制备 NaA 分子筛用于高效重金属去除"
+ },
+ "10.1016/j.mtener.2026.102473": {
+  "ab_check_v": 2,
+  "ab_result": "retry",
+  "ab_source_checked_at": {
+   "OpenAlex": "2026-12-04"
+  },
+  "ab_sources_checked": [
+   "OpenAlex"
+  ],
+  "ab_try": "2026-12-04",
+  "abstract": "",
+  "authors": [
+   "Xiangyang Zhang",
+   "Zhijie He",
+   "Dehong Lu",
+   "Xiaohua Yu"
+  ],
+  "brief_by": "glm-4.7-flash",
+  "brief_from": "title",
+  "brief_v": 4,
+  "cross": false,
+  "date": "2026-12-04",
+  "doi": "10.1016/j.mtener.2026.102473",
+  "first_seen": "2026-12-04T19:43:30Z",
+  "id": "10.1016/j.mtener.2026.102473",
+  "kind": "journal",
+  "origin": "日常",
+  "score": 9,
+  "source": "Materials Today Energy",
+  "tier": "background",
+  "title": "Multilevel screening of TM@C8N8 single-atom catalysts for efficient electrocatalytic nitrate reduction: Electronic structure insights and machine learning descriptors",
+  "top": false,
+  "topics": [
+   "nh3"
+  ],
+  "url": "https://doi.org/10.1016/j.mtener.2026.102473",
+  "via": "Crossref",
+  "watch": [],
+  "why": [
+   "nitrate reduction"
+  ],
+  "zh_method": "电化学驱动，不等于床层焦耳热",
+  "zh_obj": "电化学硝酸盐还原",
+  "zh_title": "用于高效电催化硝酸盐还原的多级筛选TM@C8N8单原子催化剂：电子结构见解与机器学习描述符"
  },
  "10.1016/j.surfin.2026.111478": {
   "ab_check_v": 2,
@@ -1240,6 +1322,44 @@
   "zh_method": "焦耳热用于制备",
   "zh_obj": "材料制备/结构调控；涉及碳材料",
   "zh_title": "从废旧锂离子电池中通过微波辅助和闪蒸焦耳热驱动的氯化焙烧进行高纯石墨回收以再生阳极"
+ },
+ "10.1039/d6mh01338d": {
+  "abstract": "A β-iron (phthalocyanine)/graphite composite is activated by air (O 2 /N 2 ) to allow N 2 fixation under exceptionally moderate temperature and pressure conditions (N 2 /H 2 65 °C/30 bar). An applied electric field enhances the reaction by a four fold excess.",
+  "authors": [
+   "Silvio Heinschke",
+   "Jörg Engstler",
+   "Martin Panthöfer",
+   "Angela Möller",
+   "Jörg J. Schneider"
+  ],
+  "brief_by": "glm-4.7-flash",
+  "brief_from": "abstract",
+  "brief_v": 4,
+  "cross": false,
+  "date": "2026-12-04",
+  "doi": "10.1039/d6mh01338d",
+  "first_seen": "2026-12-04T19:43:30Z",
+  "id": "10.1039/d6mh01338d",
+  "kind": "journal",
+  "origin": "日常",
+  "score": 28,
+  "source": "Materials Horizons",
+  "tier": "direct",
+  "title": "Nitrogen fixation under exceptionally mild temperature and pressure conditions. Tuning iron catalysis at a solid/gas interface",
+  "top": false,
+  "topics": [
+   "nh3"
+  ],
+  "url": "https://doi.org/10.1039/d6mh01338d",
+  "via": "Crossref",
+  "watch": [],
+  "why": [
+   "Nitrogen fixation"
+  ],
+  "zh_brief": "通过空气活化β-铁（酞菁）/石墨复合材料，在65 °C/30 bar条件下实现N2固定。施加电场使反应速率提高四倍。",
+  "zh_method": "电场辅助，未证实焦耳供热",
+  "zh_obj": "制氨路线未明确；涉及Fe/铁体系、碳材料",
+  "zh_title": "在极温和的温度和压力条件下固定氮气。在固/气界面调节铁催化"
  },
  "10.1039/d6qi02206e": {
   "abstract": "The electrochemical nitrogen reduction reaction (NRR) offers a promising green pathway for the synthesis of ambient ammonia (NH3). However, achieving high activity and selectivity simultaneously within a single catalyst remains...",
