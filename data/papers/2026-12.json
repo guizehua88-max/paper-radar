@@ -168,6 +168,46 @@
   "zh_obj": "制氨路线未明确",
   "zh_title": "Ni─Cu 稀合金促进水活化实现安培级 NO 电还原制氨"
  },
+ "10.1002/adma.75990": {
+  "abstract": "RuIrFeCoMoTi high-entropy alloy supported on TiN is fabricated by scalable ball milling and ultrafast Joule heating. Atomic interfacial coupling and lattice distortion induce charge redistribution, creating an OPM-favorable oxo-hydroxo coupling pathway. This interfacial-lattice co-engineering realizes multi-metallic site division of labor, enhancing acidic OER activity and suppressing Ru dissolution for durable PEM water electrolysis. ABSTRACT Ruthenium-based catalysts exhibit high intrinsic activity for the acidic oxygen evolution reaction (OER) yet suffer rapid and severe anodic degradation under practical operating conditions. Herein, we report a RuIrFeCoMoTi high-entropy alloy supported on TiN (HEA@TiN) fabricated via scalable ball-milling combined with ultrafast Joule-heating. The transient thermal shock homogenizes the multimetallic alloy and drives substantial Ti diffusion from the TiN support into the HEA phase, constructing an atomically coupled hetero-interface. Site specific functional division is revealed, where Ru containing sites dominate OER catalytic activity, Ir stabilizes the high entropy metallic framework, and the high entropy lattice favors the oxide pathway mediated (OPM) mechanism. DFT calculations identify a Fe–Mo–Ru–Ti local atomic motif beneficial for OPM. This atomic coupling suppresses Ru dissolution and TiN corrosion, and electrostatically reconstructs a bias-dependent interfacial layer that is more water-affine yet less strongly hydrogen-bonded, effectively relieving proton-coupled kinetic constraints. Enabled by interfacial-lattice co-engineering, HEA@TiN delivers 177 mV overpotential at 10 mA cm −2 , and it operates at 1.58 V (1 A cm −2 ) with merely 25 mV voltage decay over 1000 h in PEM electrolysis, offering a practical strategy to reconcile high activity and long-term durability for acidic OER.",
+  "authors": [
+   "Xiaoxiao Duan",
+   "Shu Liu",
+   "Haiping Li",
+   "Kepeng Song",
+   "Xiuling Jiao",
+   "Yuguo Xia",
+   "Dairong Chen"
+  ],
+  "brief_by": "glm-4.7-flash",
+  "brief_from": "abstract",
+  "brief_v": 4,
+  "cross": false,
+  "date": "2026-12-04",
+  "doi": "10.1002/adma.75990",
+  "first_seen": "2026-12-05T19:16:06Z",
+  "id": "10.1002/adma.75990",
+  "kind": "journal",
+  "origin": "日常",
+  "score": 19,
+  "source": "Advanced Materials",
+  "tier": "transferable",
+  "title": "Interfacial Microenvironment Engineering via Atomically Coupled HEA@TiN for Efficient and Long‐Lived PEM Water Electrolysis",
+  "top": true,
+  "topics": [
+   "joule"
+  ],
+  "url": "https://doi.org/10.1002/adma.75990",
+  "via": "RSS·Advanced Materials",
+  "watch": [],
+  "why": [
+   "Joule heat"
+  ],
+  "zh_brief": "利用可扩展球磨结合超快闪蒸焦耳加热制备了负载于 TiN 的 RuIrFeCoMoTi 高熵合金（HEA@TiN）。原子界面耦合和晶格畸变诱导电荷重分布，构建了有利于 OPM 的氧羟耦合路径。该界面-晶格协同工程实现了多金属位点分工，在质子交换膜水电解中提升了酸性析氧反应活性并抑制了 Ru 溶解，在 1 A cm−2 下运行 1000 h 电压衰减仅 25 mV。",
+  "zh_method": "反应阶段焦耳/电阻供热",
+  "zh_obj": "过程待核实；涉及Ru/钌体系、Fe/铁体系",
+  "zh_title": "通过原子耦合 HEA@TiN 界面微环境工程实现高效且长寿命的质子交换膜水电解"
+ },
  "10.1002/admt.71481": {
   "abstract": "ABSTRACT α ‐MgAgSb is a leading candidate for p‐type, near‐room‐temperature thermoelectrics and offers a less toxic alternative to conventional Bi 2 Te 3 ‐based systems. In this study, we aim to engineer MgAgSb/Cu heterointerfaces at the particle boundaries of bulk α ‐MgAgSb by means of powder Atomic Layer Deposition (ALD), with the goal of modifying scattering mechanisms and thereby improving the thermoelectric figure of merit. Powder ALD is a vapor‐phase deposition method that produces uniform, conformal coatings on high‐surface‐area, three‐dimensional substrates, making it highly suited for depositing secondary phases onto thermoelectric powders. Metallic Cu is deposited onto α ‐MgAgSb powders, aiming to improve charge transport between particles in the consolidated material by reducing the electrical resistance at interfaces. Although ALD yields discrete Cu nanoparticles on the powder surfaces, the resulting materials exhibit degraded thermoelectric performance. Microstructural characterization identifies Sb‐rich and Cu‐rich colocalized areas that trigger partial decomposition of the α ‐MgAgSb matrix and impede carrier transport. These observations indicate that, under the processing conditions employed here, Cu introduced via powder ALD is chemically incompatible with α ‐MgAgSb. More generally, this work underscores the critical role of interfacial chemical stability in thermoelectric boundary engineering.",
   "authors": [
@@ -417,6 +457,50 @@
   "zh_obj": "电化学硝酸盐还原",
   "zh_title": "脉冲激光照射下溶液中氧化物向合金转变的自由基介导直接观测"
  },
+ "10.1002/smll.77000": {
+  "abstract": "2D Mo- and W-based MXenes and MBenes are promising noble-metal-free catalysts for nitrate-to-ammonia conversion, yet their synthesis is hindered by conventional Lewis acidic molten salt etching. Such melts have weak oxidizing power to only remove interlayer A atoms and fail to oxidize high-redox-potential Mo/W metal sublattices, yielding substituted MAX phases or metal carbides/borides rather than surface-terminated 2D nanosheets. Here, we establish a universal thermodynamic rule that M-sublattice oxidation is mandatory for the topological transformation of MAX/MAB precursors into MXenes/MBenes, and develop a vapor-phase nonmetal halide etching strategy to overcome this long-standing bottleneck. High-potential gaseous etchants including CCl4, sulfur chlorides and selenium chlorides supply sufficient redox strength to eliminate A-layer atoms and tune Mo/W valence states, producing a library of Mo-based 2D materials with precisely controlled -Cl, -S and -Se terminations that can be exfoliated into stable few-layer colloidal sheets. XPS verifies electron-deficient Mo active sites formed after gas etching. With modulated Mo electronic structures and sulfur functionalization, Fe-alloyed MBenes deliver remarkable activity and cycling stability for electron-beam-driven nitrate reduction. This redox-potential-directed vapor etching provides a predictive route toward inaccessible Mo/W layered materials and expands the compositional space of 2D transition-metal carbides and borides for catalysis and energy applications.",
+  "authors": [
+   "Xudong Wang",
+   "Yakun Zuo",
+   "Qian Fang",
+   "Ke Chen",
+   "Lin Gao",
+   "Yiming Zhang",
+   "Mian Li",
+   "Changjiang Hu",
+   "Jun Ma",
+   "Zhifang Chai",
+   "Qing Huang"
+  ],
+  "brief_by": "glm-4.7-flash",
+  "brief_from": "abstract",
+  "brief_v": 4,
+  "cross": false,
+  "date": "2026-12-03",
+  "doi": "10.1002/smll.77000",
+  "first_seen": "2026-12-05T19:16:06Z",
+  "id": "10.1002/smll.77000",
+  "kind": "journal",
+  "origin": "日常",
+  "score": 9,
+  "source": "Small",
+  "tier": "background",
+  "title": "Nonmetal Halide Vapor Etching Toward Tunable Mo/W‐Based MXenes and MBenes for Boosted Radiocatalytic Nitrate Reduction",
+  "top": false,
+  "topics": [
+   "nh3"
+  ],
+  "url": "https://doi.org/10.1002/smll.77000",
+  "via": "OpenAlex",
+  "watch": [],
+  "why": [
+   "nitrate-to-ammonia"
+  ],
+  "zh_brief": "针对传统路易斯酸性熔盐刻蚀无法氧化高氧化还原电位的 Mo/W 亚晶格的问题，建立了 MAX/MAB 前驱体向 MXenes/MBenes 转变必须进行 M 亚晶格氧化的热力学规则，并开发了非金属卤化物气相刻蚀策略。CCl4、硫氯化物和硒氯化物等高电位气体刻蚀剂消除了 A 层原子并调节了 Mo/W 价态，制备出具有精确控制的 -Cl、-S 和 -Se 终止基团的 2D 材料。Fe 合金化 MBenes 在电子束驱动下表现出卓越的硝酸盐还原活性和循环稳定性。",
+  "zh_method": "未交代供热方式",
+  "zh_obj": "其他催化反应",
+  "zh_title": "非金属卤化物气相刻蚀用于可调 Mo/W 基 MXenes 和 MBenes 以增强放射催化硝酸盐还原"
+ },
  "10.1002/smll.77009": {
   "abstract": "ABSTRACT The electrocatalytic synthesis of ammonia (NH 3 ) offers a sustainable alternative to the traditional Haber‐Bosch process. The benefit is amplified when NH 3 is produced from nitrate reduction (NO 3 − RR) because it simultaneously addresses NO 3 − pollution in water sources. Given that the NO 3 − RR to NH 3 is a complex eight‐electron transfer process, developing highly active, selective, and stable catalysts is crucial. In this study, we developed a cobalt (Co) oxide‐derived hydroxide catalyst for selective and stable NO 3 − RR to NH 3 . Our approach involves growing an oxide layer on the surface of metallic Co foam, followed by electrochemical reduction in alkaline conditions to promote reconstruction of the surface into a Co(OH) 2 ‐containing state. The catalyst delivered a remarkable NH 3 Faradaic efficiency (F.E.) of 97.1% with a total current density of 390 mA cm −2 at ‐0.4 V vs the reversible hydrogen electrode (RHE), along with a notable yield rate of 2.2 mmol h −1 cm −2 . A 50‐hour stability in a membrane electrode assembly (MEA) cell was further demonstrated. We attribute the selective and stable performance of our catalyst to the presence of the stable Co(OH) 2 ‐containing surface derived from cobalt oxide. This work offers valuable insights into the surface reconstruction of oxide‐derived catalysts and a straightforward approach for catalyst optimization.",
   "authors": [
@@ -645,6 +729,48 @@
   "zh_method": "电化学驱动，不等于床层焦耳热",
   "zh_obj": "电化学硝酸盐还原",
   "zh_title": "基于Cu的氧化物电催化剂用于硝酸盐到氨的转化：动态重构、结构工程和光电化学耦合"
+ },
+ "10.1016/j.ces.2026.125783": {
+  "abstract": "",
+  "authors": [
+   "Meghana Idamakanti",
+   "Tangyuan Li",
+   "Kaizhu Zeng",
+   "Yuanyuan Li",
+   "Zili Wu",
+   "David S. Sholl",
+   "Liangbing Hu",
+   "Praveen Bollini"
+  ],
+  "brief_by": "glm-4.7-flash",
+  "brief_from": "title",
+  "brief_v": 4,
+  "cross": false,
+  "date": "2026-12",
+  "doi": "10.1016/j.ces.2026.125783",
+  "first_seen": "2026-12-05T19:16:06Z",
+  "id": "10.1016/j.ces.2026.125783",
+  "kind": "journal",
+  "origin": "日常",
+  "score": 26,
+  "source": "Chemical Engineering Science",
+  "tier": "transferable",
+  "title": "Quantitative interpretation of propane dehydrogenation kinetics over spatially non-isothermal joule-heated platinum-carbon felts",
+  "top": false,
+  "topics": [
+   "joule"
+  ],
+  "url": "https://doi.org/10.1016/j.ces.2026.125783",
+  "via": "Crossref",
+  "watch": [
+   "Liangbing Hu"
+  ],
+  "why": [
+   "joule-heat"
+  ],
+  "zh_method": "反应阶段焦耳/电阻供热",
+  "zh_obj": "其他催化反应",
+  "zh_title": "空间非等温闪蒸焦耳加热铂碳毡上丙烷脱氢动力学的定量解释"
  },
  "10.1016/j.chemphys.2026.113614": {
   "ab_check_v": 2,
@@ -985,6 +1111,47 @@
   "zh_method": "未交代供热方式",
   "zh_obj": "材料制备/结构调控；涉及原子层沉积",
   "zh_title": "通过 Al₂O₃ 原子层沉积调节 PEMFC 催化层界面润湿性以增强水管理"
+ },
+ "10.1021/acs.iecr.6c03921": {
+  "abstract": "Abstract Electrocatalytic nitrate reduction process (NO3RR) offers a dual-benefit strategy for wastewater remediation and green ammonia synthesis. While Cu–Fe bimetallic catalysts have emerged as promising nonprecious metal alternatives for NO3RR, conventional synthesis methods relying on high-temperature pyrolysis often limit structural control. Herein, we developed a carbon-supported Cu–Fe bimetallic catalyst via the ion-exchange of Cu2+/Fe3+ with a nitrogen-containing cation-exchange resin in aqueous solution, followed by low-temperature thermal activation at 170 °C. The main compositions in the prepared bimetallic catalysts were analyzed to be Fe3O4, Fe2O3, and CuO. A synergistic effect was observed between Cu and Fe, which resulted in the promoted NO3RR performance. The optimized catalyst with the Cu/Fe molar ratio of 0.47:0.62 (Cu0.47Fe0.62Ox-NC-170) demonstrated exceptional NO3RR performance, achieving an outstanding NH3 yield rate of 4256.6 μg h–1 mgcat–1 and faradaic efficiency of 76.1% at −0.8 V vs reversible hydrogen electrode. It also displayed excellent cycling stability, with only a slight decrease in the NH3 yield rate (4156.9 μg h–1 mgcat–1) and faradaic efficiency (72.3%) after 12 cycles. Mechanistic studies revealed that the porous structure and abundant pyridine N in Cu0.47Fe0.62Ox-NC-170 facilitated nitrate mass transfer and intermediate adsorption/desorption dynamics, thereby accelerating electrochemical kinetics. Linear sweep voltammetry and electrochemical impedance spectroscopy measurements confirmed enhanced charge transfer ability, while in situ FTIR validated the stepwise reduction pathway: NO3– → *NO3 → *NO2 → *NO → *NOH → *NH2OH → *NH3 → NH4+.",
+  "authors": [
+   "Shengji Wu",
+   "Junyang Wu",
+   "Menglin Lin",
+   "Xijie Cheng",
+   "Fan Yang",
+   "Huanghu Peng",
+   "Lei Che",
+   "Wei Yang"
+  ],
+  "brief_by": "glm-4.7-flash",
+  "brief_from": "abstract",
+  "brief_v": 4,
+  "cross": false,
+  "date": "2026-12-05",
+  "doi": "10.1021/acs.iecr.6c03921",
+  "first_seen": "2026-12-05T19:16:06Z",
+  "id": "10.1021/acs.iecr.6c03921",
+  "kind": "journal",
+  "origin": "日常",
+  "score": 9,
+  "source": "Industrial & Engineering Chemistry Research",
+  "tier": "background",
+  "title": "Low-Temperature Synthesis of Carbon-Supported Cu–Fe Bimetallic Catalysts from Ion-Exchanged Resin for Efficient Electrocatalytic Nitrate Reduction to Ammonia",
+  "top": false,
+  "topics": [
+   "nh3"
+  ],
+  "url": "https://doi.org/10.1021/acs.iecr.6c03921",
+  "via": "Crossref",
+  "watch": [],
+  "why": [
+   "ammonia synthesis"
+  ],
+  "zh_brief": "通过在水中与含氮阳离子交换树脂进行 Cu2+/Fe3+ 离子交换，随后在 170 °C 下进行低温热活化，开发了一种碳负载 Cu–Fe 双金属催化剂。优化后的 Cu0.47Fe0.62Ox-NC-170 催化剂表现出优异的硝酸盐还原性能，在 −0.8 V vs RHE 下实现了 4256.6 μg h–1 mgcat–1 的氨产率速率和 76.1% 的法拉第效率。机理研究表明，多孔结构和丰富的吡啶 N 促进了传质和中间体吸附/脱附动力学。",
+  "zh_method": "电化学驱动，不等于床层焦耳热",
+  "zh_obj": "电化学硝酸盐还原；涉及Fe/铁体系、碳材料",
+  "zh_title": "离子交换树脂低温合成碳负载 Cu–Fe 双金属催化剂用于高效电催化硝酸盐还原制氨"
  },
  "10.1021/acs.langmuir.6c04555": {
   "abstract": "Abstract Metal-free carbon nitride (CN) intrinsically suffers from electron localization arising from pz orbital overlap, resulting in inefficient charge separation and sluggish photocatalytic nitrate reduction kinetics. Herein, an intramolecular ternary homojunction is rationally engineered through the in situ thermal copolymerization of 2-aminopyridine, nicotinic acid, and urea. The resulting architecture integrates pristine heptazine-based unique carbon nitride (UCN), pyridine-functionalized UCN, and niacin-incorporated UCN into a compact multicomponent system. The synergistic coupling of edge functionalization and the ternary homojunction effectively delocalizes electrons, regulates the local electronic structure, and promotes multistep directional charge migration, thereby substantially accelerating charge separation and interfacial reaction kinetics. Consequently, the optimized A/NUCN-25 with high crystallinity achieves an NH3 production rate of 0.56 mmol gcat–1 h–1, with an NH3 selectivity as high as 98% and an apparent quantum efficiency of 8.56% at 420 nm. Notably, the catalyst maintains good activity under unconcentrated natural sunlight, demonstrating the practical applicability of this strategy. This work demonstrates an effective molecular engineering strategy to overcome electron localization in carbon nitride, providing a promising platform for efficient solar-driven nitrate-to-ammonia conversion.",
