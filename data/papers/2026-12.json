@@ -541,6 +541,44 @@
   "zh_obj": "电化学硝酸盐还原",
   "zh_title": "氧化物衍生钴催化剂在电化学硝酸盐还原制备氨方面的选择性研究"
  },
+ "10.1002/smll.77114": {
+  "abstract": "ABSTRACT High‐rate electrocatalytic ammonia (NH 3 ) production under ambient conditions requires catalysts that combine high selectivity, activity, and durability. Here, graphdiyne (GDY) was grown in situ on hierarchically reconstructed copper oxide nanowires to construct an efficient electrocatalyst, denoted GDY/CuO x (CV). The CV‐generated nanosheets increase the number of accessible Cu sites, while interfacial d–π interactions between GDY and CuO x regulate the electronic structure and facilitate charge transport. GDY/CuO x (CV) achieves a maximum NH 3 Faradaic efficiency of 99.02% and an NH 3 yield rate of 4.72 mmol h −1 cm −2 under ambient conditions. In situ and quasi‐in situ characterizations reveal potential‐dependent evolution of the Cu 2+ /Cu + distribution: cathodic reduction enriches Cu + , whereas electron transfer to adsorbed nitrate‐derived intermediates partially regenerates Cu 2+ , thereby supporting nitrate activation and subsequent hydrogenation. In a laboratory‐scale flow electrolyzer, the electrode maintained 1000 mA cm −2 for more than 200 h in an alkaline nitrate‐containing electrolyte. These results demonstrate high‐current‐density laboratory performance while motivating further validation at larger electrode and stack scales.",
+  "authors": [
+   "Yiyang Zheng",
+   "Qi Wang",
+   "Zhiqiang Zheng",
+   "Yurui Xue",
+   "Yuliang Li"
+  ],
+  "brief_by": "glm-4.7-flash",
+  "brief_from": "abstract",
+  "brief_v": 4,
+  "cross": false,
+  "date": "2026-12-06",
+  "doi": "10.1002/smll.77114",
+  "first_seen": "2026-12-06T19:17:29Z",
+  "id": "10.1002/smll.77114",
+  "kind": "journal",
+  "origin": "日常",
+  "score": 9,
+  "source": "Small",
+  "tier": "background",
+  "title": "Construction of the Electron Donor/Acceptor Heterojunction for Exploring the Fundamentals of Ammonia Production",
+  "top": false,
+  "topics": [
+   "nh3"
+  ],
+  "url": "https://doi.org/10.1002/smll.77114",
+  "via": "Crossref",
+  "watch": [],
+  "why": [
+   "Ammonia Production"
+  ],
+  "zh_brief": "在分级重构的氧化铜纳米线上原位生长石墨炔构建高效电催化剂 GDY/CuOx (CV)。GDY/CuOx (CV) 在常温下实现最大 NH3 法拉第效率 99.02% 和产率 4.72 mmol h−1 cm−2。原位表征揭示了电位依赖的 Cu2+/Cu+ 分布演化，阴极还原富集 Cu+，电子转移至吸附的硝酸盐中间体部分再生 Cu2+，从而支持硝酸盐活化及后续加氢。在碱性含硝酸盐电解液中，电极在实验室规模流动电解槽中维持 1000 mA cm−2 超过 200 小时。",
+  "zh_method": "电化学驱动，不等于床层焦耳热",
+  "zh_obj": "电化学硝酸盐还原",
+  "zh_title": "构建电子供体/受体异质结以探索氨合成基础"
+ },
  "10.1002/smm2.70132": {
   "abstract": "Water electrolysis driven by renewable energy is widely regarded as a key pathway toward a carbon‐neutral energy system. Nevertheless, its large‐scale application remains constrained by the high cost and inadequate catalytic performance of electrocatalysts for hydrogen evolution reaction (HER) and oxygen evolution reaction (OER). In recent years, ultrafast Joule heating technology has gradually overcome the performance limitations associated with traditional heat treatment, due to its unique advantages in introducing non‐equilibrium synthesis pathways, constructing metastable phases, and enriching defect structures. Based on this foundation, the combination of AI‐assisted machine learning and high‐throughput technologies not only precisely elucidates the complex relationships between synthesis parameters and catalytic activity but also establishes a fully closed‐loop process spanning the component prediction, ultrafast preparation, performance feedback, and iterative optimization. This synergistic procedure of algorithm‐driven design and precise synthesis offers a rational design for high‐performance and durable electrocatalytic materials. This review provides a systematical overview of recent progress in Joule heating‐based ultrafast synthesis techniques and AI‐assisted catalyst design for electrochemical water splitting. It highlights emerging opportunities from their interdisciplinary integration and discusses the remaining challenges and future directions for scalable electrocatalyst fabrication and practical green hydrogen production technologies.",
   "authors": [
@@ -1892,6 +1930,43 @@
   "zh_method": "电化学驱动，不等于床层焦耳热",
   "zh_obj": "电化学硝酸盐还原；涉及碳材料",
   "zh_title": "原位组装图炔/MnOOH 异质结构界面用于高效硝酸盐至氨转化"
+ },
+ "10.1126/sciadv.aee1273": {
+  "abstract": "Science Advances, Volume 12, Issue 49 , December 2026.",
+  "authors": [
+   "Subhendu Chakraborty",
+   "Jonathan P. Zehr",
+   "Ondřej Prášil",
+   "Esther Wing Kwan Mak",
+   "Agostino Merico"
+  ],
+  "brief_by": "glm-4.7-flash",
+  "brief_from": "title",
+  "brief_v": 4,
+  "cross": false,
+  "date": "2026-12-02",
+  "doi": "10.1126/sciadv.aee1273",
+  "first_seen": "2026-12-06T19:17:29Z",
+  "id": "10.1126/sciadv.aee1273",
+  "kind": "journal",
+  "origin": "日常",
+  "score": 32,
+  "source": "Science Advances",
+  "tier": "direct",
+  "title": "Physiological mechanisms driving the global distribution of N2 fixation activity by UCYN-A",
+  "top": true,
+  "topics": [
+   "nh3"
+  ],
+  "url": "https://doi.org/10.1126/sciadv.aee1273",
+  "via": "RSS·Science Advances",
+  "watch": [],
+  "why": [
+   "N2 fixation"
+  ],
+  "zh_method": "未交代供热方式",
+  "zh_obj": "过程待核实",
+  "zh_title": "驱动 UCYN-A 固氮活性全球分布的生理机制"
  },
  "10.3390/catal16121089": {
   "abstract": "Mechanochemical synthesis offers an effective route for preparing and modifying supported oxide catalysts by driving solid-state reactions and regulating defect populations, metal dispersion, and metal–support interfaces, often with reduced solvent consumption. This review focuses primarily on supported oxide catalysts, including metal species and atomically dispersed sites anchored on oxide supports, together with closely related oxide-based composites. Selected metallic, MOF-derived, and other non-oxide systems are discussed only as illustrative examples of mechanochemical activation and active-site regulation rather than as a comprehensive survey of these catalyst classes. However, the relationships among milling conditions, active-site formation, and catalytic performance are still difficult to quantify. We examine mechanical energy transfer, synthesis strategies, milling parameters, and reaction monitoring, emphasizing defect engineering, interfacial regulation, and single-atom catalysts. The review distinguishes structures formed during milling from those generated during subsequent thermal treatment or catalytic operation. We compare activity, selectivity, and stability in the selective catalytic reduction of NOx with ammonia (NH3-SCR), oxidation of carbon monoxide (CO) and volatile organic compounds (VOCs), CO2 conversion, and electrocatalysis. Across these reactions, increased milling intensity, defect abundance, or metal loading does not consistently improve catalytic performance; the coordination, accessibility, and stability of active sites are critical. Challenges include quantitative process characterization, synthesis reproducibility, equipment-derived contamination, continuous processing, and verification of environmental benefits. To relate milling conditions to catalyst performance, researchers need to pair mechanical measurements with time-resolved structural analysis and assess catalytic durability alongside process-level energy and material consumption. Such evidence is needed to identify when mechanochemical routes offer reproducible structural and functional advantages over conventional catalyst preparation.",
