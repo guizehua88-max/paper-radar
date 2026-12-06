@@ -688,6 +688,9 @@
    "U. Nur Gökgöz",
    "Hilal Kıvrak"
   ],
+  "brief_by": "glm-4.7-flash",
+  "brief_from": "title",
+  "brief_v": 4,
   "cross": false,
   "date": "2026-12-05",
   "doi": "10.1007/s10934-026-01995-y",
@@ -708,7 +711,8 @@
   "watch": [],
   "why": [],
   "zh_method": "未交代供热方式",
-  "zh_obj": "氨硼烷水解；涉及碳材料"
+  "zh_obj": "氨硼烷水解；涉及碳材料",
+  "zh_title": "使用 PdSn/活性炭催化剂进行氨硼烷制氢的甲醇解"
  },
  "10.1016/j.apcata.2026.121346": {
   "ab_check_v": 2,
@@ -1932,7 +1936,17 @@
   "zh_title": "原位组装图炔/MnOOH 异质结构界面用于高效硝酸盐至氨转化"
  },
  "10.1126/sciadv.aee1273": {
-  "abstract": "Science Advances, Volume 12, Issue 49 , December 2026.",
+  "ab_check_v": 2,
+  "ab_result": "found",
+  "ab_source_checked_at": {
+   "Europe PMC": "2026-12-06"
+  },
+  "ab_sources_checked": [
+   "Europe PMC"
+  ],
+  "ab_try": "2026-12-06",
+  "abstract": "Nitrogen fixation by marine microorganisms sustains ocean productivity. The symbiotic cyanobacterium UCYN-A, recently redescribed as an early-stage organelle within its photosynthetic haptophyte host, is among the most widespread marine nitrogen fixers in the ocean. However, the cellular mechanisms regulating nitrogen fixation and the global distribution of fixation rates remain poorly understood. By combining laboratory experiments with a cell-based metabolic model, we show how the UCYN-A/haptophyte complex remains active under low light and across a broad temperature range. The model predicts high cell-specific nitrogen fixation rates in the Atlantic and Indian Oceans but patchy activity in the Pacific Ocean. At high latitudes, fixation rates are primarily controlled by temperature and iron, whereas at low latitudes, iron and phosphate exert stronger regulation. By resolving the global distribution of UCYN-A/haptophyte cell-specific nitrogen fixation rates, our results provide a framework for quantifying the contribution of this association to the marine nitrogen cycle.",
+  "abstract_source": "Europe PMC",
   "authors": [
    "Subhendu Chakraborty",
    "Jonathan P. Zehr",
@@ -1941,7 +1955,7 @@
    "Agostino Merico"
   ],
   "brief_by": "glm-4.7-flash",
-  "brief_from": "title",
+  "brief_from": "abstract",
   "brief_v": 4,
   "cross": false,
   "date": "2026-12-02",
@@ -1964,6 +1978,7 @@
   "why": [
    "N2 fixation"
   ],
+  "zh_brief": "结合实验室实验与基于细胞的代谢模型，研究 UCYN-A/隐藻共生体在低光照和宽温度范围内的活性。模型预测大西洋和印度洋具有高细胞特异性氮固定率，而太平洋分布不均。高纬度地区受温度和铁控制，低纬度地区受铁和磷酸盐调节。",
   "zh_method": "未交代供热方式",
   "zh_obj": "过程待核实",
   "zh_title": "驱动 UCYN-A 固氮活性全球分布的生理机制"
