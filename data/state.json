@@ -43,16 +43,6 @@
  "cloud_imported": "2026-10-28T22:01:44Z",
  "history": [
   {
-   "at": "2026-11-06T17:58:53Z",
-   "errors": {
-    "补摘要": "部分请求失败（其余正常）：Semantic Scholar"
-   },
-   "new": 10,
-   "push": [
-    "serverchan:ok"
-   ]
-  },
-  {
    "at": "2026-11-07T02:46:20Z",
    "errors": {
     "补摘要": "部分请求失败（其余正常）：Semantic Scholar、Europe PMC"
@@ -602,26 +592,32 @@
    "push": [
     "serverchan:ok"
    ]
+  },
+  {
+   "at": "2026-12-07T04:13:54Z",
+   "errors": {
+    "补摘要": "部分请求失败（其余正常）：Semantic Scholar"
+   },
+   "new": 5,
+   "push": []
   }
  ],
  "initialized": true,
  "last_daily_status": {
-  "at": "2026-12-06T19:17:29Z",
-  "push": [
-   "serverchan:ok"
-  ],
+  "at": "2026-12-07T04:13:54Z",
+  "push": [],
   "sources": {
    "Crossref": {
     "calls": 20,
     "err": "",
     "fails": 0,
-    "n": 1210
+    "n": 1268
    },
    "OpenAlex": {
-    "calls": 1,
-    "err": "本次停用：HTTP 429（日常检索第 1 次）",
-    "fails": 1,
-    "n": 0
+    "calls": 12,
+    "err": "",
+    "fails": 0,
+    "n": 27
    },
    "RSS · Advanced Energy Materials": {
     "calls": 1,
@@ -751,19 +747,19 @@
    },
    "补摘要": {
     "calls": 1,
-    "err": "部分请求失败（其余正常）：Semantic Scholar、Europe PMC",
+    "err": "部分请求失败（其余正常）：Semantic Scholar",
     "fails": 0,
-    "n": 9
+    "n": 202
    }
   },
-  "中文简介": "新写 2 篇",
-  "新增相关": 2,
+  "中文简介": "新写 5 篇",
+  "新增相关": 5,
   "模式": "日常",
-  "补摘要": "9/200",
-  "达到推送标准": 1
+  "补摘要": "202/542",
+  "达到推送标准": 0
  },
  "last_push_at": "2026-12-06T19:17:29Z",
- "last_run": "2026-12-06T19:17:29Z",
+ "last_run": "2026-12-07T04:13:54Z",
  "rebackfill": {
   "done": [
    "2024-01",
