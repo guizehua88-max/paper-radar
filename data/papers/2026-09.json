@@ -10939,6 +10939,77 @@
   "zh_obj": "制氨路线未明确",
   "zh_title": "基于管模型的随机模型预测控制用于风-太阳能制氢-制氨系统"
  },
+ "10.1115/imece-india2026-186215": {
+  "abstract": "Abstract India has committed to achieving net-zero carbon emissions by 2070 and aims to produce 5 million metric tonnes per annum (Mtpa) of green hydrogen by 2030 under the National Green Hydrogen Mission (NGHM). One of the constraints in green hydrogen use is the challenge in transportation of bulk green hydrogen, not only it is energy intensive to transport in compressed gaseous form or in cryogenic condition (liquid Hydrogen), it is also hazardous and technically challenging. As a result, Green ammonia (NH3) has emerged as the most viable hydrogen carrier for both domestic industrial use and export, particularly to Japan, South Korea, and the European Union. Ammonia as a hydrogen carrier is much less challenging as existing oil and gas pipelines can be repurposed to transport ammonia, interestingly the liquid hydrocarbon pipelines like petroleum product pipelines are designed as pre ASME B 31.4 standard, the same code that is used for designing ammonia pipelines, as such major design hurdles are non-existent as far as repurposing is concerned (similar is the status of natural gas pipelines designed as per ASME B 31.8). This of course does not mean that a diesel pipeline can simply be used to carry liquid ammonia without doing any modification/ alteration. Ammonia has its own properties and some of these can prove tricky to handle, for example ammonia is known to be one of the major causes of stress corrosion cracking of pipeline steel, ammonia is also not compatible with non-ferrous material like copper and zinc which are sometimes used in pipeline instrumentation. One of the pluses with India is that it has a large network of hydrocarbon pipelines, owned by public sector organisations. The total operating length of oil and gas pipelines are in the range of around 35,000km. Some of these pipelines are in operation for more than 50 years. As demand pattern (and quantity) of petroleum product is changing across the country, some of these pipelines are likely to become redundant in full or in parts, these may no longer be profitable to operate in hydrocarbon domain (crude oil, products or natural gas). Some of these pipelines runs not very far from regions that have high potential for solar and wind energy generation for example Kutch region of Gujarat where some of the major industrial and many entities are either already operating very large solar power plants or in the process of setting up solar energy parks. As has been the nature of solar energy generation, during certain part of a day (11 am to 3 pm) the generation picks to an extent which is beyond the capacity of transmission system to transmit. One of the options to utilise excess power is to convert this to green hydrogen, and which can further be synthesized to Green Ammonia (HaberBosch process). Ammonia produced at these locations can be transferred to fertilizer plant for Urea production or to the ports to be used as shipping fuel. This paper presents a comprehensive assessment of a fictitious natural gas pipeline (for reference) 550 km long, 24-inch (609.6 mm OD), API 5L X65 carbon steel pipeline operating at an original MAOP of 72 bars: To determine the technicalities involved in conversion/ repurposing for Green Ammonia Transportation. To examine the feasibility of conversion to Gren Ammonia, the aforesaid fictitious pipeline would be evaluated on the following four counts (i) thermophysical and chemical property comparison of natural gas, crude oil, and liquid ammonia; (ii) pipeline integrity and material compatibility, encompassing stress corrosion cracking (SCC), hydrogen embrittlement, and trace moisture effects specific to the Indian operating environment including monsoon-related soil stresses; (iii) hydraulic analysis using the Darcy-Weisbach framework and Colebrook-White friction factor comparing pressure drop, Reynolds number, and pumping energy for gas versus liquid ammonia at 1.5 Mtpa throughput; and (iv) techno-economic comparison of repurposing (estimated Rs. 2.8 Cr/km*) versus new-build (Rs. 6.0 Cr/km*). The fictional (but realistic) pipeline is presumed to be operating in Bhuj-Vadodara Green Ammonia Corridor (BVGAC) — Pipeline spans over 550 km route from a green hydrogen hub at Bhuj, Kutch, to the Vadodara",
+  "authors": [
+   "Saumitra Shankar Gupta"
+  ],
+  "brief_by": "glm-4.7-flash",
+  "brief_from": "abstract",
+  "brief_v": 4,
+  "cross": false,
+  "date": "2026-09-03",
+  "doi": "10.1115/imece-india2026-186215",
+  "first_seen": "2026-12-08T22:25:34Z",
+  "id": "10.1115/imece-india2026-186215",
+  "kind": "journal",
+  "origin": "日常",
+  "score": 6,
+  "source": "Volume 3: Advances in Thermal Technology; Cyber Physical Systems + AI/ML; India Oil & Gas Pipeline Conference 2026",
+  "tier": "background",
+  "title": "Repurposing India's Hydrocarbon Pipeline Network for Green Ammonia Transportation: An Integrated Hydraulic, Integrity and Techno-Economic Assessment",
+  "top": false,
+  "topics": [
+   "nh3"
+  ],
+  "url": "https://doi.org/10.1115/imece-india2026-186215",
+  "via": "Crossref",
+  "watch": [],
+  "why": [
+   "HaberBosch"
+  ],
+  "zh_brief": "针对印度绿色氢气运输的挑战，研究评估了利用现有碳氢化合物管道网络运输绿色氨的可行性。结果表明，现有石油产品管道的设计标准与氨气管道相同，但需注意氨气对钢材应力腐蚀开裂及非铁金属的兼容性问题。研究为印度利用现有基础设施实现绿色氨运输提供了技术经济依据。",
+  "zh_method": "未交代供热方式",
+  "zh_obj": "N₂/H₂气相合成氨",
+  "zh_title": "重新利用印度碳氢化合物管道网络运输绿色氨：综合水力、完整性和技术经济评估"
+ },
+ "10.1115/imece-india2026-188228": {
+  "abstract": "Abstract The global transition toward sustainable energy systems has intensified the focus on green ammonia as a vital enabler of hydrogen storage and a low-carbon fuel alternative. Its dual significance as a widely used agricultural fertilizer and an emerging energy carrier positions green ammonia at the forefront of the decarbonization movement. In this growing demand, KBR has developed its proprietary K-Green® technology, a fully integrated solution for green ammonia production. This process combines water electrolysis to generate green hydrogen, air separation to extract nitrogen, and KBR’s advanced ammonia synthesis loop to convert these feedstocks into ammonia. The result is a scalable, efficient, and environmentally sustainable pathway for ammonia synthesis that supports global efforts toward clean energy and carbon neutrality. As energy projects become increasingly complex and global in nature, modularization has emerged as a strategic approach to design and construction. Modularization involves dividing the plant layout into multiple prefabricated modules, each containing equipment, piping, and auxiliaries, which are fabricated at remote yards and transported to the project site for final assembly. This method offers numerous advantages, including improved schedule performance, enhanced productivity, higher construction quality, better safety outcomes, reduced material waste, and improved environmental performance. This technical paper presents a technical study and overview of the integration of modularization within green ammonia production plants. It also addresses standardization strategies (e.g., “Design one, build many”) and further explores the critical success factors that influence the effective execution of modularized projects, such as early alignment on module scope and design, clarity on project drivers, effective resource planning, and well-defined scopes of work. These factors are essential for ensuring that project teams are aligned and equipped to deliver modular projects efficiently and successfully. This study highlights emerging technologies that are increasingly being applied to modularized projects. These technologies enhance design efficiency, improve construction workflows, and help address complex challenges associated with modular execution.",
+  "authors": [
+   "Kathirvel Nagappan",
+   "Vetrivivek Sivasubramanian",
+   "Stephen Panamthodathuvarghese",
+   "Chandran Rajan"
+  ],
+  "brief_by": "glm-4.7-flash",
+  "brief_from": "abstract",
+  "brief_v": 4,
+  "cross": false,
+  "date": "2026-09-03",
+  "doi": "10.1115/imece-india2026-188228",
+  "first_seen": "2026-12-08T22:25:34Z",
+  "id": "10.1115/imece-india2026-188228",
+  "kind": "journal",
+  "origin": "日常",
+  "score": 6,
+  "source": "Volume 1: Additive Manufacturing & 3D Printing India 2026; Advanced Clean Energy Systems India 2026",
+  "tier": "background",
+  "title": "Integration of Modularization in Green Ammonia Projects",
+  "top": false,
+  "topics": [
+   "nh3"
+  ],
+  "url": "https://doi.org/10.1115/imece-india2026-188228",
+  "via": "Crossref",
+  "watch": [],
+  "why": [
+   "ammonia synthesis"
+  ],
+  "zh_brief": "KBR开发了专有的K-Green®技术，将水电解制绿氢、空气分离制氮与先进的氨合成回路相结合，提供了一种可扩展、高效且环境可持续的氨合成路径。该技术论文介绍了模块化在绿色氨生产厂中的集成，讨论了标准化策略（如“设计一次，建造多次”）以及影响模块化项目有效执行的关键成功因素。",
+  "zh_method": "未交代供热方式",
+  "zh_obj": "制氨路线未明确",
+  "zh_title": "模块化在绿色氨项目中的集成"
+ },
  "10.1115/omae2026-180970": {
   "abstract": "Abstract In 2022, the European Council committed to phasing out Russian natural gas by 2030, accelerating the EU’s transition toward energy security and decarbonization. The EU currently consumes about 10 Mt/year gas for hydrogen production. Replacing this with green hydrogen from zero-carbon electrolysis would reduce fossil-fuel dependence, enable up to 120 GW of offshore wind capacity (at a 0.5 capacity factor), and drive demand for integrated offshore energy systems. To exploit remote wind resources and avoid costly subsea power export, offshore hydrogen and ammonia production concepts have evolved from early studies toward FPSO-based solutions. Ammonia is increasingly favored over hydrogen due to its higher volumetric energy density, lower storage and transport costs, and compatibility with existing infrastructure, though offshore production requires large deck areas, substantial storage, and motion-tolerant electrolyzers. This study extends a previously validated low-motion, turretless FPSO hull concept to green ammonia production under harsh North Sea conditions. The proposed FPSO combines semi-submersible-like motion performance with FPSO-class storage and topside capacity. A case study based on an 840 MW offshore wind farm supplying 420 MW of electrolyzers (0.5 capacity factor) achieves a production rate of approximately 780 t/day of green ammonia. Vessel motions, accelerations, air-gap performance, and survivability are evaluated under operational conditions and 100-yr and 10,000-yr storm events, providing engineering insight into scalable and reliable offshore ammonia production integrated with large offshore wind resources.",
   "authors": [
