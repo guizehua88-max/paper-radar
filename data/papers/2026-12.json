@@ -798,14 +798,16 @@
   "ab_check_v": 2,
   "ab_result": "partial",
   "ab_source_checked_at": {
-   "Europe PMC": "2026-12-05",
-   "OpenAlex": "2026-12-05"
+   "Crossref": "2026-12-08",
+   "Europe PMC": "2026-12-08",
+   "OpenAlex": "2026-12-08"
   },
   "ab_sources_checked": [
+   "Crossref",
    "Europe PMC",
    "OpenAlex"
   ],
-  "ab_try": "2026-12-05",
+  "ab_try": "2026-12-08",
   "abstract": "",
   "authors": [
    "Zhaowei You",
@@ -848,15 +850,15 @@
   "ab_result": "partial",
   "ab_source_checked_at": {
    "Crossref": "2026-12-01",
-   "Europe PMC": "2026-12-05",
-   "OpenAlex": "2026-12-05"
+   "Europe PMC": "2026-12-08",
+   "OpenAlex": "2026-12-08"
   },
   "ab_sources_checked": [
    "Crossref",
    "Europe PMC",
    "OpenAlex"
   ],
-  "ab_try": "2026-12-05",
+  "ab_try": "2026-12-08",
   "abstract": "",
   "authors": [
    "Wenzhao Dou",
@@ -1024,6 +1026,9 @@
    "Qing Zhou",
    "Weiben Yang"
   ],
+  "brief_by": "glm-4.7-flash",
+  "brief_from": "title",
+  "brief_v": 4,
   "cross": false,
   "date": "2026-12-05",
   "doi": "10.1016/j.cej.2026.185034",
@@ -1046,7 +1051,8 @@
    "ammonia electrosynthesis"
   ],
   "zh_method": "电化学驱动，不等于床层焦耳热",
-  "zh_obj": "电化学硝酸盐还原"
+  "zh_obj": "电化学硝酸盐还原",
+  "zh_title": "用于选择性硝酸盐富集、氨电合成和低能耗末端氮气转化的浓度响应序列 CuCo-MOF/MXene 平台"
  },
  "10.1016/j.ces.2026.125783": {
   "ab_check_v": 2,
@@ -1490,6 +1496,19 @@
   "zh_title": "使用 ORC/TEG 和高压 PEM 电解槽堆的废热驱动氢和氨生产系统的技术经济评估"
  },
  "10.1016/j.seppur.2026.141193": {
+  "ab_check_v": 2,
+  "ab_result": "retry",
+  "ab_source_checked_at": {
+   "Crossref": "2026-12-08",
+   "Europe PMC": "2026-12-08",
+   "OpenAlex": "2026-12-08"
+  },
+  "ab_sources_checked": [
+   "Crossref",
+   "Europe PMC",
+   "OpenAlex"
+  ],
+  "ab_try": "2026-12-08",
   "abstract": "",
   "authors": [
    "Junhao Ren",
@@ -1499,6 +1518,9 @@
    "Kai Jiang",
    "Zhiyong Gao"
   ],
+  "brief_by": "glm-4.7-flash",
+  "brief_from": "title",
+  "brief_v": 4,
   "cross": false,
   "date": "2026-12",
   "doi": "10.1016/j.seppur.2026.141193",
@@ -1521,9 +1543,23 @@
    "nitrate-to-ammonia"
   ],
   "zh_method": "未交代供热方式",
-  "zh_obj": "过程待核实"
+  "zh_obj": "过程待核实",
+  "zh_title": "通过锌-硝酸电池利用铜镍纳米合金和电源促进活性氢的动力学协同以高效硝酸盐制氨"
  },
  "10.1016/j.soilbio.2026.110390": {
+  "ab_check_v": 2,
+  "ab_result": "retry",
+  "ab_source_checked_at": {
+   "Crossref": "2026-12-08",
+   "Europe PMC": "2026-12-08",
+   "OpenAlex": "2026-12-08"
+  },
+  "ab_sources_checked": [
+   "Crossref",
+   "Europe PMC",
+   "OpenAlex"
+  ],
+  "ab_try": "2026-12-08",
   "abstract": "",
   "authors": [
    "Wenzheng Yang",
