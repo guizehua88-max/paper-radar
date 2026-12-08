@@ -43,16 +43,6 @@
  "cloud_imported": "2026-10-28T22:01:44Z",
  "history": [
   {
-   "at": "2026-11-07T16:50:48Z",
-   "errors": {
-    "补摘要": "部分请求失败（其余正常）：Semantic Scholar"
-   },
-   "new": 7,
-   "push": [
-    "serverchan:ok"
-   ]
-  },
-  {
    "at": "2026-11-08T02:26:12Z",
    "errors": {
     "补摘要": "部分请求失败（其余正常）：Semantic Scholar"
@@ -602,20 +592,26 @@
    "push": [
     "serverchan:ok"
    ]
+  },
+  {
+   "at": "2026-12-08T08:10:29Z",
+   "errors": {
+    "补摘要": "部分请求失败（其余正常）：Semantic Scholar、Europe PMC"
+   },
+   "new": 3,
+   "push": []
   }
  ],
  "initialized": true,
  "last_daily_status": {
-  "at": "2026-12-08T00:32:24Z",
-  "push": [
-   "serverchan:ok"
-  ],
+  "at": "2026-12-08T08:10:29Z",
+  "push": [],
   "sources": {
    "Crossref": {
     "calls": 20,
     "err": "",
     "fails": 0,
-    "n": 1378
+    "n": 1380
    },
    "OpenAlex": {
     "calls": 12,
@@ -751,19 +747,19 @@
    },
    "补摘要": {
     "calls": 1,
-    "err": "部分请求失败（其余正常）：Semantic Scholar",
+    "err": "部分请求失败（其余正常）：Semantic Scholar、Europe PMC",
     "fails": 0,
-    "n": 204
+    "n": 203
    }
   },
-  "中文简介": "新写 9 篇",
-  "新增相关": 11,
+  "中文简介": "新写 3 篇",
+  "新增相关": 3,
   "模式": "日常",
-  "补摘要": "204/578",
-  "达到推送标准": 2
+  "补摘要": "203/578",
+  "达到推送标准": 0
  },
  "last_push_at": "2026-12-08T00:32:24Z",
- "last_run": "2026-12-08T00:32:24Z",
+ "last_run": "2026-12-08T08:10:29Z",
  "rebackfill": {
   "done": [
    "2024-01",
