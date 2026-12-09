@@ -289,6 +289,48 @@
   "zh_obj": "过程待核实；涉及Ru/钌体系、Fe/铁体系",
   "zh_title": "通过原子耦合 HEA@TiN 界面微环境工程实现高效且长寿命的质子交换膜水电解"
  },
+ "10.1002/adma.76055": {
+  "abstract": "ABSTRACT Electrochemical nitrate (NO 3 − ) reduction reaction (NO 3 ERR) offers a promising strategy for sustainable ammonia (NH 3 ) synthesis and NO 3 − remediation, yet its multistep reaction network requires balancing nitrate conversion and competing hydrogen evolution. Herein, we develop a twin‐boundary‐rich Turing‐type rhodium (Rh) metallene (T‐Rh ML) through crystallographic topology engineering. X‐ray absorption spectroscopy reveals a substantially reduced Rh‐Rh coordination number, indicating a highly coordination‐deficient local environment. Density functional theory (DFT) calculations show that T‐Rh ML shifts the d‐band center of Rh upward from −1.88 eV to −1.77 eV, optimizing NO 3 − adsorption, while simultaneously weakening the H * adsorption and improving water dissociation. These synergistic effects promote NO 3 − ‐to‐NH 3 conversion while suppressing the competing hydrogen evolution reaction. Consequently, T‐Rh ML achieves an NH 3 Faradaic efficiency of 99.47% and an NH 3 production rate of 8.63 mg h −1 mg cat −1 at −0.05 V. Isotope‐labeling experiments confirm nitrate as the nitrogen source of NH 3 , while in situ Fourier transform infrared (FTIR) spectroscopy captures NO 2 − , NO and NH 2 OH intermediates along the reduction sequence. Free energy diagrams further reveal that the crystallographic topology engineering facilitates the stepwise conversion of nitrate‐derived intermediates toward NH 3 , which establishes Turing‐type architectures as a strategy for designing high‐performance NO 3 ERR electrocatalysts.",
+  "authors": [
+   "Jiajia Wen",
+   "Zihan Yuan",
+   "Wei Zhong",
+   "Meng Duan",
+   "Congcong Han",
+   "Yunchao Yin",
+   "Xuan Ai",
+   "Xin Wang",
+   "Yu Chen"
+  ],
+  "brief_by": "glm-4.7-flash",
+  "brief_from": "abstract",
+  "brief_v": 4,
+  "cross": false,
+  "date": "2026-12-08",
+  "doi": "10.1002/adma.76055",
+  "first_seen": "2026-12-09T07:39:23Z",
+  "id": "10.1002/adma.76055",
+  "kind": "journal",
+  "origin": "日常",
+  "score": 13,
+  "source": "Advanced Materials",
+  "tier": "background",
+  "title": "Crystallographic Topology Engineering of Rh Metallene Boosts Nitrate‐to‐Ammonia Conversion in Acidic Media",
+  "top": true,
+  "topics": [
+   "nh3"
+  ],
+  "url": "https://doi.org/10.1002/adma.76055",
+  "via": "Crossref",
+  "watch": [],
+  "why": [
+   "Nitrate-to-Ammonia"
+  ],
+  "zh_brief": "通过晶体拓扑工程构建富含孪晶界 Turing 型 Rh 金属烯，DFT 计算表明其优化了硝酸盐吸附并抑制了析氢反应。该催化剂在 -0.05 V 下实现了 99.47% 的氨法拉第效率和 8.63 mg h−1 mg cat−1 的产氨率，同位素标记实验证实硝酸盐为氨的氮源。",
+  "zh_method": "电化学驱动，不等于床层焦耳热",
+  "zh_obj": "电化学硝酸盐还原",
+  "zh_title": "晶体拓扑工程 Rh 金属烯增强酸性介质中硝酸盐到氨的转化"
+ },
  "10.1002/admt.71481": {
   "abstract": "ABSTRACT α ‐MgAgSb is a leading candidate for p‐type, near‐room‐temperature thermoelectrics and offers a less toxic alternative to conventional Bi 2 Te 3 ‐based systems. In this study, we aim to engineer MgAgSb/Cu heterointerfaces at the particle boundaries of bulk α ‐MgAgSb by means of powder Atomic Layer Deposition (ALD), with the goal of modifying scattering mechanisms and thereby improving the thermoelectric figure of merit. Powder ALD is a vapor‐phase deposition method that produces uniform, conformal coatings on high‐surface‐area, three‐dimensional substrates, making it highly suited for depositing secondary phases onto thermoelectric powders. Metallic Cu is deposited onto α ‐MgAgSb powders, aiming to improve charge transport between particles in the consolidated material by reducing the electrical resistance at interfaces. Although ALD yields discrete Cu nanoparticles on the powder surfaces, the resulting materials exhibit degraded thermoelectric performance. Microstructural characterization identifies Sb‐rich and Cu‐rich colocalized areas that trigger partial decomposition of the α ‐MgAgSb matrix and impede carrier transport. These observations indicate that, under the processing conditions employed here, Cu introduced via powder ALD is chemically incompatible with α ‐MgAgSb. More generally, this work underscores the critical role of interfacial chemical stability in thermoelectric boundary engineering.",
   "authors": [
@@ -2074,6 +2116,52 @@
   "zh_obj": "电化学硝酸盐还原",
   "zh_title": "电聚合钴酚取代卟啉增强电催化硝酸盐转化为氨"
  },
+ "10.1021/acsami.6c19826": {
+  "abstract": "Abstract As increasing numbers of lithium-ion batteries reach the end of their service life, the high-value regeneration of graphite anodes is becoming essential for establishing a closed-loop battery supply chain. Conventional high-temperature graphitization is both energy- and cost-intensive, which has hindered the development of graphite regeneration technologies. Transition-metal-catalysed graphitization offers a promising route to low-temperature regeneration, but its practical implementation is constrained by a limited understanding of how metal catalysts govern the reconstruction of defective carbon. Here, we developed a rapid Joule-heating regeneration system assisted by Fe, Co, or Ni. All three metals promoted the recovery of the graphite structure, with Fe exhibiting the strongest binding at defect sites and the most pronounced interfacial charge transfer. Computational simulations revealed that the spin-polarized Fe 3d states near the Fermi level couple with the C 2p states, weakening C−C bonds adjacent to defects and lowering the kinetic barriers to carbon migration and rebonding. The applied electric field further modulates the interfacial charge distribution and energetic pathways, thereby facilitating defect reconstruction. The resulting Fe-regenerated graphite (Fe-RG) recovered an ordered sp2 carbon network and favourable Li+ transport kinetics, retaining a capacity of 359.5 mAh g−1 after 500 cycles at 1 C, equivalent to 98.2% of its maximum post-activation capacity. Techno-economic and environmental assessments indicate that this streamlined process can substantially reduce costs, energy and water consumption, and greenhouse gas emissions. These findings connect the d-orbital electronic structures of transition metals with defect repair in spent graphite, providing a mechanistic basis for energy-efficient graphite regeneration targeted at localized defects.",
+  "authors": [
+   "Lili Li",
+   "Taiyu Jin",
+   "Shen Wang",
+   "Xiaolong Lyu",
+   "Sen Dang",
+   "Boyang Shui",
+   "Yaxin Chen",
+   "Zhijie Zhang",
+   "Xiaole Ma",
+   "Yanjie Niu",
+   "Shanshan Li",
+   "Wei Yan",
+   "Guorui Yang"
+  ],
+  "brief_by": "glm-4.7-flash",
+  "brief_from": "abstract",
+  "brief_v": 4,
+  "cross": false,
+  "date": "2026-12-09",
+  "doi": "10.1021/acsami.6c19826",
+  "first_seen": "2026-12-09T07:39:23Z",
+  "id": "10.1021/acsami.6c19826",
+  "kind": "journal",
+  "origin": "日常",
+  "score": 18,
+  "source": "ACS Applied Materials & Interfaces",
+  "tier": "transferable",
+  "title": "Transition-Metal d-Orbital Coupling Drives Defect Reconstruction during Flash Joule Heating of Spent Graphite",
+  "top": false,
+  "topics": [
+   "joule"
+  ],
+  "url": "https://doi.org/10.1021/acsami.6c19826",
+  "via": "Crossref",
+  "watch": [],
+  "why": [
+   "Joule Heat"
+  ],
+  "zh_brief": "研究利用 Fe、Co 或 Ni 辅助的快速焦耳加热系统再生废石墨阳极。计算模拟显示过渡金属的 d 轨道耦合与碳的 p 轨道相互作用，降低了缺陷处的 C-C 键能垒，促进了缺陷重构。Fe 再生石墨在 1 C 倍率下循环 500 次后容量仍保持 359.5 mAh g−1，占最大容量的 98.2%。",
+  "zh_method": "焦耳热用于制备",
+  "zh_obj": "材料制备/结构调控；涉及Fe/铁体系、碳材料",
+  "zh_title": "过渡金属 d 轨道耦合驱动闪蒸焦耳热再生废石墨过程中的缺陷重构"
+ },
  "10.1021/acscatal.6c04920": {
   "abstract": "Abstract Generative AI has revolutionized catalytic materials discovery, yet existing paradigms remain constrained by single-adsorbate screening, which overlooks the multi-intermediate synergy dictated by complex reaction networks. Conventional generative workflows (105−106 candidates) severely undersample the chemical space, making cross-screening across multiple competing pathways impossible. Here, we report Network-Gen screening, a reaction-network-level generative discovery framework, using a pre-train and fine-tune strategy to target distinct intermediates. For ammonia synthesis, we explored a massive space of 60 million configurations, ∼15 million candidates for each of N*, NH*, NNH*, and HNNH* key intermediates. Through dimensionality reduction, clustering, and high-throughput evaluation via universal machine learning force fields, we efficiently filtered this pool down to 279 potential catalysts, recovering most empirically known catalysts while uncovering previously unexplored multi-metallic spaces. DFT calculations validate that Fe−Ru−Ti emerges as a premier dissociative-pathway catalyst with a balanced barrier profile, whereas Al−Pd−Zr favors the associative pathway with favorable hydrogenation kinetics. This work delivers a targeted candidate library for NH3 synthesis and shifts the generative discovery paradigm from single-property optimization to network-level compatibility.",
   "authors": [
@@ -2875,6 +2963,44 @@
   "zh_method": "电化学驱动，不等于床层焦耳热",
   "zh_obj": "电化学硝酸盐还原；涉及碳材料",
   "zh_title": "原位组装图炔/MnOOH 异质结构界面用于高效硝酸盐至氨转化"
+ },
+ "10.1111/dom.71650": {
+  "abstract": "ABSTRACT Background/Aims Elevated plasma ammonia levels are associated with systemic toxicity in advanced liver disease; however, their clinical significance in steatotic liver disease (SLD) remains unclear. Methods A 4‐year prospective cohort study of 498 outpatients (including patients with significant alcohol intake) was conducted, and SLD patients were sex‐ and age‐matched with non‐SLD patients to compare baseline factors. Results Compared with non‐SLD patients, SLD patients had higher baseline ammonia levels (37.87 ± 16.14 μmol/L vs. 31.47 ± 12.03 μmol/L, p < 0.001). Among 407 SLD patients, the adjusted multivariable linear regression analysis revealed that male sex (beta coefficient [ β ]: 3.955; 95% confidence interval [CI] of β : 0.415–7.495), SLD grade (2.851; 0.137–5.564), mean corpuscular volume (MCV) (−0.213; −0.415 to −0.011, fL) and platelet count (0.037; 0.014–0.061, 10 9 /L) were associated with baseline ammonia levels, which stratified patients by both SLD grade (ammonia levels: no SLD, 34.23 ± 14.21 μmol/L; mild–moderate SLD, 35.17 ± 15.32 μmol/L; severe SLD, 41.57 ± 18.02 μmol/L, p < 0.001) and the number of cardiometabolic risk factors (CMRFs) (0–2 CMRFs, 32.88 ± 14.44 μmol/L; 3–4 CMRFs, 35.52 ± 15.73 μmol/L; 5 CMRFs, 38.34 ± 16.03 μmol/L, p < 0.001). Longitudinally, ammonia levels decreased in patients with regressed SLD grades (38.93 ± 17.73 to 31.65 ± 14.56 μmol/L; p < 0.001) and baseline ammonia levels were associated with infections (adjusted multivariable logistic regression showing: odds ratio [OR], 1.032 [corresponding to a 1 μmol/L increase in baseline ammonia levels]; 95% CI of OR: 1.002–1.062; p = 0.038). Conclusion Baseline ammonia levels can be used to stratify patients by SLD grade and cardiometabolic risk. Decreasing ammonia levels coincided with reversible longitudinal SLD severity. The associations of hematologic indices and infections suggest that ammonia is linked to inflammation, erythropoiesis and immunity. Altogether, ammonia levels highlight immunometabolic dysregulation in SLD patients.",
+  "authors": [
+   "Yu‐Jhou Chen",
+   "Jur‐Shan Cheng",
+   "Wei‐Ting Chen",
+   "Jennifer Tai",
+   "Ming‐Ling Chang"
+  ],
+  "brief_by": "glm-4.7-flash",
+  "brief_from": "abstract",
+  "brief_v": 4,
+  "cross": false,
+  "date": "2026-12-08",
+  "doi": "10.1111/dom.71650",
+  "first_seen": "2026-12-09T07:39:23Z",
+  "id": "10.1111/dom.71650",
+  "kind": "journal",
+  "origin": "日常",
+  "score": 6,
+  "source": "Diabetes, Obesity and Metabolism",
+  "tier": "background",
+  "title": "Ammonia Levels Indicate Altered Immunometabolism in Steatotic Liver Disease Patients: A 4‐Year Prospective Cohort Study",
+  "top": false,
+  "topics": [
+   "nh3"
+  ],
+  "url": "https://doi.org/10.1111/dom.71650",
+  "via": "Crossref",
+  "watch": [],
+  "why": [
+   "plasma ammonia"
+  ],
+  "zh_brief": "对 498 名门诊患者进行 4 年前瞻性队列研究，发现脂肪变性肝病（SLD）患者基线氨水平显著高于非 SLD 患者（37.87 ± 16.14 μmol/L vs. 31.47 ± 12.03 μmol/L）。基线氨水平与 SLD 分级及代谢风险因素数量相关，且与感染风险增加有关。",
+  "zh_method": "未交代供热方式",
+  "zh_obj": "过程待核实",
+  "zh_title": "氨水平指示脂肪变性肝病患者的免疫代谢改变：一项 4 年前瞻性队列研究"
  },
  "10.1126/sciadv.aee1273": {
   "ab_check_v": 2,
