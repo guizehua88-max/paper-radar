@@ -1270,12 +1270,12 @@
  },
  "10.1002/rar2.70554": {
   "ab_check_v": 2,
-  "ab_result": "retry",
+  "ab_result": "partial",
   "ab_source_checked_at": {
    "Crossref": "2026-11-05",
-   "Europe PMC": "2026-12-08",
-   "OpenAlex": "2026-12-08",
-   "Semantic Scholar": "2026-11-22"
+   "Europe PMC": "2026-12-10",
+   "OpenAlex": "2026-12-10",
+   "Semantic Scholar": "2026-12-10"
   },
   "ab_sources_checked": [
    "Crossref",
@@ -1283,7 +1283,7 @@
    "OpenAlex",
    "Semantic Scholar"
   ],
-  "ab_try": "2026-12-08",
+  "ab_try": "2026-12-10",
   "abstract": "",
   "authors": [
    "Shasha Gao",
@@ -1726,12 +1726,12 @@
  },
  "10.1007/s10854-026-18217-5": {
   "ab_check_v": 2,
-  "ab_result": "retry",
+  "ab_result": "partial",
   "ab_source_checked_at": {
    "Crossref": "2026-11-05",
-   "Europe PMC": "2026-12-08",
-   "OpenAlex": "2026-12-08",
-   "Semantic Scholar": "2026-11-22"
+   "Europe PMC": "2026-12-10",
+   "OpenAlex": "2026-12-10",
+   "Semantic Scholar": "2026-12-10"
   },
   "ab_sources_checked": [
    "Crossref",
@@ -1739,7 +1739,7 @@
    "OpenAlex",
    "Semantic Scholar"
   ],
-  "ab_try": "2026-12-08",
+  "ab_try": "2026-12-10",
   "abstract": "",
   "authors": [
    "M. Niranjan",
@@ -1829,12 +1829,12 @@
  },
  "10.1007/s11814-026-00797-x": {
   "ab_check_v": 2,
-  "ab_result": "retry",
+  "ab_result": "partial",
   "ab_source_checked_at": {
    "Crossref": "2026-11-05",
-   "Europe PMC": "2026-12-08",
-   "OpenAlex": "2026-12-08",
-   "Semantic Scholar": "2026-12-02"
+   "Europe PMC": "2026-12-10",
+   "OpenAlex": "2026-12-10",
+   "Semantic Scholar": "2026-12-10"
   },
   "ab_sources_checked": [
    "Crossref",
@@ -1842,7 +1842,7 @@
    "OpenAlex",
    "Semantic Scholar"
   ],
-  "ab_try": "2026-12-08",
+  "ab_try": "2026-12-10",
   "abstract": "",
   "authors": [
    "Xiaoqi Wang",
@@ -1939,12 +1939,12 @@
  },
  "10.1007/s12678-026-01056-7": {
   "ab_check_v": 2,
-  "ab_result": "retry",
+  "ab_result": "found",
   "ab_source_checked_at": {
    "Crossref": "2026-11-05",
    "Europe PMC": "2026-12-08",
-   "OpenAlex": "2026-12-08",
-   "Semantic Scholar": "2026-12-02"
+   "OpenAlex": "2026-12-10",
+   "Semantic Scholar": "2026-12-10"
   },
   "ab_sources_checked": [
    "Crossref",
@@ -1952,8 +1952,9 @@
    "OpenAlex",
    "Semantic Scholar"
   ],
-  "ab_try": "2026-12-08",
-  "abstract": "",
+  "ab_try": "2026-12-10",
+  "abstract": "Ammonia is a vital industrial chemical, predominantly produced through the energy-intensive Haber–Bosch process, which is associated with substantial carbon dioxide emissions due to its reliance on fossil-fuel-based energy sources. Therefore, the development of sustainable alternatives for ammonia synthesis is of significant importance. Electrochemical ammonia synthesis via the nitrogen reduction reaction (NRR) under ambient conditions has emerged as a promising approach; however, the development of highly active, selective, and stable electrocatalysts remains a major challenge. In this context, this review systematically examines β-Mo2C and its MXene derivative β-Mo2CTx as emerging electrocatalysts for NRR, highlighting their unique electronic structures, surface terminations, and strong nitrogen adsorption capability. Recent advances in synthesis strategies, including heteroatom doping, defect engineering, and composite formation, are critically analyzed to elucidate structure–performance relationships. Both theoretical and experimental studies indicate that rationally engineered β-Mo2C/β-Mo2CTx catalysts can markedly enhance NRR performance. Reported Faradaic efficiencies vary broadly depending on the catalyst design and testing parameters, while the NH3 yield rates fall within the range of 1.41 to 95.1 µg h− 1 mg− 1 under different experimental conditions. By correlating catalytic pathways with structural and electronic modulation, this review identifies current limitations and outlines future design strategies toward scalable green ammonia production. Review of β-Mo2C and β-Mo2CTx electrocatalysts for NRR. Evaluation of synthesis routes including doping, defects, and composites. Identification of key structure–activity relationships in Mo-based catalysts. Summary of experimental and DFT insights into NRR mechanisms. Outlook on current challenges and future strategies for NRR.",
+  "abstract_source": "Semantic Scholar",
   "authors": [
    "Zahra Mokhtari",
    "Ramin Khoshsorour",
@@ -1963,7 +1964,7 @@
    "Nejat Rahmanian"
   ],
   "brief_by": "glm-4-flash-250414",
-  "brief_from": "title",
+  "brief_from": "abstract",
   "brief_v": 4,
   "cross": false,
   "date": "2026-08-05",
@@ -1985,8 +1986,9 @@
   "via": "旧站本地库",
   "watch": [],
   "why": [
-   "Nitrogen Reduction Reaction"
+   "ammonia synthesis"
   ],
+  "zh_brief": "氨是一种重要的工业化学品，主要通过能耗高的哈伯-博施过程生产，由于其依赖化石燃料能源，与大量的二氧化碳排放有关。因此，开发可持续的氨合成替代方案具有重要意义。在环境条件下通过氮还原反应 (NRR) 进行的电化学氨合成已成为一种有前景的方法；然而，开发高活性、选择性和稳定的电催化剂仍然是一个主要挑战。在这种情况下，本综述系统地考察了 β-Mo2C 及其 MXene 衍生物 β-Mo2CTx 作为新兴的 NRR 电催化剂，突出了其独特的电子结构、表面终止和强氮吸附能力。最近在合成策略方面的进展，包括杂原子掺杂、缺陷工程和复合形成，被批判性地分析，以阐明结构-性能关系。理论和实验研究表明，合理设计的 β-Mo2C/β-Mo2CTx 催化剂可以显着提高 NRR 性能。报道的法拉第效率因催化剂设计和测试参数而异，而 NH3 产率在 1.41 至 95.1 µg h− 1 mg− 1 的范围内，具体取",
   "zh_method": "电化学驱动，不等于床层焦耳热",
   "zh_obj": "电化学氮还原",
   "zh_title": "关于钼碳化物和钼 MXene 的合成、电化学性能和计算研究的综述"
@@ -2074,12 +2076,12 @@
  },
  "10.1016/j.apcata.2026.121050": {
   "ab_check_v": 2,
-  "ab_result": "retry",
+  "ab_result": "partial",
   "ab_source_checked_at": {
    "Crossref": "2026-11-05",
-   "Europe PMC": "2026-12-08",
-   "OpenAlex": "2026-12-08",
-   "Semantic Scholar": "2026-11-22"
+   "Europe PMC": "2026-12-10",
+   "OpenAlex": "2026-12-10",
+   "Semantic Scholar": "2026-12-10"
   },
   "ab_sources_checked": [
    "Crossref",
@@ -2087,7 +2089,7 @@
    "OpenAlex",
    "Semantic Scholar"
   ],
-  "ab_try": "2026-12-08",
+  "ab_try": "2026-12-10",
   "abstract": "",
   "authors": [
    "Ang Gao",
@@ -2282,12 +2284,12 @@
  },
  "10.1016/j.apcatb.2026.126645": {
   "ab_check_v": 2,
-  "ab_result": "retry",
+  "ab_result": "partial",
   "ab_source_checked_at": {
    "Crossref": "2026-11-05",
-   "Europe PMC": "2026-12-08",
-   "OpenAlex": "2026-12-08",
-   "Semantic Scholar": "2026-11-22"
+   "Europe PMC": "2026-12-10",
+   "OpenAlex": "2026-12-10",
+   "Semantic Scholar": "2026-12-10"
   },
   "ab_sources_checked": [
    "Crossref",
@@ -2295,7 +2297,7 @@
    "OpenAlex",
    "Semantic Scholar"
   ],
-  "ab_try": "2026-12-08",
+  "ab_try": "2026-12-10",
   "abstract": "",
   "authors": [
    "Yu Ge",
@@ -2340,12 +2342,12 @@
  },
  "10.1016/j.apcatb.2026.126664": {
   "ab_check_v": 2,
-  "ab_result": "retry",
+  "ab_result": "partial",
   "ab_source_checked_at": {
    "Crossref": "2026-11-07",
-   "Europe PMC": "2026-12-08",
-   "OpenAlex": "2026-12-08",
-   "Semantic Scholar": "2026-11-22"
+   "Europe PMC": "2026-12-10",
+   "OpenAlex": "2026-12-10",
+   "Semantic Scholar": "2026-12-10"
   },
   "ab_sources_checked": [
    "Crossref",
@@ -2353,7 +2355,7 @@
    "OpenAlex",
    "Semantic Scholar"
   ],
-  "ab_try": "2026-12-08",
+  "ab_try": "2026-12-10",
   "abstract": "",
   "authors": [
    "Mingjuan Fan",
@@ -2396,12 +2398,12 @@
  },
  "10.1016/j.apcatb.2026.126675": {
   "ab_check_v": 2,
-  "ab_result": "retry",
+  "ab_result": "partial",
   "ab_source_checked_at": {
    "Crossref": "2026-11-07",
-   "Europe PMC": "2026-12-08",
-   "OpenAlex": "2026-12-08",
-   "Semantic Scholar": "2026-11-22"
+   "Europe PMC": "2026-12-10",
+   "OpenAlex": "2026-12-10",
+   "Semantic Scholar": "2026-12-10"
   },
   "ab_sources_checked": [
    "Crossref",
@@ -2409,7 +2411,7 @@
    "OpenAlex",
    "Semantic Scholar"
   ],
-  "ab_try": "2026-12-08",
+  "ab_try": "2026-12-10",
   "abstract": "",
   "authors": [
    "Sumin Wang",
@@ -2452,12 +2454,12 @@
  },
  "10.1016/j.apcatb.2026.126677": {
   "ab_check_v": 2,
-  "ab_result": "retry",
+  "ab_result": "partial",
   "ab_source_checked_at": {
    "Crossref": "2026-11-07",
-   "Europe PMC": "2026-12-08",
-   "OpenAlex": "2026-12-08",
-   "Semantic Scholar": "2026-11-22"
+   "Europe PMC": "2026-12-10",
+   "OpenAlex": "2026-12-10",
+   "Semantic Scholar": "2026-12-10"
   },
   "ab_sources_checked": [
    "Crossref",
@@ -2465,7 +2467,7 @@
    "OpenAlex",
    "Semantic Scholar"
   ],
-  "ab_try": "2026-12-08",
+  "ab_try": "2026-12-10",
   "abstract": "",
   "authors": [
    "Xiaoxuan Wang",
@@ -2507,12 +2509,12 @@
  },
  "10.1016/j.apcatb.2026.127311": {
   "ab_check_v": 2,
-  "ab_result": "retry",
+  "ab_result": "partial",
   "ab_source_checked_at": {
    "Crossref": "2026-11-05",
-   "Europe PMC": "2026-12-08",
-   "OpenAlex": "2026-12-08",
-   "Semantic Scholar": "2026-12-02"
+   "Europe PMC": "2026-12-10",
+   "OpenAlex": "2026-12-10",
+   "Semantic Scholar": "2026-12-10"
   },
   "ab_sources_checked": [
    "Crossref",
@@ -2520,7 +2522,7 @@
    "OpenAlex",
    "Semantic Scholar"
   ],
-  "ab_try": "2026-12-08",
+  "ab_try": "2026-12-10",
   "abstract": "",
   "authors": [
    "Kaixun Cui",
@@ -2606,18 +2608,18 @@
  },
  "10.1016/j.apcatb.2026.127366": {
   "ab_check_v": 2,
-  "ab_result": "retry",
+  "ab_result": "partial",
   "ab_source_checked_at": {
-   "Europe PMC": "2026-12-08",
-   "OpenAlex": "2026-12-08",
-   "Semantic Scholar": "2026-12-02"
+   "Europe PMC": "2026-12-10",
+   "OpenAlex": "2026-12-10",
+   "Semantic Scholar": "2026-12-10"
   },
   "ab_sources_checked": [
    "Europe PMC",
    "OpenAlex",
    "Semantic Scholar"
   ],
-  "ab_try": "2026-12-08",
+  "ab_try": "2026-12-10",
   "abstract": "",
   "authors": [
    "Zhanhao Jiang",
@@ -2663,12 +2665,12 @@
  },
  "10.1016/j.apenergy.2026.128609": {
   "ab_check_v": 2,
-  "ab_result": "retry",
+  "ab_result": "partial",
   "ab_source_checked_at": {
    "Crossref": "2026-11-05",
-   "Europe PMC": "2026-12-08",
-   "OpenAlex": "2026-12-08",
-   "Semantic Scholar": "2026-12-02"
+   "Europe PMC": "2026-12-10",
+   "OpenAlex": "2026-12-10",
+   "Semantic Scholar": "2026-12-10"
   },
   "ab_sources_checked": [
    "Crossref",
@@ -2676,7 +2678,7 @@
    "OpenAlex",
    "Semantic Scholar"
   ],
-  "ab_try": "2026-12-08",
+  "ab_try": "2026-12-10",
   "abstract": "",
   "authors": [
    "Yiwei Qiu",
@@ -2765,9 +2767,9 @@
   "ab_result": "partial",
   "ab_source_checked_at": {
    "Crossref": "2026-11-07",
-   "Europe PMC": "2026-12-08",
-   "OpenAlex": "2026-12-08",
-   "Semantic Scholar": "2026-11-22"
+   "Europe PMC": "2026-12-10",
+   "OpenAlex": "2026-12-10",
+   "Semantic Scholar": "2026-12-10"
   },
   "ab_sources_checked": [
    "Crossref",
@@ -2775,7 +2777,7 @@
    "OpenAlex",
    "Semantic Scholar"
   ],
-  "ab_try": "2026-12-08",
+  "ab_try": "2026-12-10",
   "abstract": "",
   "authors": [
    "Shuai Guo",
@@ -2814,12 +2816,12 @@
  },
  "10.1016/j.apsusc.2026.166808": {
   "ab_check_v": 2,
-  "ab_result": "retry",
+  "ab_result": "partial",
   "ab_source_checked_at": {
    "Crossref": "2026-11-05",
-   "Europe PMC": "2026-12-08",
-   "OpenAlex": "2026-12-08",
-   "Semantic Scholar": "2026-11-22"
+   "Europe PMC": "2026-12-10",
+   "OpenAlex": "2026-12-10",
+   "Semantic Scholar": "2026-12-10"
   },
   "ab_sources_checked": [
    "Crossref",
@@ -2827,7 +2829,7 @@
    "OpenAlex",
    "Semantic Scholar"
   ],
-  "ab_try": "2026-12-08",
+  "ab_try": "2026-12-10",
   "abstract": "",
   "authors": [
    "Jin Wan",
@@ -2958,9 +2960,9 @@
   "ab_result": "partial",
   "ab_source_checked_at": {
    "Crossref": "2026-11-07",
-   "Europe PMC": "2026-12-08",
-   "OpenAlex": "2026-12-08",
-   "Semantic Scholar": "2026-11-22"
+   "Europe PMC": "2026-12-10",
+   "OpenAlex": "2026-12-10",
+   "Semantic Scholar": "2026-12-10"
   },
   "ab_sources_checked": [
    "Crossref",
@@ -2968,7 +2970,7 @@
    "OpenAlex",
    "Semantic Scholar"
   ],
-  "ab_try": "2026-12-08",
+  "ab_try": "2026-12-10",
   "abstract": "",
   "authors": [
    "Enyu Lv",
@@ -3066,9 +3068,9 @@
   "ab_result": "partial",
   "ab_source_checked_at": {
    "Crossref": "2026-11-07",
-   "Europe PMC": "2026-12-08",
-   "OpenAlex": "2026-12-08",
-   "Semantic Scholar": "2026-11-22"
+   "Europe PMC": "2026-12-10",
+   "OpenAlex": "2026-12-10",
+   "Semantic Scholar": "2026-12-10"
   },
   "ab_sources_checked": [
    "Crossref",
@@ -3076,7 +3078,7 @@
    "OpenAlex",
    "Semantic Scholar"
   ],
-  "ab_try": "2026-12-08",
+  "ab_try": "2026-12-10",
   "abstract": "",
   "authors": [
    "Shaofa Ma",
@@ -3116,12 +3118,12 @@
  },
  "10.1016/j.apsusc.2026.168025": {
   "ab_check_v": 2,
-  "ab_result": "retry",
+  "ab_result": "partial",
   "ab_source_checked_at": {
    "Crossref": "2026-11-05",
-   "Europe PMC": "2026-12-08",
-   "OpenAlex": "2026-12-08",
-   "Semantic Scholar": "2026-12-02"
+   "Europe PMC": "2026-12-10",
+   "OpenAlex": "2026-12-10",
+   "Semantic Scholar": "2026-12-10"
   },
   "ab_sources_checked": [
    "Crossref",
@@ -3129,7 +3131,7 @@
    "OpenAlex",
    "Semantic Scholar"
   ],
-  "ab_try": "2026-12-08",
+  "ab_try": "2026-12-10",
   "abstract": "",
   "authors": [
    "Ling Ma",
@@ -3341,9 +3343,9 @@
   "ab_result": "partial",
   "ab_source_checked_at": {
    "Crossref": "2026-11-07",
-   "Europe PMC": "2026-12-08",
-   "OpenAlex": "2026-12-08",
-   "Semantic Scholar": "2026-11-22"
+   "Europe PMC": "2026-12-10",
+   "OpenAlex": "2026-12-10",
+   "Semantic Scholar": "2026-12-10"
   },
   "ab_sources_checked": [
    "Crossref",
@@ -3351,7 +3353,7 @@
    "OpenAlex",
    "Semantic Scholar"
   ],
-  "ab_try": "2026-12-08",
+  "ab_try": "2026-12-10",
   "abstract": "",
   "authors": [
    "Isabelle M.D. Gonzaga",
@@ -3498,9 +3500,9 @@
   "ab_result": "partial",
   "ab_source_checked_at": {
    "Crossref": "2026-11-07",
-   "Europe PMC": "2026-12-08",
-   "OpenAlex": "2026-12-08",
-   "Semantic Scholar": "2026-11-22"
+   "Europe PMC": "2026-12-10",
+   "OpenAlex": "2026-12-10",
+   "Semantic Scholar": "2026-12-10"
   },
   "ab_sources_checked": [
    "Crossref",
@@ -3508,7 +3510,7 @@
    "OpenAlex",
    "Semantic Scholar"
   ],
-  "ab_try": "2026-12-08",
+  "ab_try": "2026-12-10",
   "abstract": "",
   "authors": [
    "Lewa Zhang",
@@ -3552,9 +3554,9 @@
   "ab_result": "partial",
   "ab_source_checked_at": {
    "Crossref": "2026-11-07",
-   "Europe PMC": "2026-12-08",
-   "OpenAlex": "2026-12-08",
-   "Semantic Scholar": "2026-11-22"
+   "Europe PMC": "2026-12-10",
+   "OpenAlex": "2026-12-10",
+   "Semantic Scholar": "2026-12-10"
   },
   "ab_sources_checked": [
    "Crossref",
@@ -3562,7 +3564,7 @@
    "OpenAlex",
    "Semantic Scholar"
   ],
-  "ab_try": "2026-12-08",
+  "ab_try": "2026-12-10",
   "abstract": "",
   "authors": [
    "Mingliang Sun",
@@ -3606,9 +3608,9 @@
   "ab_result": "partial",
   "ab_source_checked_at": {
    "Crossref": "2026-11-07",
-   "Europe PMC": "2026-12-08",
-   "OpenAlex": "2026-12-08",
-   "Semantic Scholar": "2026-11-22"
+   "Europe PMC": "2026-12-10",
+   "OpenAlex": "2026-12-10",
+   "Semantic Scholar": "2026-12-10"
   },
   "ab_sources_checked": [
    "Crossref",
@@ -3616,7 +3618,7 @@
    "OpenAlex",
    "Semantic Scholar"
   ],
-  "ab_try": "2026-12-08",
+  "ab_try": "2026-12-10",
   "abstract": "",
   "authors": [
    "Suqin Han",
@@ -3663,18 +3665,18 @@
  },
  "10.1016/j.ccr.2026.218447": {
   "ab_check_v": 2,
-  "ab_result": "retry",
+  "ab_result": "partial",
   "ab_source_checked_at": {
-   "Europe PMC": "2026-12-08",
-   "OpenAlex": "2026-12-08",
-   "Semantic Scholar": "2026-12-02"
+   "Europe PMC": "2026-12-10",
+   "OpenAlex": "2026-12-10",
+   "Semantic Scholar": "2026-12-10"
   },
   "ab_sources_checked": [
    "Europe PMC",
    "OpenAlex",
    "Semantic Scholar"
   ],
-  "ab_try": "2026-12-08",
+  "ab_try": "2026-12-10",
   "abstract": "",
   "authors": [
    "W. Z. Li",
@@ -3722,9 +3724,9 @@
   "ab_result": "partial",
   "ab_source_checked_at": {
    "Crossref": "2026-11-07",
-   "Europe PMC": "2026-12-08",
-   "OpenAlex": "2026-12-08",
-   "Semantic Scholar": "2026-11-22"
+   "Europe PMC": "2026-12-10",
+   "OpenAlex": "2026-12-10",
+   "Semantic Scholar": "2026-12-10"
   },
   "ab_sources_checked": [
    "Crossref",
@@ -3732,7 +3734,7 @@
    "OpenAlex",
    "Semantic Scholar"
   ],
-  "ab_try": "2026-12-08",
+  "ab_try": "2026-12-10",
   "abstract": "",
   "authors": [
    "Linyuan Xu",
@@ -3829,9 +3831,9 @@
   "ab_result": "partial",
   "ab_source_checked_at": {
    "Crossref": "2026-11-07",
-   "Europe PMC": "2026-12-08",
-   "OpenAlex": "2026-12-08",
-   "Semantic Scholar": "2026-11-22"
+   "Europe PMC": "2026-12-10",
+   "OpenAlex": "2026-12-10",
+   "Semantic Scholar": "2026-12-10"
   },
   "ab_sources_checked": [
    "Crossref",
@@ -3839,7 +3841,7 @@
    "OpenAlex",
    "Semantic Scholar"
   ],
-  "ab_try": "2026-12-08",
+  "ab_try": "2026-12-10",
   "abstract": "",
   "authors": [
    "Xuanning Qin",
@@ -3882,12 +3884,12 @@
  },
  "10.1016/j.cej.2026.180400": {
   "ab_check_v": 2,
-  "ab_result": "retry",
+  "ab_result": "partial",
   "ab_source_checked_at": {
    "Crossref": "2026-11-05",
-   "Europe PMC": "2026-12-08",
-   "OpenAlex": "2026-12-08",
-   "Semantic Scholar": "2026-12-02"
+   "Europe PMC": "2026-12-10",
+   "OpenAlex": "2026-12-10",
+   "Semantic Scholar": "2026-12-10"
   },
   "ab_sources_checked": [
    "Crossref",
@@ -3895,7 +3897,7 @@
    "OpenAlex",
    "Semantic Scholar"
   ],
-  "ab_try": "2026-12-08",
+  "ab_try": "2026-12-10",
   "abstract": "",
   "authors": [
    "Chaoyun Tang",
@@ -3940,18 +3942,18 @@
  },
  "10.1016/j.cej.2026.180629": {
   "ab_check_v": 2,
-  "ab_result": "retry",
+  "ab_result": "partial",
   "ab_source_checked_at": {
-   "Europe PMC": "2026-12-08",
-   "OpenAlex": "2026-12-08",
-   "Semantic Scholar": "2026-12-02"
+   "Europe PMC": "2026-12-10",
+   "OpenAlex": "2026-12-10",
+   "Semantic Scholar": "2026-12-10"
   },
   "ab_sources_checked": [
    "Europe PMC",
    "OpenAlex",
    "Semantic Scholar"
   ],
-  "ab_try": "2026-12-08",
+  "ab_try": "2026-12-10",
   "abstract": "",
   "authors": [
    "Xiaofang Zhang",
@@ -4100,18 +4102,18 @@
  },
  "10.1016/j.cej.2026.180773": {
   "ab_check_v": 2,
-  "ab_result": "retry",
+  "ab_result": "partial",
   "ab_source_checked_at": {
-   "Europe PMC": "2026-12-08",
-   "OpenAlex": "2026-12-08",
-   "Semantic Scholar": "2026-12-02"
+   "Europe PMC": "2026-12-10",
+   "OpenAlex": "2026-12-10",
+   "Semantic Scholar": "2026-12-10"
   },
   "ab_sources_checked": [
    "Europe PMC",
    "OpenAlex",
    "Semantic Scholar"
   ],
-  "ab_try": "2026-12-08",
+  "ab_try": "2026-12-10",
   "abstract": "",
   "authors": [
    "Anyu Zhang",
@@ -4264,9 +4266,9 @@
   "ab_result": "partial",
   "ab_source_checked_at": {
    "Crossref": "2026-11-07",
-   "Europe PMC": "2026-12-08",
-   "OpenAlex": "2026-12-08",
-   "Semantic Scholar": "2026-11-22"
+   "Europe PMC": "2026-12-10",
+   "OpenAlex": "2026-12-10",
+   "Semantic Scholar": "2026-12-10"
   },
   "ab_sources_checked": [
    "Crossref",
@@ -4274,7 +4276,7 @@
    "OpenAlex",
    "Semantic Scholar"
   ],
-  "ab_try": "2026-12-08",
+  "ab_try": "2026-12-10",
   "abstract": "",
   "authors": [
    "Xiaolin Wang",
@@ -4315,12 +4317,12 @@
  },
  "10.1016/j.checat.2026.101835": {
   "ab_check_v": 2,
-  "ab_result": "retry",
+  "ab_result": "partial",
   "ab_source_checked_at": {
    "Crossref": "2026-11-05",
-   "Europe PMC": "2026-12-08",
-   "OpenAlex": "2026-12-08",
-   "Semantic Scholar": "2026-11-22"
+   "Europe PMC": "2026-12-10",
+   "OpenAlex": "2026-12-10",
+   "Semantic Scholar": "2026-12-10"
   },
   "ab_sources_checked": [
    "Crossref",
@@ -4328,7 +4330,7 @@
    "OpenAlex",
    "Semantic Scholar"
   ],
-  "ab_try": "2026-12-08",
+  "ab_try": "2026-12-10",
   "abstract": "",
   "authors": [
    "Qiuhui Zhu",
@@ -4414,9 +4416,9 @@
   "ab_result": "partial",
   "ab_source_checked_at": {
    "Crossref": "2026-11-07",
-   "Europe PMC": "2026-12-08",
-   "OpenAlex": "2026-12-08",
-   "Semantic Scholar": "2026-11-22"
+   "Europe PMC": "2026-12-10",
+   "OpenAlex": "2026-12-10",
+   "Semantic Scholar": "2026-12-10"
   },
   "ab_sources_checked": [
    "Crossref",
@@ -4424,7 +4426,7 @@
    "OpenAlex",
    "Semantic Scholar"
   ],
-  "ab_try": "2026-12-08",
+  "ab_try": "2026-12-10",
   "abstract": "",
   "authors": [
    "Jiqiu Zhang",
@@ -4575,12 +4577,12 @@
  },
  "10.1016/j.ece.2026.100523": {
   "ab_check_v": 2,
-  "ab_result": "retry",
+  "ab_result": "partial",
   "ab_source_checked_at": {
    "Crossref": "2026-11-05",
-   "Europe PMC": "2026-12-08",
-   "OpenAlex": "2026-12-08",
-   "Semantic Scholar": "2026-11-22"
+   "Europe PMC": "2026-12-10",
+   "OpenAlex": "2026-12-10",
+   "Semantic Scholar": "2026-12-10"
   },
   "ab_sources_checked": [
    "Crossref",
@@ -4588,7 +4590,7 @@
    "OpenAlex",
    "Semantic Scholar"
   ],
-  "ab_try": "2026-12-08",
+  "ab_try": "2026-12-10",
   "abstract": "",
   "authors": [
    "Luis A. Romero Cano",
@@ -4764,18 +4766,18 @@
  },
  "10.1016/j.electacta.2026.149793": {
   "ab_check_v": 2,
-  "ab_result": "retry",
+  "ab_result": "partial",
   "ab_source_checked_at": {
-   "Europe PMC": "2026-12-08",
-   "OpenAlex": "2026-12-08",
-   "Semantic Scholar": "2026-12-02"
+   "Europe PMC": "2026-12-10",
+   "OpenAlex": "2026-12-10",
+   "Semantic Scholar": "2026-12-10"
   },
   "ab_sources_checked": [
    "Europe PMC",
    "OpenAlex",
    "Semantic Scholar"
   ],
-  "ab_try": "2026-12-08",
+  "ab_try": "2026-12-10",
   "abstract": "",
   "authors": [
    "Hsin-Hui Lin",
@@ -4973,9 +4975,9 @@
   "ab_result": "partial",
   "ab_source_checked_at": {
    "Crossref": "2026-11-07",
-   "Europe PMC": "2026-12-08",
-   "OpenAlex": "2026-12-08",
-   "Semantic Scholar": "2026-11-22"
+   "Europe PMC": "2026-12-10",
+   "OpenAlex": "2026-12-10",
+   "Semantic Scholar": "2026-12-10"
   },
   "ab_sources_checked": [
    "Crossref",
@@ -4983,7 +4985,7 @@
    "OpenAlex",
    "Semantic Scholar"
   ],
-  "ab_try": "2026-12-08",
+  "ab_try": "2026-12-10",
   "abstract": "",
   "authors": [
    "Xianyun Liu",
@@ -5130,18 +5132,18 @@
  },
  "10.1016/j.fuel.2026.140971": {
   "ab_check_v": 2,
-  "ab_result": "retry",
+  "ab_result": "partial",
   "ab_source_checked_at": {
-   "Europe PMC": "2026-12-08",
-   "OpenAlex": "2026-12-08",
-   "Semantic Scholar": "2026-12-02"
+   "Europe PMC": "2026-12-10",
+   "OpenAlex": "2026-12-10",
+   "Semantic Scholar": "2026-12-10"
   },
   "ab_sources_checked": [
    "Europe PMC",
    "OpenAlex",
    "Semantic Scholar"
   ],
-  "ab_try": "2026-12-08",
+  "ab_try": "2026-12-10",
   "abstract": "",
   "authors": [
    "Ruina Shi",
@@ -5188,18 +5190,18 @@
  },
  "10.1016/j.icheatmasstransfer.2026.112243": {
   "ab_check_v": 2,
-  "ab_result": "retry",
+  "ab_result": "partial",
   "ab_source_checked_at": {
-   "Europe PMC": "2026-12-08",
-   "OpenAlex": "2026-12-08",
-   "Semantic Scholar": "2026-12-02"
+   "Europe PMC": "2026-12-10",
+   "OpenAlex": "2026-12-10",
+   "Semantic Scholar": "2026-12-10"
   },
   "ab_sources_checked": [
    "Europe PMC",
    "OpenAlex",
    "Semantic Scholar"
   ],
-  "ab_try": "2026-12-08",
+  "ab_try": "2026-12-10",
   "abstract": "",
   "authors": [
    "Marwa Ben Slimene",
@@ -5244,12 +5246,12 @@
  },
  "10.1016/j.ijhydene.2026.156825": {
   "ab_check_v": 2,
-  "ab_result": "retry",
+  "ab_result": "partial",
   "ab_source_checked_at": {
    "Crossref": "2026-11-05",
-   "Europe PMC": "2026-12-08",
-   "OpenAlex": "2026-12-08",
-   "Semantic Scholar": "2026-11-22"
+   "Europe PMC": "2026-12-10",
+   "OpenAlex": "2026-12-10",
+   "Semantic Scholar": "2026-12-10"
   },
   "ab_sources_checked": [
    "Crossref",
@@ -5257,7 +5259,7 @@
    "OpenAlex",
    "Semantic Scholar"
   ],
-  "ab_try": "2026-12-08",
+  "ab_try": "2026-12-10",
   "abstract": "",
   "authors": [
    "Liyong Tang",
@@ -5338,9 +5340,9 @@
   "ab_result": "partial",
   "ab_source_checked_at": {
    "Crossref": "2026-11-07",
-   "Europe PMC": "2026-12-08",
-   "OpenAlex": "2026-12-08",
-   "Semantic Scholar": "2026-11-23"
+   "Europe PMC": "2026-12-10",
+   "OpenAlex": "2026-12-10",
+   "Semantic Scholar": "2026-12-10"
   },
   "ab_sources_checked": [
    "Crossref",
@@ -5348,7 +5350,7 @@
    "OpenAlex",
    "Semantic Scholar"
   ],
-  "ab_try": "2026-12-08",
+  "ab_try": "2026-12-10",
   "abstract": "",
   "authors": [
    "Hyun Sik Choi",
@@ -5914,9 +5916,9 @@
   "ab_result": "partial",
   "ab_source_checked_at": {
    "Crossref": "2026-11-07",
-   "Europe PMC": "2026-12-08",
-   "OpenAlex": "2026-12-08",
-   "Semantic Scholar": "2026-11-23"
+   "Europe PMC": "2026-12-10",
+   "OpenAlex": "2026-12-10",
+   "Semantic Scholar": "2026-12-10"
   },
   "ab_sources_checked": [
    "Crossref",
@@ -5924,7 +5926,7 @@
    "OpenAlex",
    "Semantic Scholar"
   ],
-  "ab_try": "2026-12-08",
+  "ab_try": "2026-12-10",
   "abstract": "",
   "authors": [
    "Jiahao Wu",
@@ -6025,9 +6027,9 @@
   "ab_result": "partial",
   "ab_source_checked_at": {
    "Crossref": "2026-11-07",
-   "Europe PMC": "2026-12-08",
-   "OpenAlex": "2026-12-08",
-   "Semantic Scholar": "2026-11-23"
+   "Europe PMC": "2026-12-10",
+   "OpenAlex": "2026-12-10",
+   "Semantic Scholar": "2026-12-10"
   },
   "ab_sources_checked": [
    "Crossref",
@@ -6035,7 +6037,7 @@
    "OpenAlex",
    "Semantic Scholar"
   ],
-  "ab_try": "2026-12-08",
+  "ab_try": "2026-12-10",
   "abstract": "",
   "authors": [
    "Cong Lin",
@@ -6072,18 +6074,18 @@
  },
  "10.1016/j.jechem.2026.08.033": {
   "ab_check_v": 2,
-  "ab_result": "retry",
+  "ab_result": "partial",
   "ab_source_checked_at": {
-   "Europe PMC": "2026-12-08",
-   "OpenAlex": "2026-12-08",
-   "Semantic Scholar": "2026-12-02"
+   "Europe PMC": "2026-12-10",
+   "OpenAlex": "2026-12-10",
+   "Semantic Scholar": "2026-12-10"
   },
   "ab_sources_checked": [
    "Europe PMC",
    "OpenAlex",
    "Semantic Scholar"
   ],
-  "ab_try": "2026-12-08",
+  "ab_try": "2026-12-10",
   "abstract": "",
   "authors": [
    "Jiaxin Tong",
@@ -6126,12 +6128,12 @@
  },
  "10.1016/j.jes.2026.105710": {
   "ab_check_v": 2,
-  "ab_result": "retry",
+  "ab_result": "partial",
   "ab_source_checked_at": {
    "Crossref": "2026-11-05",
-   "Europe PMC": "2026-12-08",
-   "OpenAlex": "2026-12-08",
-   "Semantic Scholar": "2026-11-22"
+   "Europe PMC": "2026-12-10",
+   "OpenAlex": "2026-12-10",
+   "Semantic Scholar": "2026-12-10"
   },
   "ab_sources_checked": [
    "Crossref",
@@ -6139,7 +6141,7 @@
    "OpenAlex",
    "Semantic Scholar"
   ],
-  "ab_try": "2026-12-08",
+  "ab_try": "2026-12-10",
   "abstract": "",
   "authors": [
    "Jie Qin",
@@ -6226,9 +6228,9 @@
   "ab_result": "partial",
   "ab_source_checked_at": {
    "Crossref": "2026-11-07",
-   "Europe PMC": "2026-12-08",
-   "OpenAlex": "2026-12-08",
-   "Semantic Scholar": "2026-11-23"
+   "Europe PMC": "2026-12-10",
+   "OpenAlex": "2026-12-10",
+   "Semantic Scholar": "2026-12-10"
   },
   "ab_sources_checked": [
    "Crossref",
@@ -6236,7 +6238,7 @@
    "OpenAlex",
    "Semantic Scholar"
   ],
-  "ab_try": "2026-12-08",
+  "ab_try": "2026-12-10",
   "abstract": "",
   "authors": [
    "Muhammad Malik Nawaz Khan",
@@ -6274,12 +6276,12 @@
  },
  "10.1016/j.jiec.2026.07.034": {
   "ab_check_v": 2,
-  "ab_result": "retry",
+  "ab_result": "partial",
   "ab_source_checked_at": {
    "Crossref": "2026-11-05",
-   "Europe PMC": "2026-12-08",
-   "OpenAlex": "2026-12-08",
-   "Semantic Scholar": "2026-11-22"
+   "Europe PMC": "2026-12-10",
+   "OpenAlex": "2026-12-10",
+   "Semantic Scholar": "2026-12-10"
   },
   "ab_sources_checked": [
    "Crossref",
@@ -6287,7 +6289,7 @@
    "OpenAlex",
    "Semantic Scholar"
   ],
-  "ab_try": "2026-12-08",
+  "ab_try": "2026-12-10",
   "abstract": "",
   "authors": [
    "Yubin Kim",
@@ -6328,9 +6330,9 @@
   "ab_result": "partial",
   "ab_source_checked_at": {
    "Crossref": "2026-11-07",
-   "Europe PMC": "2026-12-08",
-   "OpenAlex": "2026-12-08",
-   "Semantic Scholar": "2026-11-23"
+   "Europe PMC": "2026-12-10",
+   "OpenAlex": "2026-12-10",
+   "Semantic Scholar": "2026-12-10"
   },
   "ab_sources_checked": [
    "Crossref",
@@ -6338,7 +6340,7 @@
    "OpenAlex",
    "Semantic Scholar"
   ],
-  "ab_try": "2026-12-08",
+  "ab_try": "2026-12-10",
   "abstract": "",
   "authors": [
    "Maryam Parandeh Khoozani",
@@ -6455,18 +6457,18 @@
  },
  "10.1016/j.jpowsour.2026.241218": {
   "ab_check_v": 2,
-  "ab_result": "retry",
+  "ab_result": "partial",
   "ab_source_checked_at": {
-   "Europe PMC": "2026-12-08",
-   "OpenAlex": "2026-12-08",
-   "Semantic Scholar": "2026-12-02"
+   "Europe PMC": "2026-12-10",
+   "OpenAlex": "2026-12-10",
+   "Semantic Scholar": "2026-12-10"
   },
   "ab_sources_checked": [
    "Europe PMC",
    "OpenAlex",
    "Semantic Scholar"
   ],
-  "ab_try": "2026-12-08",
+  "ab_try": "2026-12-10",
   "abstract": "",
   "authors": [
    "Fenglin Zhao",
@@ -6555,9 +6557,9 @@
   "ab_result": "partial",
   "ab_source_checked_at": {
    "Crossref": "2026-11-09",
-   "Europe PMC": "2026-12-08",
-   "OpenAlex": "2026-12-08",
-   "Semantic Scholar": "2026-11-23"
+   "Europe PMC": "2026-12-10",
+   "OpenAlex": "2026-12-10",
+   "Semantic Scholar": "2026-12-10"
   },
   "ab_sources_checked": [
    "Crossref",
@@ -6565,7 +6567,7 @@
    "OpenAlex",
    "Semantic Scholar"
   ],
-  "ab_try": "2026-12-08",
+  "ab_try": "2026-12-10",
   "abstract": "",
   "authors": [
    "Yu Hu",
@@ -6607,9 +6609,9 @@
   "ab_result": "partial",
   "ab_source_checked_at": {
    "Crossref": "2026-11-09",
-   "Europe PMC": "2026-12-08",
-   "OpenAlex": "2026-12-08",
-   "Semantic Scholar": "2026-11-23"
+   "Europe PMC": "2026-12-10",
+   "OpenAlex": "2026-12-10",
+   "Semantic Scholar": "2026-12-10"
   },
   "ab_sources_checked": [
    "Crossref",
@@ -6617,7 +6619,7 @@
    "OpenAlex",
    "Semantic Scholar"
   ],
-  "ab_try": "2026-12-08",
+  "ab_try": "2026-12-10",
   "abstract": "",
   "authors": [
    "Yahui Li",
@@ -6717,9 +6719,9 @@
   "ab_result": "partial",
   "ab_source_checked_at": {
    "Crossref": "2026-11-09",
-   "Europe PMC": "2026-12-08",
-   "OpenAlex": "2026-12-08",
-   "Semantic Scholar": "2026-11-23"
+   "Europe PMC": "2026-12-10",
+   "OpenAlex": "2026-12-10",
+   "Semantic Scholar": "2026-12-10"
   },
   "ab_sources_checked": [
    "Crossref",
@@ -6727,7 +6729,7 @@
    "OpenAlex",
    "Semantic Scholar"
   ],
-  "ab_try": "2026-12-08",
+  "ab_try": "2026-12-10",
   "abstract": "",
   "authors": [
    "Jing Cai",
@@ -6809,9 +6811,9 @@
   "ab_result": "partial",
   "ab_source_checked_at": {
    "Crossref": "2026-11-09",
-   "Europe PMC": "2026-12-08",
-   "OpenAlex": "2026-12-08",
-   "Semantic Scholar": "2026-11-23"
+   "Europe PMC": "2026-12-10",
+   "OpenAlex": "2026-12-10",
+   "Semantic Scholar": "2026-12-10"
   },
   "ab_sources_checked": [
    "Crossref",
@@ -6819,7 +6821,7 @@
    "OpenAlex",
    "Semantic Scholar"
   ],
-  "ab_try": "2026-12-08",
+  "ab_try": "2026-12-10",
   "abstract": "",
   "authors": [
    "Yuanyuan Wang",
@@ -6934,12 +6936,12 @@
  },
  "10.1016/j.rser.2026.117384": {
   "ab_check_v": 2,
-  "ab_result": "retry",
+  "ab_result": "partial",
   "ab_source_checked_at": {
    "Crossref": "2026-11-05",
-   "Europe PMC": "2026-12-08",
-   "OpenAlex": "2026-12-08",
-   "Semantic Scholar": "2026-12-02"
+   "Europe PMC": "2026-12-10",
+   "OpenAlex": "2026-12-10",
+   "Semantic Scholar": "2026-12-10"
   },
   "ab_sources_checked": [
    "Crossref",
@@ -6947,7 +6949,7 @@
    "OpenAlex",
    "Semantic Scholar"
   ],
-  "ab_try": "2026-12-08",
+  "ab_try": "2026-12-10",
   "abstract": "",
   "authors": [
    "Xianglin Zhu",
@@ -7030,9 +7032,9 @@
   "ab_result": "partial",
   "ab_source_checked_at": {
    "Crossref": "2026-11-09",
-   "Europe PMC": "2026-12-08",
-   "OpenAlex": "2026-12-08",
-   "Semantic Scholar": "2026-11-23"
+   "Europe PMC": "2026-12-10",
+   "OpenAlex": "2026-12-10",
+   "Semantic Scholar": "2026-12-10"
   },
   "ab_sources_checked": [
    "Crossref",
@@ -7040,7 +7042,7 @@
    "OpenAlex",
    "Semantic Scholar"
   ],
-  "ab_try": "2026-12-08",
+  "ab_try": "2026-12-10",
   "abstract": "",
   "authors": [
    "Huaiwei Zhang",
@@ -7081,9 +7083,9 @@
   "ab_result": "partial",
   "ab_source_checked_at": {
    "Crossref": "2026-11-09",
-   "Europe PMC": "2026-12-08",
-   "OpenAlex": "2026-12-08",
-   "Semantic Scholar": "2026-11-23"
+   "Europe PMC": "2026-12-10",
+   "OpenAlex": "2026-12-10",
+   "Semantic Scholar": "2026-12-10"
   },
   "ab_sources_checked": [
    "Crossref",
@@ -7091,7 +7093,7 @@
    "OpenAlex",
    "Semantic Scholar"
   ],
-  "ab_try": "2026-12-08",
+  "ab_try": "2026-12-10",
   "abstract": "",
   "authors": [
    "Chunlei Liu",
@@ -7130,9 +7132,9 @@
   "ab_result": "partial",
   "ab_source_checked_at": {
    "Crossref": "2026-11-09",
-   "Europe PMC": "2026-12-08",
-   "OpenAlex": "2026-12-08",
-   "Semantic Scholar": "2026-11-23"
+   "Europe PMC": "2026-12-10",
+   "OpenAlex": "2026-12-10",
+   "Semantic Scholar": "2026-12-10"
   },
   "ab_sources_checked": [
    "Crossref",
@@ -7140,7 +7142,7 @@
    "OpenAlex",
    "Semantic Scholar"
   ],
-  "ab_try": "2026-12-08",
+  "ab_try": "2026-12-10",
   "abstract": "",
   "authors": [
    "Daotong Liang",
@@ -7182,9 +7184,9 @@
   "ab_result": "partial",
   "ab_source_checked_at": {
    "Crossref": "2026-11-09",
-   "Europe PMC": "2026-12-08",
-   "OpenAlex": "2026-12-08",
-   "Semantic Scholar": "2026-11-23"
+   "Europe PMC": "2026-12-10",
+   "OpenAlex": "2026-12-10",
+   "Semantic Scholar": "2026-12-10"
   },
   "ab_sources_checked": [
    "Crossref",
@@ -7192,7 +7194,7 @@
    "OpenAlex",
    "Semantic Scholar"
   ],
-  "ab_try": "2026-12-08",
+  "ab_try": "2026-12-10",
   "abstract": "",
   "authors": [
    "Jieun Oh",
@@ -7240,9 +7242,9 @@
   "ab_result": "partial",
   "ab_source_checked_at": {
    "Crossref": "2026-11-09",
-   "Europe PMC": "2026-12-08",
-   "OpenAlex": "2026-12-08",
-   "Semantic Scholar": "2026-11-23"
+   "Europe PMC": "2026-12-10",
+   "OpenAlex": "2026-12-10",
+   "Semantic Scholar": "2026-12-10"
   },
   "ab_sources_checked": [
    "Crossref",
@@ -7250,7 +7252,7 @@
    "OpenAlex",
    "Semantic Scholar"
   ],
-  "ab_try": "2026-12-08",
+  "ab_try": "2026-12-10",
   "abstract": "",
   "authors": [
    "Dewen Fu",
@@ -7329,12 +7331,12 @@
  },
  "10.1016/s1872-2067(26)65080-2": {
   "ab_check_v": 2,
-  "ab_result": "retry",
+  "ab_result": "partial",
   "ab_source_checked_at": {
    "Crossref": "2026-11-05",
-   "Europe PMC": "2026-12-08",
-   "OpenAlex": "2026-12-08",
-   "Semantic Scholar": "2026-11-22"
+   "Europe PMC": "2026-12-10",
+   "OpenAlex": "2026-12-10",
+   "Semantic Scholar": "2026-12-10"
   },
   "ab_sources_checked": [
    "Crossref",
@@ -7342,7 +7344,7 @@
    "OpenAlex",
    "Semantic Scholar"
   ],
-  "ab_try": "2026-12-08",
+  "ab_try": "2026-12-10",
   "abstract": "",
   "authors": [
    "Fengjuan Guo",
@@ -7435,12 +7437,12 @@
  },
  "10.1016/s1872-2067(26)65089-9": {
   "ab_check_v": 2,
-  "ab_result": "retry",
+  "ab_result": "partial",
   "ab_source_checked_at": {
    "Crossref": "2026-11-05",
-   "Europe PMC": "2026-12-08",
-   "OpenAlex": "2026-12-08",
-   "Semantic Scholar": "2026-12-02"
+   "Europe PMC": "2026-12-10",
+   "OpenAlex": "2026-12-10",
+   "Semantic Scholar": "2026-12-10"
   },
   "ab_sources_checked": [
    "Crossref",
@@ -7448,7 +7450,7 @@
    "OpenAlex",
    "Semantic Scholar"
   ],
-  "ab_try": "2026-12-08",
+  "ab_try": "2026-12-10",
   "abstract": "",
   "authors": [
    "Shijian Luo",
@@ -9393,18 +9395,18 @@
  },
  "10.1039/d6cc04461a/v2/decision1": {
   "ab_check_v": 2,
-  "ab_result": "retry",
+  "ab_result": "partial",
   "ab_source_checked_at": {
-   "Europe PMC": "2026-12-08",
-   "OpenAlex": "2026-12-08",
-   "Semantic Scholar": "2026-12-02"
+   "Europe PMC": "2026-12-10",
+   "OpenAlex": "2026-12-10",
+   "Semantic Scholar": "2026-12-10"
   },
   "ab_sources_checked": [
    "Europe PMC",
    "OpenAlex",
    "Semantic Scholar"
   ],
-  "ab_try": "2026-12-08",
+  "ab_try": "2026-12-10",
   "abstract": "",
   "authors": [],
   "brief_by": "glm-4-flash-250414",
@@ -9438,18 +9440,18 @@
  },
  "10.1039/d6cc04461a/v2/response1": {
   "ab_check_v": 2,
-  "ab_result": "retry",
+  "ab_result": "partial",
   "ab_source_checked_at": {
-   "Europe PMC": "2026-12-08",
-   "OpenAlex": "2026-12-08",
-   "Semantic Scholar": "2026-12-02"
+   "Europe PMC": "2026-12-10",
+   "OpenAlex": "2026-12-10",
+   "Semantic Scholar": "2026-12-10"
   },
   "ab_sources_checked": [
    "Europe PMC",
    "OpenAlex",
    "Semantic Scholar"
   ],
-  "ab_try": "2026-12-08",
+  "ab_try": "2026-12-10",
   "abstract": "",
   "authors": [
    "Liying Cao",
@@ -9492,18 +9494,18 @@
  },
  "10.1039/d6cc04461a/v2/review1": {
   "ab_check_v": 2,
-  "ab_result": "retry",
+  "ab_result": "partial",
   "ab_source_checked_at": {
-   "Europe PMC": "2026-12-08",
-   "OpenAlex": "2026-12-08",
-   "Semantic Scholar": "2026-12-02"
+   "Europe PMC": "2026-12-10",
+   "OpenAlex": "2026-12-10",
+   "Semantic Scholar": "2026-12-10"
   },
   "ab_sources_checked": [
    "Europe PMC",
    "OpenAlex",
    "Semantic Scholar"
   ],
-  "ab_try": "2026-12-08",
+  "ab_try": "2026-12-10",
   "abstract": "",
   "authors": [],
   "brief_by": "glm-4-flash-250414",
@@ -9574,18 +9576,18 @@
  },
  "10.1039/d6cy00715e": {
   "ab_check_v": 2,
-  "ab_result": "retry",
+  "ab_result": "partial",
   "ab_source_checked_at": {
-   "Europe PMC": "2026-12-08",
-   "OpenAlex": "2026-12-08",
-   "Semantic Scholar": "2026-12-02"
+   "Europe PMC": "2026-12-10",
+   "OpenAlex": "2026-12-10",
+   "Semantic Scholar": "2026-12-10"
   },
   "ab_sources_checked": [
    "Europe PMC",
    "OpenAlex",
    "Semantic Scholar"
   ],
-  "ab_try": "2026-12-08",
+  "ab_try": "2026-12-10",
   "abstract": "The Co(OH) 2 /Cu@Cu foam catalyst enabled an efficient NO 3 RR through synergistic dual-spillover tandem catalysis.",
   "authors": [
    "Feifei Wang",
