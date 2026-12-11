@@ -1411,15 +1411,15 @@
   "ab_result": "retry",
   "ab_source_checked_at": {
    "Crossref": "2026-12-07",
-   "Europe PMC": "2026-12-09",
-   "OpenAlex": "2026-12-09"
+   "Europe PMC": "2026-12-11",
+   "OpenAlex": "2026-12-11"
   },
   "ab_sources_checked": [
    "Crossref",
    "Europe PMC",
    "OpenAlex"
   ],
-  "ab_try": "2026-12-09",
+  "ab_try": "2026-12-11",
   "abstract": "",
   "authors": [
    "Jiajia Cai",
@@ -1513,15 +1513,15 @@
   "ab_result": "retry",
   "ab_source_checked_at": {
    "Crossref": "2026-12-07",
-   "Europe PMC": "2026-12-09",
-   "OpenAlex": "2026-12-09"
+   "Europe PMC": "2026-12-11",
+   "OpenAlex": "2026-12-11"
   },
   "ab_sources_checked": [
    "Crossref",
    "Europe PMC",
    "OpenAlex"
   ],
-  "ab_try": "2026-12-09",
+  "ab_try": "2026-12-11",
   "abstract": "",
   "authors": [
    "Mazia Asghar",
@@ -1618,18 +1618,18 @@
  },
  "10.1016/j.cej.2026.185237": {
   "ab_check_v": 2,
-  "ab_result": "retry",
+  "ab_result": "partial",
   "ab_source_checked_at": {
    "Crossref": "2026-12-10",
    "Europe PMC": "2026-12-10",
-   "OpenAlex": "2026-12-10"
+   "OpenAlex": "2026-12-11"
   },
   "ab_sources_checked": [
    "Crossref",
    "Europe PMC",
    "OpenAlex"
   ],
-  "ab_try": "2026-12-10",
+  "ab_try": "2026-12-11",
   "abstract": "",
   "authors": [
    "Daniela De Cata",
@@ -2369,15 +2369,15 @@
   "ab_result": "retry",
   "ab_source_checked_at": {
    "Crossref": "2026-12-07",
-   "Europe PMC": "2026-12-09",
-   "OpenAlex": "2026-12-09"
+   "Europe PMC": "2026-12-11",
+   "OpenAlex": "2026-12-11"
   },
   "ab_sources_checked": [
    "Crossref",
    "Europe PMC",
    "OpenAlex"
   ],
-  "ab_try": "2026-12-09",
+  "ab_try": "2026-12-11",
   "abstract": "",
   "authors": [
    "O.H. Salem",
@@ -2556,11 +2556,11 @@
  },
  "10.1016/j.surfin.2026.111478": {
   "ab_check_v": 2,
-  "ab_result": "retry",
+  "ab_result": "partial",
   "ab_source_checked_at": {
    "Crossref": "2026-12-03",
    "Europe PMC": "2026-12-10",
-   "OpenAlex": "2026-12-10",
+   "OpenAlex": "2026-12-11",
    "Semantic Scholar": "2026-12-03"
   },
   "ab_sources_checked": [
@@ -2569,7 +2569,7 @@
    "OpenAlex",
    "Semantic Scholar"
   ],
-  "ab_try": "2026-12-10",
+  "ab_try": "2026-12-11",
   "abstract": "",
   "authors": [
    "Hyun A Cho",
@@ -4373,6 +4373,9 @@
    "Michal T. Bialkowski",
    "Pierdomenico Biasi"
   ],
+  "brief_by": "glm-4.7-flash",
+  "brief_from": "abstract",
+  "brief_v": 4,
   "cross": false,
   "date": "2026-12-11",
   "doi": "10.3389/fenrg.2026.1826597",
@@ -4394,8 +4397,10 @@
   "why": [
    "ammonia cracking"
   ],
+  "zh_brief": "研究在工业相关条件下（高达 50 bar g、25,000 h-1 GHSV 及含 1 vol% H2O 的进料）对参考催化剂及其他催化剂进行基准测试。测试温度范围为 350°C–700 °C，结果表明 Ni 基催化剂具有稳健的活性和耐水性，而 Ba–Co 配方在低温下活性更优但耐水性较差。",
   "zh_method": "未交代供热方式",
-  "zh_obj": "氨分解制氢"
+  "zh_obj": "氨分解制氢",
+  "zh_title": "从催化剂到工艺：氨裂解中连接研究与工业需求"
  },
  "10.3390/catal16121089": {
   "abstract": "Mechanochemical synthesis offers an effective route for preparing and modifying supported oxide catalysts by driving solid-state reactions and regulating defect populations, metal dispersion, and metal–support interfaces, often with reduced solvent consumption. This review focuses primarily on supported oxide catalysts, including metal species and atomically dispersed sites anchored on oxide supports, together with closely related oxide-based composites. Selected metallic, MOF-derived, and other non-oxide systems are discussed only as illustrative examples of mechanochemical activation and active-site regulation rather than as a comprehensive survey of these catalyst classes. However, the relationships among milling conditions, active-site formation, and catalytic performance are still difficult to quantify. We examine mechanical energy transfer, synthesis strategies, milling parameters, and reaction monitoring, emphasizing defect engineering, interfacial regulation, and single-atom catalysts. The review distinguishes structures formed during milling from those generated during subsequent thermal treatment or catalytic operation. We compare activity, selectivity, and stability in the selective catalytic reduction of NOx with ammonia (NH3-SCR), oxidation of carbon monoxide (CO) and volatile organic compounds (VOCs), CO2 conversion, and electrocatalysis. Across these reactions, increased milling intensity, defect abundance, or metal loading does not consistently improve catalytic performance; the coordination, accessibility, and stability of active sites are critical. Challenges include quantitative process characterization, synthesis reproducibility, equipment-derived contamination, continuous processing, and verification of environmental benefits. To relate milling conditions to catalyst performance, researchers need to pair mechanical measurements with time-resolved structural analysis and assess catalytic durability alongside process-level energy and material consumption. Such evidence is needed to identify when mechanochemical routes offer reproducible structural and functional advantages over conventional catalyst preparation.",
