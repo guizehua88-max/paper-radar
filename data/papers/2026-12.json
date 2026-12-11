@@ -489,6 +489,43 @@
   "zh_method": "电化学驱动，不等于床层焦耳热",
   "zh_obj": "电化学氮还原"
  },
+ "10.1002/anie.2214042": {
+  "abstract": "A dual-active-site sub-nanofluidic photochemical membrane enables ambient solar urea synthesis from N 2 , CO 2 and H 2 O. Mo and Ni sites separately activate gases; confined nanochannels boost C-N coupling, delivering a high urea production rate of 43.0 µmol g cat −1 h −1 . ABSTRACT Solar-driven synthesis of urea from N 2 , CO 2 , and H 2 O offers a sustainable route for parallel carbon-nitrogen fixation, yet is severely hindered by poor co-adsorption/activation of inert N 2 and CO 2 , sluggish interfacial C-N coupling, and inefficient mass transport in conventional systems. Herein, we rationally design a dual-active-site sub-nanofluidic photochemical membrane that integrates selective molecular activation, confined interfacial coupling, and directional gas-liquid mass transport. The hierarchical membrane consists of ZnIn 2 S 4 nanosheets, MoS 2 quantum-monolayers, and NiAl-LDH nanosheets, generating ordered sub-nanochannels with spatially separated Mo and Ni catalytic domains for N 2 and CO 2 activation, respectively. This membrane establishes a confined gas-liquid-solid microenvironment that synchronously boosts local reactant availability, prolongs residence time, and drives selective C-N coupling while suppressing competing pathways. Under illumination, the membrane achieves a urea production rate of 2581 µg g cat −1 h −1 together with outstanding stability. Combined mechanistic and theoretical investigations reveal that sub-nanofluidic confinement not only accelerates N 2 and CO 2 transport but also regulates intermediate evolution by stabilizing *NNH and *CO species and directing their coupling through *NCO and *CONH 2 pathways. Together, this work establishes a site-selective photochemical membrane paradigm for orchestrating parallel carbon–nitrogen conversion and opens a new avenue for designing confined reaction environments for artificial photosynthesis.",
+  "authors": [
+   "Yingying Fan",
+   "Ruijie Yang",
+   "Zhangxing Chen",
+   "Jinguang Hu"
+  ],
+  "brief_by": "glm-4-flash-250414",
+  "brief_from": "abstract",
+  "brief_v": 4,
+  "cross": false,
+  "date": "2026-12-10",
+  "doi": "10.1002/anie.2214042",
+  "first_seen": "2026-12-11T12:00:15Z",
+  "id": "10.1002/anie.2214042",
+  "kind": "journal",
+  "origin": "日常",
+  "score": 10,
+  "source": "Angewandte Chemie",
+  "tier": "background",
+  "title": "Coupling N2 and CO2 in H2O for Urea Photosynthesis via a Dual‐Active‐Site Sub‐Nanofluidic Photochemical Membrane",
+  "top": true,
+  "topics": [
+   "nh3"
+  ],
+  "url": "https://doi.org/10.1002/anie.2214042",
+  "via": "RSS·Angewandte Chemie",
+  "watch": [],
+  "why": [
+   "nitrogen fixation"
+  ],
+  "zh_brief": "研究对象为双活性位点亚纳米流化光化学膜，关键方法为利用 ZnIn2S4 纳米片、MoS2 量子单层和 NiAl-LDH 纳米片制备膜，在光照下实现 N2 和 CO2 活化及 C-N 耦合，主要结果为尿素生产速率为 2581 µg g cat −1 h −1 。",
+  "zh_method": "未交代供热方式",
+  "zh_obj": "制氨路线未明确",
+  "zh_title": "通过双活性位点亚纳米流化光化学膜耦合 N2 和 CO2 在 H2O 中进行尿素光合作用"
+ },
  "10.1002/anie.3269467": {
   "abstract": "Electrocatalytic urea synthesis from nitrate and CO2 relies on the generation and utilization of active hydrogen (*H) to enable nitrogen hydrogenation and subsequent C─N coupling. Insufficient *H restricts the formation of nitrogen intermediates, whereas excessive *H promotes parasitic hydrogen evolution and nitrate overreduction to ammonia. Here, we develop a bipyridine-containing covalent organic framework (COF)-integrated CuPdRu0.5 catalyst to construct a coordinating interfacial microenvironment for regulating *H-mediated reaction pathways. The catalyst contains CuPd alloy and Ru-rich domains integrated within the COF, in which Ru provides favorable adsorption sites for H2O and NO3 -, bipyridine regulates *H adsorption, and CuPd promotes the retention and conversion of CO2-derived intermediates. Density functional theory (DFT) calculations reveal that COF incorporation decreases the free-energy changes of water dissociation and C─N coupling from 0.47 to 0.03 eV and from 2.45 to 1.11 eV, respectively. Electrochemical *H adsorption measurements, electron paramagnetic resonance spectroscopy, and operando spectroscopic analyses collectively indicate enhanced matching between *H availability and intermediate consumption, suppressing H2 and NH3 formation. Consequently, CuPdRu0.5/COF delivers a urea yield rate of 215.9 mmol gcat. -1 h-1 and a Faradaic efficiency of 75.2%. This work establishes COF-mediated hydrogen microenvironment regulation as a strategy for selective electrochemical urea synthesis.",
   "authors": [
@@ -3420,6 +3457,49 @@
   "zh_obj": "等离子体制氨",
   "zh_title": "用于高效空气氮固定和碳氮耦合的自供电氮等离子体化学晶体管"
  },
+ "10.1039/d6gc05255j": {
+  "abstract": "VN catalyst for ammonia synthesis undergoes temperature- and gas atmosphere-dependent reconstruction through lattice-nitrogen consumption in the presence of hydrogen and replenishment under dinitrogen-rich atmospheres and elevated temperatures.",
+  "authors": [
+   "Wanqing Li",
+   "Haoyu Zheng",
+   "Fadhli",
+   "Baolin Wu",
+   "Tao Jiang",
+   "Fabrice Bournel",
+   "Jean-Jacques Gallet",
+   "Peter J. Deuss",
+   "Spyridon Zafeiratos",
+   "Vasileios Kyriakou"
+  ],
+  "brief_by": "glm-4-flash-250414",
+  "brief_from": "abstract",
+  "brief_v": 4,
+  "cross": false,
+  "date": "2026-12-11",
+  "doi": "10.1039/d6gc05255j",
+  "first_seen": "2026-12-11T12:00:15Z",
+  "id": "10.1039/d6gc05255j",
+  "kind": "journal",
+  "origin": "日常",
+  "score": 28,
+  "source": "Green Chemistry",
+  "tier": "direct",
+  "title": "Unveiling surface evolution of vanadium nitride during ammonia synthesis at atmospheric pressure",
+  "top": false,
+  "topics": [
+   "nh3"
+  ],
+  "url": "https://doi.org/10.1039/d6gc05255j",
+  "via": "Crossref",
+  "watch": [],
+  "why": [
+   "ammonia synthesis"
+  ],
+  "zh_brief": "研究对象为用于氨合成的 VN 催化剂，关键方法为在氢气和富氮大气及高温条件下通过晶格氮消耗和补充进行温度和气氛依赖性重建的制备和表征。主要结果为催化剂表面在氢气和富氮大气及高温条件下发生重建。",
+  "zh_method": "未交代供热方式",
+  "zh_obj": "制氨路线未明确",
+  "zh_title": "在常压下氨合成中钒氮化物表面演化的揭示"
+ },
  "10.1039/d6gc06915k": {
   "abstract": "The surge in spent lithium-ion batteries necessitated immediate attention to sustainable recycling of essential materials. Graphite was categorized as a strategic raw material, and its recycling carried substantial economic, social,...",
   "authors": [
@@ -4005,6 +4085,45 @@
   "zh_obj": "过程待核实；涉及碳材料",
   "zh_title": "基于快速焦耳加热制备具有微米级域的乱层石墨烯的高性能超级电容器电极"
  },
+ "10.21203/rs.3.rs-11844683/v1": {
+  "abstract": "Abstract High-temperature nitridation can alter surface properties introduced during precursor modification. Here, CoMoO 4 was pretreated with argon inductively coupled plasma (ICP) before thermal conversion to Co 3 Mo 3 N for atmospheric-pressure ammonia synthesis. At 500 W, the Brunauer–Emmett–Teller (BET) surface area increased from 10.24 to 15.90 m 2 g -1 for the precursor and from 5.55 to 8.75 m 2 g -1 for the nitride. The surface-area advantage established in the precursor was retained after thermal nitridation. At 450 °C and 0.1 MPa, the resulting catalyst achieved an ammonia synthesis rate of 2564.3 μmol g -1 h -1 . This rate exceeded that of the untreated reference by 94.9%. Its BET-area-normalized rate was also 23.6% higher at this temperature. The catalyst maintained a higher synthesis rate during approximately 100 h of operation at 400 °C. Temperature-programmed measurements revealed differences in nitrogen release and hydrogen-related responses between the final nitrides. Density functional theory calculations identified the modeled nitrogen-vacancy site as the most favorable of the three examined sites for N 2 adsorption. These findings support precursor-stage plasma pretreatment as an effective preparation strategy for improving Co 3 Mo 3 N performance after thermal nitridation.",
+  "authors": [
+   "Yixiao Lin",
+   "Xingqi Li",
+   "Shuo Liu",
+   "Wei Mao",
+   "Yuhao Qian",
+   "Angjian Wu"
+  ],
+  "brief_by": "glm-4-flash-250414",
+  "brief_from": "abstract",
+  "brief_v": 4,
+  "cross": false,
+  "date": "2026-12-11",
+  "doi": "10.21203/rs.3.rs-11844683/v1",
+  "first_seen": "2026-12-11T12:00:15Z",
+  "id": "10.21203/rs.3.rs-11844683/v1",
+  "kind": "preprint",
+  "origin": "日常",
+  "score": 9,
+  "source": "Research Square",
+  "tier": "background",
+  "title": "Inductively Coupled Plasma Pretreatment of CoMoO4 for Ammonia Synthesis over Co3Mo3N at Atmospheric Pressure",
+  "top": false,
+  "topics": [
+   "nh3"
+  ],
+  "url": "https://doi.org/10.21203/rs.3.rs-11844683/v1",
+  "via": "Crossref",
+  "watch": [],
+  "why": [
+   "Ammonia Synthesis"
+  ],
+  "zh_brief": "研究对象为 CoMoO4 和 Co3Mo3N 催化剂，关键方法为用氩气感应耦合等离子体 (ICP) 预处理 CoMoO4，然后热转化为 Co3Mo3N，主要结果为预处理后催化剂的比表面积增加，氨合成速率为 2564.3 μmol g -1 h -1 ，比未处理的参考催化剂高 94.9%。",
+  "zh_method": "等离子体驱动",
+  "zh_obj": "等离子体制氨",
+  "zh_title": "用于常压下氨合成的 CoMoO4 的感应耦合等离子体预处理"
+ },
  "10.21203/rs.3.rs-12005288/v1": {
   "abstract": "Abstract Legume crops can reduce reliance on nitrogen fertilizers through biological nitrogen fixation, but how much additional fixation is required to maintain yields remains unclear. We synthesize 1,501 paired comparisons from 243 studies, decomposing changes in fixed nitrogen into plant nitrogen accumulation and fixation reliance. Reduced fertilization increased fixed nitrogen by 40%, whereas intercropping decreased it by 30% despite greater reliance on fixation. Phosphorus addition and rhizobial inoculation increased both components, raising fixed nitrogen by 49% and 58%, respectively. Additional fixation compensated for two-thirds of substantial declines in non-fixed nitrogen uptake under reduced fertilization. Across 130 matched field comparisons, withholding 114 kg N ha⁻ 1 increased fixed nitrogen by only 21 kg N ha⁻ 1 , lowering combined fertilizer and fixed nitrogen inputs by 93 kg N ha⁻ 1 , while mean grain yield changed by − 2.2% (95% CI, − 6.8% to + 2.6%). These findings distinguish crop nitrogen compensation from fertilizer replacement, informing strategies for nitrogen-efficient agriculture.",
   "authors": [
@@ -4242,6 +4361,41 @@
   "zh_method": "未交代供热方式",
   "zh_obj": "制氨路线未明确；涉及Fe/铁体系",
   "zh_title": "基于沸石吸附剂的吸附增强氨合成：实验概念验证及催化剂-吸附剂排列方式的影响"
+ },
+ "10.3389/fenrg.2026.1826597": {
+  "abstract": "Ammonia cracking is a key technology that enables hydrogen to be used as a clean energy carrier, particularly in decentralized applications where direct hydrogen transport is impractical. Despite extensive research on catalyst development, most studies are conducted under laboratory conditions which fail to replicate industrial environments, characterized by high temperatures, high pressures, elevated gas hourly space velocity (GHSV), and the presence of feed impurities. This work addresses this gap by benchmarking a reference catalyst alongside other relevant catalysts under industrially relevant conditions: pressures up to 50 bar g, GHSV up to 25′000 h -1 , and feed compositions including 1 vol% H 2 O, as typically found in commercial-grade ammonia. Tests were performed across a wide temperature range (350°C–700 °C), with each condition held at steady state for 90 min. Results reveal significant differences in catalyst performance under these demanding conditions. While the benchmark Ni-based catalyst demonstrates robust activity and water tolerance, the benchmarked Ba–Co formulation exhibits superior low-temperature activity but suffers from strong sensitivity to water. These findings highlight the importance of incorporating realistic operating conditions in laboratory benchmarking to guide catalyst selection and process design, ensuring that laboratory results reliably translate to commercial performance and reduce scale-up uncertainties.",
+  "authors": [
+   "Roberta Castiglione",
+   "Ludovica Villantieri",
+   "Magdalena Zybert",
+   "Alberto Biasin",
+   "Luca Nardi",
+   "Michal T. Bialkowski",
+   "Pierdomenico Biasi"
+  ],
+  "cross": false,
+  "date": "2026-12-11",
+  "doi": "10.3389/fenrg.2026.1826597",
+  "first_seen": "2026-12-11T12:00:15Z",
+  "id": "10.3389/fenrg.2026.1826597",
+  "kind": "journal",
+  "origin": "日常",
+  "score": 9,
+  "source": "Frontiers in Energy Research",
+  "tier": "background",
+  "title": "From catalyst to process in ammonia cracking: bridging research and industrial needs",
+  "top": false,
+  "topics": [
+   "nh3"
+  ],
+  "url": "https://doi.org/10.3389/fenrg.2026.1826597",
+  "via": "Crossref",
+  "watch": [],
+  "why": [
+   "ammonia cracking"
+  ],
+  "zh_method": "未交代供热方式",
+  "zh_obj": "氨分解制氢"
  },
  "10.3390/catal16121089": {
   "abstract": "Mechanochemical synthesis offers an effective route for preparing and modifying supported oxide catalysts by driving solid-state reactions and regulating defect populations, metal dispersion, and metal–support interfaces, often with reduced solvent consumption. This review focuses primarily on supported oxide catalysts, including metal species and atomically dispersed sites anchored on oxide supports, together with closely related oxide-based composites. Selected metallic, MOF-derived, and other non-oxide systems are discussed only as illustrative examples of mechanochemical activation and active-site regulation rather than as a comprehensive survey of these catalyst classes. However, the relationships among milling conditions, active-site formation, and catalytic performance are still difficult to quantify. We examine mechanical energy transfer, synthesis strategies, milling parameters, and reaction monitoring, emphasizing defect engineering, interfacial regulation, and single-atom catalysts. The review distinguishes structures formed during milling from those generated during subsequent thermal treatment or catalytic operation. We compare activity, selectivity, and stability in the selective catalytic reduction of NOx with ammonia (NH3-SCR), oxidation of carbon monoxide (CO) and volatile organic compounds (VOCs), CO2 conversion, and electrocatalysis. Across these reactions, increased milling intensity, defect abundance, or metal loading does not consistently improve catalytic performance; the coordination, accessibility, and stability of active sites are critical. Challenges include quantitative process characterization, synthesis reproducibility, equipment-derived contamination, continuous processing, and verification of environmental benefits. To relate milling conditions to catalyst performance, researchers need to pair mechanical measurements with time-resolved structural analysis and assess catalytic durability alongside process-level energy and material consumption. Such evidence is needed to identify when mechanochemical routes offer reproducible structural and functional advantages over conventional catalyst preparation.",
