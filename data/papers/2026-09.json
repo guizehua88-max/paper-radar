@@ -11039,6 +11039,45 @@
   "zh_obj": "制氨路线未明确",
   "zh_title": "离网风力发电基础上的绿色氨生产的碳足迹和经济评估"
  },
+ "10.1109/repe71718.2026.11817712": {
+  "abstract": "Off-grid green ammonia production can avoid costly offshore grid connection and convert variable renewable electricity into transportable chemical energy, but it must reconcile fast wind-power fluctuations with the slower dynamics and minimum-load constraints of ammonia synthesis. This paper proposes a dual-loop supervisory control strategy for an off-grid power-hydrogen-ammonia integrated system. The battery state of charge (SoC) is used as the electrical-side balance variable and drives the total electrolyzer power through a PI loop, while high SoC activates an auxiliary wind-curtailment PI loop. The hydrogen-tank pressure is used as the material-balance variable and drives the ammonia load through a second PI loop, where the measured compressed-$\\mathbf{H}_{2}$inflow forms the feed-forward base load and pressure feedback provides correction. Deadbands, integral limiting, ramp limiting, and low-SoC/low-pressure/high-pressure protection logic are embedded to form an implementable second-level controller. A 650 h simulation shows that the controller keeps SoC within 0.300-0.862, limits hydrogen pressure to 15.50 MPa, and enables ammonia operation for 60.5% of the simulated period under strongly variable wind.",
+  "authors": [
+   "Huafeng Zhan",
+   "Yingtian Chi",
+   "Fudong Wang",
+   "Lifei An",
+   "Yujiao Zhao",
+   "Jin Lin"
+  ],
+  "brief_by": "glm-4.7-flash",
+  "brief_from": "abstract",
+  "brief_v": 4,
+  "cross": false,
+  "date": "2026-09",
+  "doi": "10.1109/repe71718.2026.11817712",
+  "first_seen": "2026-12-12T04:13:26Z",
+  "id": "10.1109/repe71718.2026.11817712",
+  "kind": "journal",
+  "origin": "日常",
+  "score": 6,
+  "source": "2026 9th International Conference on Renewable Energy and Power Engineering (REPE)",
+  "tier": "background",
+  "title": "Dual-Loop Supervisory Control for an Off-Grid Power-Hydrogen-Ammonia Integrated System",
+  "top": false,
+  "topics": [
+   "nh3"
+  ],
+  "url": "https://doi.org/10.1109/repe71718.2026.11817712",
+  "via": "Crossref",
+  "watch": [],
+  "why": [
+   "ammonia synthesis"
+  ],
+  "zh_brief": "针对离网制氨系统需平衡风电波动与合成氨动态约束的问题，提出双环监督控制策略。利用电池荷电状态驱动电解槽功率，氢罐压力驱动氨负荷，并嵌入死区、积分限幅等逻辑。650小时仿真显示该控制器将SoC控制在0.300-0.862，将氢压限制在15.50 MPa，并在强风波动下使氨运行时间占仿真周期的60.5%。",
+  "zh_method": "未交代供热方式",
+  "zh_obj": "制氨路线未明确",
+  "zh_title": "离网发电-氢-氨集成系统的双环监督控制"
+ },
  "10.1115/imece-india2026-186215": {
   "abstract": "Abstract India has committed to achieving net-zero carbon emissions by 2070 and aims to produce 5 million metric tonnes per annum (Mtpa) of green hydrogen by 2030 under the National Green Hydrogen Mission (NGHM). One of the constraints in green hydrogen use is the challenge in transportation of bulk green hydrogen, not only it is energy intensive to transport in compressed gaseous form or in cryogenic condition (liquid Hydrogen), it is also hazardous and technically challenging. As a result, Green ammonia (NH3) has emerged as the most viable hydrogen carrier for both domestic industrial use and export, particularly to Japan, South Korea, and the European Union. Ammonia as a hydrogen carrier is much less challenging as existing oil and gas pipelines can be repurposed to transport ammonia, interestingly the liquid hydrocarbon pipelines like petroleum product pipelines are designed as pre ASME B 31.4 standard, the same code that is used for designing ammonia pipelines, as such major design hurdles are non-existent as far as repurposing is concerned (similar is the status of natural gas pipelines designed as per ASME B 31.8). This of course does not mean that a diesel pipeline can simply be used to carry liquid ammonia without doing any modification/ alteration. Ammonia has its own properties and some of these can prove tricky to handle, for example ammonia is known to be one of the major causes of stress corrosion cracking of pipeline steel, ammonia is also not compatible with non-ferrous material like copper and zinc which are sometimes used in pipeline instrumentation. One of the pluses with India is that it has a large network of hydrocarbon pipelines, owned by public sector organisations. The total operating length of oil and gas pipelines are in the range of around 35,000km. Some of these pipelines are in operation for more than 50 years. As demand pattern (and quantity) of petroleum product is changing across the country, some of these pipelines are likely to become redundant in full or in parts, these may no longer be profitable to operate in hydrocarbon domain (crude oil, products or natural gas). Some of these pipelines runs not very far from regions that have high potential for solar and wind energy generation for example Kutch region of Gujarat where some of the major industrial and many entities are either already operating very large solar power plants or in the process of setting up solar energy parks. As has been the nature of solar energy generation, during certain part of a day (11 am to 3 pm) the generation picks to an extent which is beyond the capacity of transmission system to transmit. One of the options to utilise excess power is to convert this to green hydrogen, and which can further be synthesized to Green Ammonia (HaberBosch process). Ammonia produced at these locations can be transferred to fertilizer plant for Urea production or to the ports to be used as shipping fuel. This paper presents a comprehensive assessment of a fictitious natural gas pipeline (for reference) 550 km long, 24-inch (609.6 mm OD), API 5L X65 carbon steel pipeline operating at an original MAOP of 72 bars: To determine the technicalities involved in conversion/ repurposing for Green Ammonia Transportation. To examine the feasibility of conversion to Gren Ammonia, the aforesaid fictitious pipeline would be evaluated on the following four counts (i) thermophysical and chemical property comparison of natural gas, crude oil, and liquid ammonia; (ii) pipeline integrity and material compatibility, encompassing stress corrosion cracking (SCC), hydrogen embrittlement, and trace moisture effects specific to the Indian operating environment including monsoon-related soil stresses; (iii) hydraulic analysis using the Darcy-Weisbach framework and Colebrook-White friction factor comparing pressure drop, Reynolds number, and pumping energy for gas versus liquid ammonia at 1.5 Mtpa throughput; and (iv) techno-economic comparison of repurposing (estimated Rs. 2.8 Cr/km*) versus new-build (Rs. 6.0 Cr/km*). The fictional (but realistic) pipeline is presumed to be operating in Bhuj-Vadodara Green Ammonia Corridor (BVGAC) — Pipeline spans over 550 km route from a green hydrogen hub at Bhuj, Kutch, to the Vadodara",
   "authors": [

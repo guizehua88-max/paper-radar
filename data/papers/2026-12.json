@@ -814,6 +814,42 @@
   "zh_obj": "电化学氮还原；涉及Fe/铁体系",
   "zh_title": "光阳极辅助锂介导的氮还原用于低电压氨合成"
  },
+ "10.1002/jegt.70074": {
+  "abstract": "ABSTRACT Decarbonising energy‐intensive sectors necessitates carbon‐free fuels and combustors capable of accommodating wide variations in fuel properties and reactivity. Depending on the application, promising chemical energy vectors include hydrogen and ammonia. Although hydrogen offers high reactivity and near‐zero carbon emissions at the point of use, it introduces challenges regarding flashback propensity, lean thermoacoustic susceptibility and storage/transport logistics. Conversely, ammonia is carbon‐free, liquid‐storable and easily transported, yet is characterised by slow reaction kinetics, low extinction limits and elevated emissions due to fuel‐bound nitrogen. Partial cracking of to / upstream of the combustor can combine the advantages of both: the added enhances ignition, flame stabilisation and lift‐off resistance, wherein the cracking ratio serves as a tunable parameter to balance reactivity, stability and safety alongside injector design and swirl/staging strategies. This work delineates how the cracking ratio modifies the stability envelope, encompassing flashback/blowout limits and susceptibility to limit cycles and mode switching, by linking heat‐release dynamics to acoustic coupling in a model combustor fuelled by / blends.",
+  "authors": [
+   "Jihwan Ahn",
+   "Andreas Fiolitakis",
+   "Fabian Hampp"
+  ],
+  "brief_by": "glm-4.7-flash",
+  "brief_from": "abstract",
+  "brief_v": 4,
+  "cross": false,
+  "date": "2026-12-11",
+  "doi": "10.1002/jegt.70074",
+  "first_seen": "2026-12-12T04:13:26Z",
+  "id": "10.1002/jegt.70074",
+  "kind": "journal",
+  "origin": "日常",
+  "score": 9,
+  "source": "Journal of Engineering for Gas Turbines and Power",
+  "tier": "background",
+  "title": "Influence of Ammonia Cracking Ratio on Thermoacoustic Instabilities in a Swirl‐Stabilised Combustor",
+  "top": false,
+  "topics": [
+   "nh3"
+  ],
+  "url": "https://doi.org/10.1002/jegt.70074",
+  "via": "Crossref",
+  "watch": [],
+  "why": [
+   "Ammonia Cracking"
+  ],
+  "zh_brief": "氨部分裂解可结合两者的优势，裂解比作为可调参数，用于平衡反应性、稳定性和安全性。本研究通过将放热动力学与模型燃烧器中的声耦合联系起来，阐明了裂解比如何通过改变稳定性包络线（回火/熄火极限以及对极限循环和模式切换的敏感性）来影响燃烧器性能。",
+  "zh_method": "未交代供热方式",
+  "zh_obj": "氨分解制氢",
+  "zh_title": "氨裂解比对旋流稳定燃烧器热声不稳定性影响的研究"
+ },
  "10.1002/smll.77000": {
   "abstract": "2D Mo- and W-based MXenes and MBenes are promising noble-metal-free catalysts for nitrate-to-ammonia conversion, yet their synthesis is hindered by conventional Lewis acidic molten salt etching. Such melts have weak oxidizing power to only remove interlayer A atoms and fail to oxidize high-redox-potential Mo/W metal sublattices, yielding substituted MAX phases or metal carbides/borides rather than surface-terminated 2D nanosheets. Here, we establish a universal thermodynamic rule that M-sublattice oxidation is mandatory for the topological transformation of MAX/MAB precursors into MXenes/MBenes, and develop a vapor-phase nonmetal halide etching strategy to overcome this long-standing bottleneck. High-potential gaseous etchants including CCl4, sulfur chlorides and selenium chlorides supply sufficient redox strength to eliminate A-layer atoms and tune Mo/W valence states, producing a library of Mo-based 2D materials with precisely controlled -Cl, -S and -Se terminations that can be exfoliated into stable few-layer colloidal sheets. XPS verifies electron-deficient Mo active sites formed after gas etching. With modulated Mo electronic structures and sulfur functionalization, Fe-alloyed MBenes deliver remarkable activity and cycling stability for electron-beam-driven nitrate reduction. This redox-potential-directed vapor etching provides a predictive route toward inaccessible Mo/W layered materials and expands the compositional space of 2D transition-metal carbides and borides for catalysis and energy applications.",
   "authors": [
@@ -1353,6 +1389,55 @@
   "zh_method": "未交代供热方式",
   "zh_obj": "氨相关分离/检测/资源系统（非制氨反应证据）",
   "zh_title": "海藻酸调节的多糖气凝胶纤维具有可调孔隙率和吸湿性用于可穿戴比色氨传感"
+ },
+ "10.1016/j.cattod.2026.116098": {
+  "ab_check_v": 2,
+  "ab_result": "partial",
+  "ab_source_checked_at": {
+   "Europe PMC": "2026-12-12",
+   "OpenAlex": "2026-12-12"
+  },
+  "ab_sources_checked": [
+   "Europe PMC",
+   "OpenAlex"
+  ],
+  "ab_try": "2026-12-12",
+  "abstract": "",
+  "authors": [
+   "Huichan Hwang",
+   "Thossaporn Wijakmatee",
+   "Teruoki Tago",
+   "Yuichi Manaka",
+   "Tetsuya Nanba",
+   "Hideyuki Matsumoto"
+  ],
+  "brief_by": "glm-4.7-flash",
+  "brief_from": "title",
+  "brief_v": 4,
+  "cross": false,
+  "date": "2026-12",
+  "doi": "10.1016/j.cattod.2026.116098",
+  "first_seen": "2026-12-12T04:13:26Z",
+  "id": "10.1016/j.cattod.2026.116098",
+  "kind": "journal",
+  "origin": "日常",
+  "score": 28,
+  "source": "Catalysis Today",
+  "tier": "direct",
+  "title": "Dynamic analysis of NH3 synthesis from exhaust NO gas via multi-stepwise reductant feeding",
+  "top": false,
+  "topics": [
+   "nh3"
+  ],
+  "url": "https://doi.org/10.1016/j.cattod.2026.116098",
+  "via": "Crossref",
+  "watch": [],
+  "why": [
+   "NH3 synthesis"
+  ],
+  "zh_method": "未交代供热方式",
+  "zh_obj": "过程待核实",
+  "zh_title": "通过多级还原剂进料从尾气 NO 制备 NH3 的动态分析"
  },
  "10.1016/j.cclet.2026.113743": {
   "ab_check_v": 2,
@@ -2058,6 +2143,43 @@
   "zh_obj": "通用催化方法",
   "zh_title": "二维卟啉-轮子金属有机框架上氮转化为氨的电催化机理与位点特异性设计原则"
  },
+ "10.1016/j.ijhydene.2026.159114": {
+  "abstract": "",
+  "authors": [
+   "Hafiz A. Ahmed",
+   "Sun Hyung Kim",
+   "Junemin Bae",
+   "Kyungho Lee",
+   "Hyung Chul Yoon"
+  ],
+  "brief_by": "glm-4.7-flash",
+  "brief_from": "title",
+  "brief_v": 4,
+  "cross": false,
+  "date": "2026-12-11",
+  "doi": "10.1016/j.ijhydene.2026.159114",
+  "first_seen": "2026-12-12T04:13:26Z",
+  "id": "10.1016/j.ijhydene.2026.159114",
+  "kind": "journal",
+  "origin": "日常",
+  "score": 28,
+  "source": "International Journal of Hydrogen Energy",
+  "tier": "direct",
+  "title": "Scale-Up and Bench-Scale Evaluation of Ba–Ru/MgO Catalysts for Ammonia Synthesis Under Mild Conditions",
+  "top": false,
+  "topics": [
+   "nh3"
+  ],
+  "url": "https://doi.org/10.1016/j.ijhydene.2026.159114",
+  "via": "Crossref",
+  "watch": [],
+  "why": [
+   "Ammonia Synthesis"
+  ],
+  "zh_method": "未交代供热方式",
+  "zh_obj": "制氨路线未明确；涉及Ru/钌体系",
+  "zh_title": "Ba–Ru/MgO 催化剂在温和条件下合成氨的放大与台架评估"
+ },
  "10.1016/j.jcis.2026.142182": {
   "ab_check_v": 2,
   "ab_result": "retry",
@@ -2112,6 +2234,55 @@
   "zh_method": "未交代供热方式",
   "zh_obj": "氨分解制氢；涉及Ru/钌体系",
   "zh_title": "镓掺杂通过铑-二氧化铈界面处的动态电子转移实现氨分解"
+ },
+ "10.1016/j.jcis.2026.142196": {
+  "ab_check_v": 2,
+  "ab_result": "partial",
+  "ab_source_checked_at": {
+   "Europe PMC": "2026-12-12",
+   "OpenAlex": "2026-12-12"
+  },
+  "ab_sources_checked": [
+   "Europe PMC",
+   "OpenAlex"
+  ],
+  "ab_try": "2026-12-12",
+  "abstract": "",
+  "authors": [
+   "Jie Li",
+   "Dejun Wang",
+   "Chengjingmeng Zhang",
+   "Fei Li",
+   "Shanna An",
+   "Jian Tian"
+  ],
+  "brief_by": "glm-4.7-flash",
+  "brief_from": "title",
+  "brief_v": 4,
+  "cross": false,
+  "date": "2026-12",
+  "doi": "10.1016/j.jcis.2026.142196",
+  "first_seen": "2026-12-12T04:13:26Z",
+  "id": "10.1016/j.jcis.2026.142196",
+  "kind": "journal",
+  "origin": "日常",
+  "score": 9,
+  "source": "Journal of Colloid and Interface Science",
+  "tier": "background",
+  "title": "Synergistic trimetallic CuCoNi- layered double hydroxide nanocages derived from ZIF-67 for enhanced electrocatalytic nitrate reduction to ammonia via d-band center engineering",
+  "top": false,
+  "topics": [
+   "nh3"
+  ],
+  "url": "https://doi.org/10.1016/j.jcis.2026.142196",
+  "via": "Crossref",
+  "watch": [],
+  "why": [
+   "nitrate reduction"
+  ],
+  "zh_method": "电化学驱动，不等于床层焦耳热",
+  "zh_obj": "电化学硝酸盐还原",
+  "zh_title": "源自ZIF-67的协同三金属CuCoNi层状双氢氧化物纳米笼用于通过d带中心工程增强电催化硝酸盐还原为氨"
  },
  "10.1016/j.jelechem.2026.120859": {
   "ab_check_v": 2,
@@ -2809,6 +2980,46 @@
   "zh_method": "焦耳热用于制备",
   "zh_obj": "材料制备/结构调控；涉及Fe/铁体系、碳材料",
   "zh_title": "过渡金属 d 轨道耦合驱动闪蒸焦耳热再生废石墨过程中的缺陷重构"
+ },
+ "10.1021/acsanm.6c04983": {
+  "abstract": "Abstract Electrocatalytic nitrate reduction (NO3RR) to ammonia (NH3) represents a promising technique due to low energy consumption, sustainable and zero carbon emission advantages. However, the scalable application for NO3RR is limited by poor structural stability and undesired catalytic activity especial at industrial density conditions. Herein, we design a cobalt-aluminum layered double oxide/copper(I) oxide (CoAl-LDO/Cu2O) heterostructure integrating Cu2O nanocrystal within amorphous CoAl-LDO domains via topotactic dehydration for NO3RR. This architecture integrates complementary catalytic functions, with Cu2O favoring the adsorption and conversion of nitrogen-containing intermediates and CoAl-LDO providing a favorable environment for water activation and active hydrogen (*H) generation. Meanwhile, Al incorporation regulates the local electronic structure and promotes a hierarchical nanosheet morphology with enhanced active-site accessibility. As such, the optimized catalyst achieves a remarkable NH3 yield of 1.98 mmol h−1 cm−2 with 96.6% Faradaic efficiency at −0.3 V vs reversible hydrogen electrode (RHE), and maintains exceptional stability over 120 h. Notably, post-reaction characterization reveals partial Al loss accompanied by surface roughening after 120 h of electrolysis, indicating structural and compositional evolution during prolonged operation. This work establishes a paradigm for designing durable, high-performance multicomponent electrocatalysts and deepens mechanistic understanding of the interplay between structure and catalytic function.",
+  "authors": [
+   "Qiuhan Cao",
+   "Lei Li",
+   "Xiaoyi Dong",
+   "Yanrong Ren",
+   "Kewei Yu",
+   "Guanxi Wang",
+   "Xiaohui Guo"
+  ],
+  "brief_by": "glm-4.7-flash",
+  "brief_from": "abstract",
+  "brief_v": 4,
+  "cross": false,
+  "date": "2026-12-11",
+  "doi": "10.1021/acsanm.6c04983",
+  "first_seen": "2026-12-12T04:13:26Z",
+  "id": "10.1021/acsanm.6c04983",
+  "kind": "journal",
+  "origin": "日常",
+  "score": 9,
+  "source": "ACS Applied Nano Materials",
+  "tier": "background",
+  "title": "Cobalt−Aluminum Layered Double Oxide/Copper(I) Oxide Nanocrystals to Boost Hydrogenation Kinetics towards Efficient Electrocatalytic Nitrate Reduction to Ammonia",
+  "top": false,
+  "topics": [
+   "nh3"
+  ],
+  "url": "https://doi.org/10.1021/acsanm.6c04983",
+  "via": "Crossref",
+  "watch": [],
+  "why": [
+   "Nitrate Reduction"
+  ],
+  "zh_brief": "研究设计了一种钴-铝层状双氧化物/氧化亚铜异质结构，通过顶位脱水法将Cu2O纳米晶引入无定形CoAl-LDO域中。该结构利用Cu2O促进含氮中间体的吸附转化，CoAl-LDO促进水活化和活性氢生成，优化催化剂在-0.3 V vs RHE下实现了1.98 mmol h−1 cm−2的氨产率和96.6%的法拉第效率，并保持120小时稳定性。",
+  "zh_method": "电化学驱动，不等于床层焦耳热",
+  "zh_obj": "电化学硝酸盐还原",
+  "zh_title": "钴-铝层状双氧化物/氧化亚铜纳米晶用于提升电催化硝酸盐还原为氨的加氢动力学"
  },
  "10.1021/acscatal.6c04920": {
   "abstract": "Abstract Generative AI has revolutionized catalytic materials discovery, yet existing paradigms remain constrained by single-adsorbate screening, which overlooks the multi-intermediate synergy dictated by complex reaction networks. Conventional generative workflows (105−106 candidates) severely undersample the chemical space, making cross-screening across multiple competing pathways impossible. Here, we report Network-Gen screening, a reaction-network-level generative discovery framework, using a pre-train and fine-tune strategy to target distinct intermediates. For ammonia synthesis, we explored a massive space of 60 million configurations, ∼15 million candidates for each of N*, NH*, NNH*, and HNNH* key intermediates. Through dimensionality reduction, clustering, and high-throughput evaluation via universal machine learning force fields, we efficiently filtered this pool down to 279 potential catalysts, recovering most empirically known catalysts while uncovering previously unexplored multi-metallic spaces. DFT calculations validate that Fe−Ru−Ti emerges as a premier dissociative-pathway catalyst with a balanced barrier profile, whereas Al−Pd−Zr favors the associative pathway with favorable hydrogenation kinetics. This work delivers a targeted candidate library for NH3 synthesis and shifts the generative discovery paradigm from single-property optimization to network-level compatibility.",
@@ -4163,6 +4374,40 @@
   "zh_obj": "生物固氮（非气相热催化）",
   "zh_title": "在氮肥减少的情况下维持豆类产量不需要等量的生物固氮增益"
  },
+ "10.25394/pgs.35233693": {
+  "abstract": "The use of Density Functional Theory to determine the thermodynamic stability of surfaces under catalytic reactions, the free energy pathways of select reactions, and the development of physics-informed linear regression relationships to expedite future studies of catalytic phenomena. The reduction and hydration of iron oxide surfaces during the atomic layer deposition of dimethylaluminum isopropoxide (DMAI), as well as the reaction energy of DMAI on thermodynamically stable surfaces, was studied. Non-Oxidative Coupling of Methane (NOCM) on carbon catalyst models was also studied, and also included an analysis of thermodynamically stable surfaces. NOCM research also included reaction free energy pathways and microkinetic modeling. Finally, data generated during NOCM research allowed for the development of linear scaling and Bronsted-Evans-Polanyi relationships to demonstrate the utility of these relationships in expediting future catalyst studies.",
+  "authors": [
+   "Luke Nunzio Pretzie"
+  ],
+  "brief_by": "glm-4.7-flash",
+  "brief_from": "abstract",
+  "brief_v": 4,
+  "cross": false,
+  "date": "2026-12-10",
+  "doi": "10.25394/pgs.35233693",
+  "first_seen": "2026-12-12T04:13:26Z",
+  "id": "10.25394/pgs.35233693",
+  "kind": "journal",
+  "origin": "日常",
+  "score": 18,
+  "source": "Purdue",
+  "tier": "transferable",
+  "title": "FIRST-PRINCIPLES INVESTIGATIONS OF SURFACE THERMODYNAMICS, MICROKINETIC MODELING, AND SCALING RELATIONSHIPS IN METAL OXIDE ATOMIC LAYER DEPOSITION AND CARBON-CATALYZED METHANE CONVERSION",
+  "top": false,
+  "topics": [
+   "ald"
+  ],
+  "url": "https://doi.org/10.25394/pgs.35233693",
+  "via": "OpenAlex",
+  "watch": [],
+  "why": [
+   "ATOMIC LAYER DEPOSIT"
+  ],
+  "zh_brief": "利用密度泛函理论确定催化反应下表面的热力学稳定性、反应的吉布斯自由能路径，以及开发物理信息线性回归关系以加速未来的催化现象研究。研究了二甲基铝异丙醇原子层沉积过程中铁氧化物表面的还原和水合，以及 DMAI 在热力学稳定表面上的反应能。还研究了碳催化剂模型上的非氧化耦合甲烷反应，包括反应吉布斯自由能路径和微观动力学建模。最后，NOCM 研究中产生的数据用于开发线性标度和 Bronsted-Evans-Polanyi 关系。",
+  "zh_method": "未交代供热方式",
+  "zh_obj": "材料制备/结构调控；涉及Fe/铁体系、原子层沉积",
+  "zh_title": "金属氧化物原子层沉积和碳催化甲烷转化中的表面热力学、微观动力学建模和标度关系的第一性原理研究"
+ },
  "10.26434/chemrxiv.15013423/v1": {
   "abstract": "The electrochemical nitrogen reduction reaction (NRR) offers a sustainable alternative to the Haber-Bosch process but faces challenges due to low Faradaic efficiency and the competing hydrogen evolution reaction (HER). While MXenes exhibit promising conductivity and tunability, their basal planes often exhibit suboptimal NRR performance with low Faradaic efficiencies. In this work, we employ density functional theory calculations to systematically investigate the selective substitution of Mo by 13 different non-noble transition metals (Sc, Y, Ti, Zr, Hf, V, Nb, Ta, Cr, W, Mn, Fe, and Cu) on the basal plane of Mo2C MXene to modify the electronic structure through three distinct nearest-neighbor environments. Our computational analysis reveals that the dopants significantly modify the local electronic structure, optimizing N2 adsorption and activation while suppressing the parasitic HER. Notably, Fe-doped Mo2C stands out among all dopants, since the NRR activity and selectivity are clearly improved compared to the non-doped Mo2C MXene. This work not only identifies Fe-doped Mo2C as a promising candidate for the electrochemical ammonia synthesis at ambient conditions but also establishes a general framework to tailor MXene surfaces by introducing dopants for improved catalytic performance and provides important insights for experimental implementation.",
   "authors": [
@@ -4598,6 +4843,44 @@
   "zh_obj": "制氨路线未明确；涉及Fe/铁体系",
   "zh_title": "控制沸石中铁的物种：制备路线与结构-功能关系的关键综述"
  },
+ "10.3390/molecules31244571": {
+  "abstract": "Targeting conflicts between coal consumption, carbon emission reduction and new energy demands, coal upcycling is a core direction for low-carbon utilization. It offers a promising route to shift coal from fossil fuel to functional material and mitigate the problems of the coal industry transition. Herein, a rapid flash Joule heating strategy to construct lasagna-like coal-derived architectures was reported. This ultrafast heating-cooling process inhibits alloy agglomeration and forms uniform hetero-core carbon-shell catalysts. By modulating the Fe/Ni ratio, an optimal balance between strong polysulfide adsorption and fast interfacial conversion kinetics is achieved. The optimized architecture achieves an ultra-low-capacity decay of 0.034% per cycle over 2000 cycles at 1 C. Moreover, the cell made from recycled FexNi1−x@C still retains decent cycling performance at 0.054% decay per cycle for 1000 cycles. This work provides an efficient, scalable pathway to convert coking coal into high-performance electrocatalytic carbon materials for sustainable energy storage.",
+  "authors": [
+   "Junhao Zhao",
+   "Shasha Gao",
+   "Yangkun Ning",
+   "Sujun Guan",
+   "Yiyang Liu"
+  ],
+  "brief_by": "glm-4.7-flash",
+  "brief_from": "abstract",
+  "brief_v": 4,
+  "cross": false,
+  "date": "2026-12-11",
+  "doi": "10.3390/molecules31244571",
+  "first_seen": "2026-12-12T04:13:26Z",
+  "id": "10.3390/molecules31244571",
+  "kind": "journal",
+  "origin": "日常",
+  "score": 18,
+  "source": "Molecules",
+  "tier": "transferable",
+  "title": "Sustainable Synthesis of Lasagna-like Architectures via Flash Joule Heating for Long-Life Lithium–Sulfur Batteries",
+  "top": false,
+  "topics": [
+   "joule"
+  ],
+  "url": "https://doi.org/10.3390/molecules31244571",
+  "via": "Crossref",
+  "watch": [],
+  "why": [
+   "Joule Heat"
+  ],
+  "zh_brief": "利用快速闪蒸焦耳热策略构建煤基拉帕尼状结构，该超快加热-冷却过程抑制合金团聚并形成均匀的异核碳壳催化剂。通过调节 Fe/Ni 比例，在强多硫化物吸附和快速界面转化动力学之间实现最佳平衡。优化后的结构在 1 C 下 2000 个循环中容量衰减为每循环 0.034%。此外，由回收的 FexNi1−x@C 制备的电池在 1000 个循环中仍保持每循环 0.054% 的衰减率。",
+  "zh_method": "焦耳热用于制备",
+  "zh_obj": "材料制备/结构调控；涉及Fe/铁体系、碳材料",
+  "zh_title": "利用闪蒸焦耳热可持续合成拉帕尼状结构用于长寿命锂硫电池"
+ },
  "10.3390/nitrogen7040145": {
   "abstract": "Nitrogen losses associated with denitrification can reduce nitrogen-use efficiency (NUE) and pose a significant challenge to sustainable rice production. Understanding the diversity and distribution of nitrogen-cycling bacteria is important for identifying microorganisms potentially involved in soil nitrogen transformations. However, information on these microbial communities in Philippine rice fields remains limited. This study characterized the bacterial community composition, particularly nitrifying and denitrifying taxa, in rice fields in Guimba, Nueva Ecija (GNE), and Mangatarem (MP) and Sual (SP), Pangasinan, Philippines. Three replicate soil samples were collected from each site and analyzed separately for selected soil physicochemical properties. For 16S rRNA gene amplicon sequencing, the three replicate samples from each site were pooled and homogenized to produce one composite sample per site. The bacterial community profiles revealed differences in taxonomic composition among the three sites. The GNE site exhibited higher relative abundances of Proteobacteria (22%) and Nitrospirae (5%) than the two Pangasinan sites. In contrast, Acidobacteria was the dominant phylum in MP and SP, accounting for 51% and 33% of the respective bacterial communities. Nitrospirae represented approximately 1% of the bacterial community in both Pangasinan sites. These site-level patterns coincided with differences in soil physicochemical properties, particularly soil pH, with Nitrospirae showing a higher relative abundance in near-neutral soils and Acidobacteria being relatively more abundant in slightly acidic soils. Bradyrhizobium, a genus containing species with denitrification capabilities, was detected at all sites and exhibited the highest relative abundance in MP (0.4%), suggesting the presence of taxa potentially involved in denitrification. Additionally, culture-dependent isolation and preliminary screening yielded candidate bacterial isolates for further investigation of their nitrogen-cycling capabilities. These findings provide preliminary insights into the distribution of bacterial taxa potentially involved in soil nitrogen transformations and identify candidate microorganisms for subsequent functional characterization.",
   "authors": [
@@ -4855,5 +5138,41 @@
   "zh_method": "未交代供热方式",
   "zh_obj": "制氨路线未明确",
   "zh_title": "Aliovalent Kröger-Vink Ba2+ 调节去毒亚纳米 Fe2Co1/LaN 催化剂用于温和条件氨合成 (v3.0 Spin-DFT 验证数据集 & 预印本)"
+ },
+ "10.5281/zenodo.25016087": {
+  "abstract": "The .csv file contains the outlet molar flowrates vs. time of all experimental points measured with all reactor configurations as presented in our PrePrint: https://doi.org/10.26434/chemrxiv.15013701/v1.",
+  "authors": [
+   "Theresa Kunz",
+   "Thomas Cholewa",
+   "Robert Güttel"
+  ],
+  "brief_by": "glm-4.7-flash",
+  "brief_from": "abstract",
+  "brief_v": 4,
+  "cross": false,
+  "date": "2026-12-09",
+  "doi": "10.5281/zenodo.25016087",
+  "first_seen": "2026-12-12T04:13:26Z",
+  "id": "10.5281/zenodo.25016087",
+  "kind": "journal",
+  "origin": "日常",
+  "score": 28,
+  "source": "Zenodo (CERN European Organization for Nuclear Research)",
+  "tier": "direct",
+  "title": "Data for \"Sorption-Enhanced Ammonia Synthesis using a Zeolite-Based Adsorbent: Experimental Proof-of-Concept and Influence of Catalyst-Sorbent Arrangement\"",
+  "top": false,
+  "topics": [
+   "nh3"
+  ],
+  "url": "https://doi.org/10.5281/zenodo.25016087",
+  "via": "OpenAlex",
+  "watch": [],
+  "why": [
+   "Ammonia Synthesis"
+  ],
+  "zh_brief": "该 .csv 文件包含在所有反应器配置下测量的所有实验点的出口摩尔流量随时间变化的数据，数据来源于预印本论文。",
+  "zh_method": "未交代供热方式",
+  "zh_obj": "制氨路线未明确",
+  "zh_title": "基于沸石吸附剂的吸附增强合成氨数据：实验概念验证及催化剂-吸附剂排列的影响"
  }
 }
