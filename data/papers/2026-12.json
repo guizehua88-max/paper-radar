@@ -1748,14 +1748,14 @@
   "ab_source_checked_at": {
    "Crossref": "2026-12-10",
    "Europe PMC": "2026-12-10",
-   "OpenAlex": "2026-12-11"
+   "OpenAlex": "2026-12-12"
   },
   "ab_sources_checked": [
    "Crossref",
    "Europe PMC",
    "OpenAlex"
   ],
-  "ab_try": "2026-12-11",
+  "ab_try": "2026-12-12",
   "abstract": "",
   "authors": [
    "Daniela De Cata",
@@ -1800,14 +1800,14 @@
   "ab_source_checked_at": {
    "Crossref": "2026-12-05",
    "Europe PMC": "2026-12-07",
-   "OpenAlex": "2026-12-11"
+   "OpenAlex": "2026-12-12"
   },
   "ab_sources_checked": [
    "Crossref",
    "Europe PMC",
    "OpenAlex"
   ],
-  "ab_try": "2026-12-11",
+  "ab_try": "2026-12-12",
   "abstract": "",
   "authors": [
    "Meghana Idamakanti",
@@ -2741,14 +2741,14 @@
   "ab_source_checked_at": {
    "Crossref": "2026-12-08",
    "Europe PMC": "2026-12-08",
-   "OpenAlex": "2026-12-11"
+   "OpenAlex": "2026-12-12"
   },
   "ab_sources_checked": [
    "Crossref",
    "Europe PMC",
    "OpenAlex"
   ],
-  "ab_try": "2026-12-11",
+  "ab_try": "2026-12-12",
   "abstract": "",
   "authors": [
    "Wenzheng Yang",
@@ -2791,7 +2791,7 @@
   "ab_source_checked_at": {
    "Crossref": "2026-12-03",
    "Europe PMC": "2026-12-10",
-   "OpenAlex": "2026-12-11",
+   "OpenAlex": "2026-12-12",
    "Semantic Scholar": "2026-12-03"
   },
   "ab_sources_checked": [
@@ -2800,7 +2800,7 @@
    "OpenAlex",
    "Semantic Scholar"
   ],
-  "ab_try": "2026-12-11",
+  "ab_try": "2026-12-12",
   "abstract": "",
   "authors": [
    "Hyun A Cho",
@@ -4136,10 +4136,10 @@
  },
  "10.1080/08957959.2026.2766531": {
   "ab_check_v": 2,
-  "ab_result": "retry",
+  "ab_result": "found",
   "ab_source_checked_at": {
    "Crossref": "2026-12-11",
-   "OpenAlex": "2026-12-11",
+   "OpenAlex": "2026-12-12",
    "Semantic Scholar": "2026-12-11"
   },
   "ab_sources_checked": [
@@ -4147,16 +4147,17 @@
    "OpenAlex",
    "Semantic Scholar"
   ],
-  "ab_try": "2026-12-11",
-  "abstract": "",
+  "ab_try": "2026-12-12",
+  "abstract": "Here we report on an advancement of the shock synthesis method by using LiCl and NaBr as impedance media in conjunction with a post-treatment process using anhydrous organic solvents. The synthesis of rocksalt-type aluminium nitride (rs-AlN) using a flyer-plate apparatus was used to show the general feasibilty for this new approach. Results of this new route were compared to an experiment using copper as impedance media. For all materials in their granular state, the equation of state were derived, to calculate the pressure-temperature conditions for shock experiments. The recovery rate of the target phase (rs-AlN) and contaminations due to post-shock treatment were investigated. The highest yield was observed using copper powder, whereas for LiCl and NaBr significantly lower contents were found. However, the dissolution of LiCl and NaBr in a water-free atmosphere using ethanol and methanol, respectively, led to a minimum reaction of the w-AlN and minor secondary products.",
+  "abstract_source": "OpenAlex",
   "authors": [
    "K. Keller",
    "T. Schlothauer",
    "L. Martin",
    "G. Heide"
   ],
-  "brief_by": "glm-4-flash-250414",
-  "brief_from": "title",
+  "brief_by": "glm-4.7-flash",
+  "brief_from": "abstract",
   "brief_v": 4,
   "cross": false,
   "date": "2026-12-10",
@@ -4179,6 +4180,7 @@
   "why": [
    "Shock synthesis"
   ],
+  "zh_brief": "研究利用LiCl和NaBr作为阻抗介质，结合无水有机溶剂后处理，在飞片装置中冲击合成了岩盐型氮化铝。通过对比铜粉阻抗介质，发现LiCl和NaBr的产物纯度较低，但利用乙醇和甲醇在无水环境下溶解卤化物，能有效减少w-AlN的反应和副产物生成。",
   "zh_method": "未交代供热方式",
   "zh_obj": "材料制备/结构调控",
   "zh_title": "使用卤化物阻抗介质结合无水后处理进行冲击合成对水分敏感材料"
