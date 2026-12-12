@@ -489,6 +489,47 @@
   "zh_method": "电化学驱动，不等于床层焦耳热",
   "zh_obj": "电化学氮还原"
  },
+ "10.1002/anie.2190580": {
+  "abstract": "Cathodic reconstruction of CuBi 2 O 4 , selected with *NO binding as a descriptor, yields an amorphous BiCu catalyst proposed to contain Bi-rich surface sites modulated by subsurface Cu. It reaches 97.22% ± 0.2% Faradaic efficiency for nitrate-to-hydroxylamine electrosynthesis at an NH 2 OH partial current density of 106.24 ± 5.7 mA cm − 2 , and the recovered NH 2 OH is used to synthesize oximes. ABSTRACT Electrochemical nitrate reduction is a green alternative route to hydroxylamine (NH 2 OH), a key precursor to oximes. However, its electrosynthesis faces an activity–selectivity trade-off: fast hydrogenation of nitrate-derived intermediates is needed for high rates, but over-hydrogenation reduces NH 2 OH to NH 3 . DFT calculations on eight monometallic surfaces identify *NO binding as a common descriptor for *NO→*NHO hydrogenation (governing activity) and NH 2 OH desorption (governing selectivity), coupling the two through scaling relations. Guided by these relations, we selected CuBi 2 O 4 as a precursor that reconstructs under acidic nitrate reduction into a BiCu catalyst with a Bi-rich surface and Cu-enriched subsurface. An idealized BiCu model deviates favorably from these relations, facilitating *NO hydrogenation without strengthening *NH 2 OH binding and thus favoring NH 2 OH release over further reduction. The reconstructed catalyst achieves 97.22% ± 0.2% NH 2 OH Faradaic efficiency at a partial current density of 106.24 ± 5.7 mA cm − 2 and retains 93.47% ± 1.7% efficiency at 170.16 ± 3.1 mA cm − 2 . In a flow cell, it maintains >80% efficiency for 240 h at 400 mA cm − 2 , and NH 2 OH is isolated as NH 2 OH·HCl for oxime synthesis. These results highlight cathodic reconstruction as a route to subsurface-modified surfaces that relax monometallic scaling constraints.",
+  "authors": [
+   "Sijia Liu",
+   "Congcong Cui",
+   "Mingxin Guo",
+   "Tobias Heil",
+   "Yucheng Huang",
+   "Lei Dai",
+   "Jian Zhang",
+   "Qing Qin"
+  ],
+  "brief_by": "glm-4.7-flash",
+  "brief_from": "abstract",
+  "brief_v": 4,
+  "cross": false,
+  "date": "2026-12-11",
+  "doi": "10.1002/anie.2190580",
+  "first_seen": "2026-12-12T12:18:23Z",
+  "id": "10.1002/anie.2190580",
+  "kind": "journal",
+  "origin": "日常",
+  "score": 10,
+  "source": "Angewandte Chemie",
+  "tier": "background",
+  "title": "Overcoming the Activity–Selectivity Trade‐Off Enables Highly Efficient Nitrate‐to‐Hydroxylamine Electrosynthesis for Oxime Production",
+  "top": true,
+  "topics": [
+   "nh3"
+  ],
+  "url": "https://doi.org/10.1002/anie.2190580",
+  "via": "RSS·Angewandte Chemie",
+  "watch": [],
+  "why": [
+   "nitrate reduction"
+  ],
+  "zh_brief": "通过阴极重构获得富含铋表面的BiCu催化剂，在106.24 mA cm−2下实现97.22%的硝酸盐到羟胺法拉第效率。该催化剂在170.16 mA cm−2下保持93.47%效率，并在流动电池中连续运行240小时。",
+  "zh_method": "电化学驱动，不等于床层焦耳热",
+  "zh_obj": "电化学硝酸盐还原",
+  "zh_title": "克服活性-选择性权衡实现硝酸盐到羟胺高效电合成以制备肟"
+ },
  "10.1002/anie.2214042": {
   "abstract": "A dual-active-site sub-nanofluidic photochemical membrane enables ambient solar urea synthesis from N 2 , CO 2 and H 2 O. Mo and Ni sites separately activate gases; confined nanochannels boost C-N coupling, delivering a high urea production rate of 43.0 µmol g cat −1 h −1 . ABSTRACT Solar-driven synthesis of urea from N 2 , CO 2 , and H 2 O offers a sustainable route for parallel carbon-nitrogen fixation, yet is severely hindered by poor co-adsorption/activation of inert N 2 and CO 2 , sluggish interfacial C-N coupling, and inefficient mass transport in conventional systems. Herein, we rationally design a dual-active-site sub-nanofluidic photochemical membrane that integrates selective molecular activation, confined interfacial coupling, and directional gas-liquid mass transport. The hierarchical membrane consists of ZnIn 2 S 4 nanosheets, MoS 2 quantum-monolayers, and NiAl-LDH nanosheets, generating ordered sub-nanochannels with spatially separated Mo and Ni catalytic domains for N 2 and CO 2 activation, respectively. This membrane establishes a confined gas-liquid-solid microenvironment that synchronously boosts local reactant availability, prolongs residence time, and drives selective C-N coupling while suppressing competing pathways. Under illumination, the membrane achieves a urea production rate of 2581 µg g cat −1 h −1 together with outstanding stability. Combined mechanistic and theoretical investigations reveal that sub-nanofluidic confinement not only accelerates N 2 and CO 2 transport but also regulates intermediate evolution by stabilizing *NNH and *CO species and directing their coupling through *NCO and *CONH 2 pathways. Together, this work establishes a site-selective photochemical membrane paradigm for orchestrating parallel carbon–nitrogen conversion and opens a new avenue for designing confined reaction environments for artificial photosynthesis.",
   "authors": [
@@ -2795,6 +2836,43 @@
   "zh_method": "未交代供热方式",
   "zh_obj": "材料制备/结构调控；涉及原子层沉积",
   "zh_title": "通过 Al₂O₃ 原子层沉积调节 PEMFC 催化层界面润湿性以增强水管理"
+ },
+ "10.1021/acs.accounts.6c00754": {
+  "abstract": "Polyolefins are the largest-volume synthetic polymers, combining low cost and melt processability with high carbon content, yet most of their applications are devoted to single-use products. Converting polyolefins into carbon materials offers a value-added alternative for this feedstock, but during direct pyrolysis their aliphatic backbones undergo extensive chain scission and volatilization, resulting in negligible carbon yield. Sulfonation-induced cross-linking addresses this limitation by promoting dehydrogenation and driving network formation, converting polyolefins into thermally stable solids that can carbonize in high yield. As the sulfonation reaction of polyolefins occurs in the solid state and is governed by acid diffusion, the extent and spatial distribution of cross-linking can be controlled through reaction time, temperature, precursor composition, and sample dimensions, providing a unique handle for engineering carbon structures across length scales. This Account describes our group's efforts to transform this reaction-diffusion behavior into a systematic strategy for structural control in polyolefin-derived carbons, while unlocking their use in key sustainability applications. We first discuss the sulfonation-induced cross-linking chemistry of polyolefins, highlighting how both precursor design and reaction conditions govern acid transport in semicrystalline matrices. Building on these fundamentals, we describe structural control at the macroscale, where solid-state cross-linking preserves the geometry of manufactured products such as nonwoven fabrics, textiles, and foams. Extending to thicker geometries, we show that reaction-induced stress generates microcracks during sulfonation that open additional acid transport pathways in additively manufactured parts, while fiber-reinforced precursors reduce printed polymer-to-carbon shrinkage to a few percent. Notably, this approach also accommodates immiscible and contaminated mixed-waste feedstocks, representing a potential waste upcycling strategy. In block copolymer-based olefinic thermoplastic elastomers, we examine how sulfonation alters self-assembled morphology and how the competition between morphological reorganization and kinetic arrest determines mesopore size, degree of ordering, and surface areas. Furthermore, the capabilities established through polyolefin sulfonation can translate into distinct advantages across various applications. We highlight key sustainability-focused areas where these materials show promising performance, particularly including electrified chemical synthesis, in which conductive carbon architectures containing embedded nanoscale metal catalysts serve as Joule-heated reactors for ammonia decomposition. Finally, we outline the mechanistic and engineering advances that would complete the transformation of the world's most abundant waste plastics into a structurally engineered family of functional carbons, fully realizing the potential of this platform for sustainable materials manufacturing.",
+  "authors": [
+   "Anthony S. Griffin",
+   "Zhe Qiang"
+  ],
+  "brief_by": "glm-4.7-flash",
+  "brief_from": "abstract",
+  "brief_v": 4,
+  "cross": false,
+  "date": "2026-12-11",
+  "doi": "10.1021/acs.accounts.6c00754",
+  "first_seen": "2026-12-12T12:18:23Z",
+  "id": "10.1021/acs.accounts.6c00754",
+  "kind": "journal",
+  "origin": "日常",
+  "score": 19,
+  "source": "Accounts of Chemical Research",
+  "tier": "transferable",
+  "title": "Polyolefin-Derived Carbons: From Cross-Linking-Enabled Multiscale Structural Control to Sustainability Applications",
+  "top": true,
+  "topics": [
+   "nh3",
+   "joule"
+  ],
+  "url": "https://doi.org/10.1021/acs.accounts.6c00754",
+  "via": "OpenAlex",
+  "watch": [],
+  "why": [
+   "ammonia decomposition",
+   "Joule-heat"
+  ],
+  "zh_brief": "利用磺化诱导交联将聚烯烃转化为热稳定固体，实现高碳产率碳化。通过控制反应时间、温度和样品尺寸，实现了从宏观织物到增材制造厚件的碳材料结构调控。",
+  "zh_method": "反应阶段焦耳/电阻供热",
+  "zh_obj": "氨分解制氢；涉及碳材料",
+  "zh_title": "聚烯烃衍生碳：从交联介导的多尺度结构控制到可持续性应用"
  },
  "10.1021/acs.iecr.6c03921": {
   "abstract": "Abstract Electrocatalytic nitrate reduction process (NO3RR) offers a dual-benefit strategy for wastewater remediation and green ammonia synthesis. While Cu–Fe bimetallic catalysts have emerged as promising nonprecious metal alternatives for NO3RR, conventional synthesis methods relying on high-temperature pyrolysis often limit structural control. Herein, we developed a carbon-supported Cu–Fe bimetallic catalyst via the ion-exchange of Cu2+/Fe3+ with a nitrogen-containing cation-exchange resin in aqueous solution, followed by low-temperature thermal activation at 170 °C. The main compositions in the prepared bimetallic catalysts were analyzed to be Fe3O4, Fe2O3, and CuO. A synergistic effect was observed between Cu and Fe, which resulted in the promoted NO3RR performance. The optimized catalyst with the Cu/Fe molar ratio of 0.47:0.62 (Cu0.47Fe0.62Ox-NC-170) demonstrated exceptional NO3RR performance, achieving an outstanding NH3 yield rate of 4256.6 μg h–1 mgcat–1 and faradaic efficiency of 76.1% at −0.8 V vs reversible hydrogen electrode. It also displayed excellent cycling stability, with only a slight decrease in the NH3 yield rate (4156.9 μg h–1 mgcat–1) and faradaic efficiency (72.3%) after 12 cycles. Mechanistic studies revealed that the porous structure and abundant pyridine N in Cu0.47Fe0.62Ox-NC-170 facilitated nitrate mass transfer and intermediate adsorption/desorption dynamics, thereby accelerating electrochemical kinetics. Linear sweep voltammetry and electrochemical impedance spectroscopy measurements confirmed enhanced charge transfer ability, while in situ FTIR validated the stepwise reduction pathway: NO3– → *NO3 → *NO2 → *NO → *NOH → *NH2OH → *NH3 → NH4+.",

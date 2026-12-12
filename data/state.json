@@ -43,16 +43,6 @@
  "cloud_imported": "2026-10-28T22:01:44Z",
  "history": [
   {
-   "at": "2026-11-11T18:43:00Z",
-   "errors": {
-    "补摘要": "部分请求失败（其余正常）：Semantic Scholar"
-   },
-   "new": 10,
-   "push": [
-    "serverchan:ok"
-   ]
-  },
-  {
    "at": "2026-11-12T03:47:41Z",
    "errors": {
     "补摘要": "部分请求失败（其余正常）：Semantic Scholar"
@@ -613,11 +603,21 @@
    "push": [
     "serverchan:ok"
    ]
+  },
+  {
+   "at": "2026-12-12T12:18:23Z",
+   "errors": {
+    "补摘要": "部分请求失败（其余正常）：Semantic Scholar"
+   },
+   "new": 2,
+   "push": [
+    "serverchan:ok"
+   ]
   }
  ],
  "initialized": true,
  "last_daily_status": {
-  "at": "2026-12-12T04:13:26Z",
+  "at": "2026-12-12T12:18:23Z",
   "push": [
    "serverchan:ok"
   ],
@@ -626,13 +626,13 @@
     "calls": 20,
     "err": "",
     "fails": 0,
-    "n": 1306
+    "n": 1307
    },
    "OpenAlex": {
     "calls": 12,
     "err": "",
     "fails": 0,
-    "n": 32
+    "n": 39
    },
    "RSS · Advanced Energy Materials": {
     "calls": 1,
@@ -764,17 +764,17 @@
     "calls": 1,
     "err": "部分请求失败（其余正常）：Semantic Scholar",
     "fails": 0,
-    "n": 159
+    "n": 217
    }
   },
-  "中文简介": "新写 9 篇",
-  "新增相关": 9,
+  "中文简介": "新写 2 篇",
+  "新增相关": 2,
   "模式": "日常",
-  "补摘要": "159/512",
-  "达到推送标准": 5
+  "补摘要": "217/515",
+  "达到推送标准": 1
  },
- "last_push_at": "2026-12-12T04:13:26Z",
- "last_run": "2026-12-12T04:13:26Z",
+ "last_push_at": "2026-12-12T12:18:23Z",
+ "last_run": "2026-12-12T12:18:23Z",
  "rebackfill": {
   "done": [
    "2024-01",
