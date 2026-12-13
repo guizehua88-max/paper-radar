@@ -2500,6 +2500,56 @@
   "zh_obj": "材料制备/结构调控",
   "zh_title": "闪蒸焦耳热耦合水热升级处理抛光粉末废料中的 Al/Si 富余浸出残渣制备 NaA 分子筛用于高效重金属去除"
  },
+ "10.1016/j.mcat.2026.116556": {
+  "ab_check_v": 2,
+  "ab_result": "partial",
+  "ab_source_checked_at": {
+   "Europe PMC": "2026-12-13",
+   "OpenAlex": "2026-12-13"
+  },
+  "ab_sources_checked": [
+   "Europe PMC",
+   "OpenAlex"
+  ],
+  "ab_try": "2026-12-13",
+  "abstract": "",
+  "authors": [
+   "Kai-Lian Zhang",
+   "Li-Na Cai",
+   "Fu-Lin Wang",
+   "Jian-Hong Wu",
+   "Kang-Qiang Lu",
+   "Wei-Ya Huang",
+   "Kai Yang"
+  ],
+  "brief_by": "glm-4-flash-250414",
+  "brief_from": "title",
+  "brief_v": 4,
+  "cross": false,
+  "date": "2026-12-11",
+  "doi": "10.1016/j.mcat.2026.116556",
+  "first_seen": "2026-12-13T02:57:30Z",
+  "id": "10.1016/j.mcat.2026.116556",
+  "kind": "journal",
+  "origin": "日常",
+  "score": 9,
+  "source": "Molecular Catalysis",
+  "tier": "background",
+  "title": "Low-coordinated sulfur sites on In2S3 with indium vacancies for efficient photocatalytic N2 fixation",
+  "top": false,
+  "topics": [
+   "nh3"
+  ],
+  "url": "https://doi.org/10.1016/j.mcat.2026.116556",
+  "via": "Crossref",
+  "watch": [],
+  "why": [
+   "N2 fixation"
+  ],
+  "zh_method": "未交代供热方式",
+  "zh_obj": "过程待核实",
+  "zh_title": "In2S3 上的低配位硫位点与铟空位用于高效的 photocatalytic N2 固定"
+ },
  "10.1016/j.mtcomm.2026.116853": {
   "abstract": "The development of high-performance hard carbon anode materials is the key to improving sodium storage. Two typical biomasses of peanut shell and corn straw and commercial phenolic resin were used as precursors to prepare hard carbon materials at 1200 °C by Joule rapid heating technology. The effects of precursor types on the microstructure and sodium storage properties of hard carbon were systematically investigated. At the same time, the regulation of Joule heating temperature (1100-1400 °C) on the structure of hard carbon was investigated by using phenolic resin as model precursor. The materials were characterized by SEM, TEM, XRD, BET, Raman, FTIR and electrochemical tests. The results show that HC-PR has a moderate d002 (0.367 nm), a significantly lower specific surface area (23.3 m2/g) than HC-PS and HC-CS, and a reasonable defect density (ID/IG = 1.22). The reversible specific capacity is 305.2 mAh/g at a current density of 0.05 A/g, and the initial coulombic efficiency (ICE) is 77.8%. The overall performance is significantly better than that of HC-PS (ICE ≈ 73.6%) and HC-CS (ICE ≈ 67.4%). Although HC-PS has the largest d002 (0.398 nm), the high specific surface area (24.6 m2/g) leads to the irreversible consumption of some Na+ in the formation of SEI film. Due to the small d002 (0.379 nm) and the crystal impurity peak shown by XRD, HC-CS has the lowest platform capacity and slope capacity. With the increase of Joule heating temperature from 1100 °C to 1400 °C, d002 shrinks from 0.404 nm to 0.362 nm, and the specific surface area decreases significantly. In addition, the excessive shrinkage of d002 above 1300 °C leads to the decrease of reversible capacity and ICE. It is worth noting that although the d002 of HC-PR-1300 is smaller than that of HC-PR-1100, its specific surface area drops sharply to 21.0 m2/g and the defect density is more reasonable (ID/IG = 1.14). Therefore, the sodium storage performance is better than that of HC-PR-1100, indicating that d002 is not the bigger the better. 1200 °C is the key temperature to realize the synergistic optimization of interlayer spacing, specific surface area and defect density.",
   "authors": [
@@ -3396,6 +3446,47 @@
   "zh_method": "电化学驱动，不等于床层焦耳热",
   "zh_obj": "电化学硝酸盐还原；涉及Fe/铁体系",
   "zh_title": "用于可持续电化学硝酸盐-氨转化的 TM@B4CN3 单原子催化剂的描述符引导发现"
+ },
+ "10.1021/acssuschemeng.6c11119": {
+  "abstract": "Abstract CuCo2O4 nanoneedles were grown in situ on a tubular Ti membrane and used as the cathode for electrocatalytic nitrate reduction to ammonia. XPS, UPS, and DFT analyses collectively revealed electronic interactions between CuCo2O4 and the Ti, and high NO3− conversion and NH3 selectivity were achieved in the flow-through electrocatalytic membrane reactor. Various characterization methods, including in situ FTIR, online DEMS, electrochemical in situ EPR, and free-radical quenching tests, provide insights into the reaction pathway and suggest a role for reactive hydrogen in downstream steps. Compared with static working conditions, the membrane electrode in flow mode facilitates close contact between reactants and the catalytic membrane through enhanced mass transfer and convection, maximizing the utilization of catalytically active sites and enhancing catalytic performance. Computational fluid dynamics calculations further support process intensification by varying the reactor's structural parameters. This work highlights the effectiveness of flow-through membrane electrodes in promoting NO3− electroreduction to NH3, providing an efficient and reliable technical path of “waste to valuable chemicals”.",
+  "authors": [
+   "Xueqian Li",
+   "Yishu Zhang",
+   "Mengyang Si",
+   "Xuan Wu",
+   "Aijing Ma",
+   "Dan Liu",
+   "Bhekie B. Mamba",
+   "Jianzhou Gui"
+  ],
+  "brief_by": "glm-4-flash-250414",
+  "brief_from": "abstract",
+  "brief_v": 4,
+  "cross": false,
+  "date": "2026-12-14",
+  "doi": "10.1021/acssuschemeng.6c11119",
+  "first_seen": "2026-12-13T02:57:30Z",
+  "id": "10.1021/acssuschemeng.6c11119",
+  "kind": "journal",
+  "origin": "日常",
+  "score": 9,
+  "source": "ACS Sustainable Chemistry & Engineering",
+  "tier": "background",
+  "title": "Efficient Electrocatalytic Nitrate-to-Ammonia Conversion on a CuCo2O4/Ti Flow-through Electrode: Rational Catalyst Design and Membrane Reactor optimization",
+  "top": false,
+  "topics": [
+   "nh3"
+  ],
+  "url": "https://doi.org/10.1021/acssuschemeng.6c11119",
+  "via": "Crossref",
+  "watch": [],
+  "why": [
+   "Nitrate-to-Ammonia"
+  ],
+  "zh_brief": "CuCo2O4 纳米针原位生长在管状 Ti 膜上用作电催化硝酸盐还原为氨的阴极。XPS、UPS 和 DFT 分析共同揭示了 CuCo2O4 与 Ti 之间的电子相互作用，并在流场电催化膜反应器中实现了高 NO3− 转化和 NH3 选择性。各种表征方法，包括原位 FTIR、在线 DEMS、电化学原位 EPR 和自由基淬灭测试，提供了对反应路径的理解，并表明活性氢在下游步骤中起作用。与静态工作条件相比，流场中的膜电极通过增强传质和对流促进反应物与催化膜之间的紧密接触，最大限度地利用了催化活性位点并增强了催化性能。计算流体动力学计算进一步通过改变反应器的结构参数支持过程强化。这项工作突出了流场膜电极在促进 NO3− 电还原为 NH3 方面的有效性，提供了一种从“废物到有价值的化学品”的有效可靠技术路径。",
+  "zh_method": "电化学驱动，不等于床层焦耳热",
+  "zh_obj": "电化学硝酸盐还原",
+  "zh_title": "CuCo2O4/Ti 流场电极上高效的硝酸到氨的电催化转化：理性催化剂设计与膜反应器优化"
  },
  "10.1021/acssuschemeng.6c11181": {
   "abstract": "Electrochemical nitrate reduction to ammonia production (NO3RR) is hindered by the difficulty in synchronizing catalytic activity and product selectivity. Herein, a CuxO/CoO/Ag tandem heterogeneous structure with abundant active sites and optimized electron transfer across was developed to solve this problem. This as-prepared tandem heterogeneous achieves a pollutant removal efficiency as high as 94.3%. Further study confirms that this developed tandem structure effectively reduces interface charge transfer resistance, and its uniformly distributed surface potential allows all active sites to work synergistically. In situ characterization confirms that *NOH is a key intermediate, and the overall conversion of NO to NH3 mainly proceeds via the hydrogenation pathway involving *H. The catalyst maintains a stable structure and consistent activity even after prolonged long-term electrolytic operation. This research presents a feasible strategy for developing high-performance NO3RR electrocatalysts, which in turn advances the development of sustainable ammonia synthesis and nitrate-containing wastewater recycling technology.",
