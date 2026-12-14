@@ -1796,6 +1796,41 @@
   "zh_obj": "其他催化反应",
   "zh_title": "跨越间歇性鸿沟：集成热能存储用于连续电化学催化甲烷蒸汽重整"
  },
+ "10.1016/j.cej.2026.185305": {
+  "abstract": "",
+  "authors": [
+   "Huaji Pang",
+   "Xinhui Zhang",
+   "Wenxuan Zhang",
+   "Shenjie Qiu",
+   "Xiaoqiang An",
+   "Shiyu Miao",
+   "Huachun Lan"
+  ],
+  "cross": false,
+  "date": "2026-12",
+  "doi": "10.1016/j.cej.2026.185305",
+  "first_seen": "2026-12-14T02:29:19Z",
+  "id": "10.1016/j.cej.2026.185305",
+  "kind": "journal",
+  "origin": "日常",
+  "score": 9,
+  "source": "Chemical Engineering Journal",
+  "tier": "background",
+  "title": "Synergistic boron doping and Co2+ enrichment in Co3O4/TiO2 nanotube arrays for efficient nitrate-to-ammonia electrocatalysis",
+  "top": false,
+  "topics": [
+   "nh3"
+  ],
+  "url": "https://doi.org/10.1016/j.cej.2026.185305",
+  "via": "Crossref",
+  "watch": [],
+  "why": [
+   "nitrate-to-ammonia"
+  ],
+  "zh_method": "电化学驱动，不等于床层焦耳热",
+  "zh_obj": "电化学硝酸盐还原"
+ },
  "10.1016/j.ces.2026.125783": {
   "ab_check_v": 2,
   "ab_result": "partial",
@@ -2237,6 +2272,38 @@
   "zh_method": "未交代供热方式",
   "zh_obj": "制氨路线未明确；涉及Ru/钌体系",
   "zh_title": "Ba–Ru/MgO 催化剂在温和条件下合成氨的放大与台架评估"
+ },
+ "10.1016/j.ijhydene.2026.159195": {
+  "abstract": "",
+  "authors": [
+   "Haotian Qin",
+   "Hongli Liu",
+   "Xiang Ding",
+   "Siyuan Tang",
+   "Quanjiang Lv",
+   "Linlin Xu"
+  ],
+  "cross": false,
+  "date": "2026-12-11",
+  "doi": "10.1016/j.ijhydene.2026.159195",
+  "first_seen": "2026-12-14T02:29:19Z",
+  "id": "10.1016/j.ijhydene.2026.159195",
+  "kind": "journal",
+  "origin": "日常",
+  "score": 6,
+  "source": "International Journal of Hydrogen Energy",
+  "tier": "background",
+  "title": "Synergizing CuCo Nanoparticles and Two-Dimensional Molybdenum Carbide MXene for Boosting Ammonia Borane Hydrolysis",
+  "top": false,
+  "topics": [
+   "nh3"
+  ],
+  "url": "https://doi.org/10.1016/j.ijhydene.2026.159195",
+  "via": "Crossref",
+  "watch": [],
+  "why": [],
+  "zh_method": "未交代供热方式",
+  "zh_obj": "氨硼烷水解"
  },
  "10.1016/j.jcis.2026.142182": {
   "ab_check_v": 2,
@@ -4805,6 +4872,44 @@
   "zh_obj": "制氨路线未明确；涉及Fe/铁体系",
   "zh_title": "基于沸石吸附剂的吸附增强氨合成：实验概念验证及催化剂-吸附剂排列方式的影响"
  },
+ "10.26599/nr.2027.94909402": {
+  "abstract": "Abstract Photocatalytic nitrate reduction to ammonia (NO3RR) offers a sustainable approach for environmental remediation and nitrogen recycling, yet its practical application is hindered by the competitive hydrogen evolution reaction (HER) and low ammonia selectivity. Herein, Co single atoms were anchored on ZnIn2S4 (ZIS) via photodeposition to modulate the electronic structure of ZIS and activate NO3-. The resultant sulfur bridge introduced a reverse hydrogen spillover enables directional *H transfer from In-S sites to Co centers, promoting sequential hydrogenation of nitrogenous intermediates into ammonia whilst suppressing HER. The energy barrier of the rate-determining *NO→*NOH step was significantly reduced on Co-ZIS, which facilitates *NOH formation hence promoting the subsequent hydrogenation. The optimized Co0.05-ZIS achieved an NH3 yield of 486.3 μmol g-1 h-1 (i.e., 2.75 times of that of ZIS) and a high NH3 selectivity of 90.68%. The catalyst maintained stable activity during 10 consecutive reaction cycles, with consistent NH3 yield above 450μmol g-1 h-1 and NH3 selectivity exceeding 90%. This work provides a basis for designing high-performance photocatalysts towards solar-driven nitrate valorization.",
+  "authors": [
+   "Jiayu Liu",
+   "Xue Bai",
+   "Jinchen Fan",
+   "Hong Li",
+   "Jianping Yang",
+   "Guisheng Li"
+  ],
+  "brief_by": "glm-4.7-flash",
+  "brief_from": "abstract",
+  "brief_v": 4,
+  "cross": false,
+  "date": "2026-12-07",
+  "doi": "10.26599/nr.2027.94909402",
+  "first_seen": "2026-12-14T02:29:19Z",
+  "id": "10.26599/nr.2027.94909402",
+  "kind": "journal",
+  "origin": "日常",
+  "score": 9,
+  "source": "Nano Research",
+  "tier": "background",
+  "title": "Single-atom Co induced reverse hydrogen spillover via sulfur bridge for enhanced photocatalytic nitrate reduction to ammonia",
+  "top": false,
+  "topics": [
+   "nh3"
+  ],
+  "url": "https://doi.org/10.26599/nr.2027.94909402",
+  "via": "Crossref",
+  "watch": [],
+  "why": [
+   "nitrate reduction"
+  ],
+  "zh_brief": "研究者在 ZnIn2S4 上通过光沉积锚定 Co 单原子以调控电子结构并活化 NO3-。引入的硫桥实现了从 In-S 位点到 Co 中心的逆向氢溢流，促进氮中间体逐步氢化为氨并抑制析氢反应。优化后的 Co0.05-ZIS 在 10 次循环中保持稳定，NH3 产率为 486.3 μmol g-1 h-1，选择性高达 90.68%。",
+  "zh_method": "光驱动",
+  "zh_obj": "光催化硝酸盐转化"
+ },
  "10.3389/fenrg.2026.1826597": {
   "abstract": "Ammonia cracking is a key technology that enables hydrogen to be used as a clean energy carrier, particularly in decentralized applications where direct hydrogen transport is impractical. Despite extensive research on catalyst development, most studies are conducted under laboratory conditions which fail to replicate industrial environments, characterized by high temperatures, high pressures, elevated gas hourly space velocity (GHSV), and the presence of feed impurities. This work addresses this gap by benchmarking a reference catalyst alongside other relevant catalysts under industrially relevant conditions: pressures up to 50 bar g, GHSV up to 25′000 h -1 , and feed compositions including 1 vol% H 2 O, as typically found in commercial-grade ammonia. Tests were performed across a wide temperature range (350°C–700 °C), with each condition held at steady state for 90 min. Results reveal significant differences in catalyst performance under these demanding conditions. While the benchmark Ni-based catalyst demonstrates robust activity and water tolerance, the benchmarked Ba–Co formulation exhibits superior low-temperature activity but suffers from strong sensitivity to water. These findings highlight the importance of incorporating realistic operating conditions in laboratory benchmarking to guide catalyst selection and process design, ensuring that laboratory results reliably translate to commercial performance and reduce scale-up uncertainties.",
   "authors": [
@@ -5231,6 +5336,40 @@
   "zh_method": "电化学驱动，不等于床层焦耳热",
   "zh_obj": "电化学硝酸盐还原",
   "zh_title": "原子分散 Cu-N-P 活性位的构建与电催化硝酸盐还原制氨的机理"
+ },
+ "10.35429/jcpe.2026.13.32.2.1.10": {
+  "abstract": "Electrochemical characterization by cyclic voltammetry was used to establish the optimum operating conditions of the thiosulfate-ammonia Cu[II] [TACu] system for the recovery of gold and silver from smelting slags generated during the processing of precious metal precipitates. The electrochemical response was correlated with leaching experiments, demonstrating that a thiosulfate concentration of 0.10 M and ammonia stabilized Cu[II] promote the formation of soluble gold-thiosulfate complexes and accelerate gold dissolution kinetics. Under these conditions, silver recoveries close to 80% and gold recoveries between 55 and 70% were achieved, with dissolution rates up to twenty times higher than those obtained by conventional cyanidation. These findings demonstrate that cyclic voltammetry is an effective tool for designing and optimizing alternative leaching systems and highlight the TACu system as a viable and environmentally sustainable approach for the recovery of precious metals from metallurgical slags.",
+  "authors": [
+   "Enrique Elorza-Rodríguez",
+   "Ma. Mercedes Salazar-Hernández",
+   "Ma. Del Carmen Salazar-Hernández",
+   "Yessenia G Ledesma-Herrera"
+  ],
+  "brief_by": "glm-4.7-flash",
+  "brief_from": "abstract",
+  "brief_v": 4,
+  "cross": false,
+  "date": "2026-12-30",
+  "doi": "10.35429/jcpe.2026.13.32.2.1.10",
+  "first_seen": "2026-12-14T02:29:19Z",
+  "id": "10.35429/jcpe.2026.13.32.2.1.10",
+  "kind": "journal",
+  "origin": "日常",
+  "score": 6,
+  "source": "Revista de Energía Química y Física",
+  "tier": "background",
+  "title": "Electrochemical optimization of the Thiosulfate-Ammonia-Cu[II] system for the recovery of gold and silver from smelting slags",
+  "top": false,
+  "topics": [
+   "nh3"
+  ],
+  "url": "https://doi.org/10.35429/jcpe.2026.13.32.2.1.10",
+  "via": "Crossref",
+  "watch": [],
+  "why": [],
+  "zh_brief": "利用循环伏安法优化硫代硫酸盐-氨-铜[II]系统从冶炼渣中回收金和银的条件。实验表明，0.10 M 硫代硫酸盐和氨稳定 Cu[II] 促进可溶性金-硫代硫酸盐络合物形成并加速金溶解。在此条件下，银回收率接近 80%，金回收率在 55% 至 70% 之间，溶解速率比传统氰化法高二十倍。",
+  "zh_method": "未交代供热方式",
+  "zh_obj": "氨相关分离/检测/资源系统（非制氨反应证据）"
  },
  "10.36306/konjes.1915755": {
   "abstract": "This study investigates the influence of different sintering routes, namely conventional furnace firing (muffle furnace) and flash sintering (FS), on the phase evolution, microstructure, and densification behavior of wall tile bodies. Samples were conventionally fired at different peak temperatures (1000–1200 °C) and compared with a flash-sintered specimen. The thermal behavior of the raw body was analyzed by TG-DTA and heating microscopy. The results revealed that the major thermal reactions identified by DTA were completed in both sintering routes; however, differences in phase composition and microstructural development were observed. XRD analysis indicated that the phases identified in the study included quartz, anorthite, and gehlenite, while the flash-sintered sample exhibited a higher residual quartz content, which can be attributed to the limited time available for phase transformation under rapid sintering conditions. SEM observations showed that the microstructure of the flash-sintered sample was less developed than the conventionally fired samples. Nevertheless, relatively lower open porosity values were obtained, suggesting that rapid densification and localized Joule heating during FS promote the formation of closed pores rather than complete microstructural maturation. These findings demonstrate that although FS significantly reduces processing time, it leads to distinct phase evolution and densification mechanisms compared to conventional firing.",
