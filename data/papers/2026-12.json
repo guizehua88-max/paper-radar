@@ -740,6 +740,87 @@
   "zh_obj": "电化学硝酸盐还原",
   "zh_title": "脉冲激光照射下溶液中氧化物向合金转变的自由基介导直接观测"
  },
+ "10.1002/anie.9424089": {
+  "abstract": "A charge-polarized Cu + –O–Fe 2+ interface enables carbon monoxide (CO)-assisted conversion of NO and H 2 O to NH 3 at mild temperatures. This redox motif couples CO-assisted oxygen removal with water-derived hydrogen transfer, promoting stepwise NO hydrogenation while suppressing N–N coupling. The optimized catalyst achieves complete NO conversion, ∼98% NH 3 selectivity at 180°C, and stable operation over 300 h without external H 2 . ABSTRACT Ammonia (NH 3 ) synthesis remains dominated by the energy-intensive Haber-Bosch process, motivating alternative routes that avoid direct N 2 activation. Here we report a carbon monoxide (CO)-assisted thermocatalytic strategy for converting nitric oxide (NO) and H 2 O directly into NH 3 over a CuFe bimetallic catalyst at mild temperatures. Coupling thermodynamically uphill NO-H 2 O hydrogenation with highly exothermic CO oxidation makes the overall reaction favorable below 200°C. The catalyst initiates NH 3 formation at 60°C and achieves complete NO conversion with approximately 98% NH 3 selectivity at 180°C, while maintaining activity for more than 300 h. By contrast, the corresponding H 2 -based process is inactive at such a low temperature. Charge-polarized Cu + -O-Fe 2+ interfacial motifs act as redox sites that synergistically regulate NO and CO activation, lower the barrier for N-O bond cleavage, and stabilize reactive hydrogen species, thereby suppressing N-N coupling. This work establishes a low-temperature route to NH 3 synthesis from NO and water through CO mediation at a charge-polarized redox interface.",
+  "authors": [
+   "Zhijie Wang",
+   "Xiangyu Meng",
+   "Jianfei Li",
+   "Peihang He",
+   "Xuanyu Yue",
+   "Zizhong Zhang",
+   "Wenxin Dai",
+   "Xianzhi Fu"
+  ],
+  "brief_by": "glm-4.7-flash",
+  "brief_from": "abstract",
+  "brief_v": 4,
+  "cross": false,
+  "date": "2026-12-14",
+  "doi": "10.1002/anie.9424089",
+  "first_seen": "2026-12-14T10:42:09Z",
+  "id": "10.1002/anie.9424089",
+  "kind": "journal",
+  "origin": "日常",
+  "score": 13,
+  "source": "Angewandte Chemie",
+  "tier": "uncertain",
+  "title": "Selective CO‐Assisted NO and H2O to NH3 Conversion at Mild Temperatures Over Charge‐Polarized Cu+–O–Fe2+ Redox Motifs",
+  "top": true,
+  "topics": [
+   "nh3"
+  ],
+  "url": "https://doi.org/10.1002/anie.9424089",
+  "via": "RSS·Angewandte Chemie",
+  "watch": [],
+  "why": [
+   "Haber-Bosch"
+  ],
+  "zh_brief": "报道了一种在温和温度下利用电荷极化 Cu+–O–Fe2+ 氧化还原位点，通过 CO 协助将 NO 和 H2O 转化为 NH3 的策略。该催化剂在 180°C 下实现了完全的 NO 转化和约 98% 的 NH3 选择性，且在无外部 H2 条件下稳定运行超过 300 小时。",
+  "zh_method": "未交代供热方式",
+  "zh_obj": "制氨路线未明确；涉及Fe/铁体系"
+ },
+ "10.1002/cctc.71220": {
+  "abstract": "ABSTRACT Electrocatalytic nitrate reduction reaction (NO 3 − RR) provides a green and sustainable approach for converting NO 3 − to NH 3 under mild conditions. However, the widely investigated Cu‐based electrocatalysts, despite their favorable NO 3 − adsorption and activation, often suffer from insufficient hydrogenation kinetics, which limits the conversion of nitrate‐derived intermediates to NH 3 . In this study, we develop a Cu–Ru interfacial catalyst comprising 3–5 nm Ru nanoparticles dispersed on Cu 2 O nanowires via a facile cation exchange and prereduction strategy. Experimental results demonstrate that Cu sites preferentially mediate NO 3 − adsorption and activation to *NO 2 − , whereas Ru sites promote H 2 O dissociation to generate *H, thereby facilitating the subsequent hydrogenation of nitrogen‐containing intermediates toward NH 3 . Benefiting from these synergistic advantages, the optimized Ru–Cu 2 O catalyst achieves an NH 3 yield of 1.98 mmol·h −1 ·cm −2 with a Faradaic efficiency of 84.2% at −0.2 V. This work proposes a prereduction approach for fabricating catalytic interfaces with complementary reaction functions and efficient *H delivery for selective NO 3 − to NH 3 conversion.",
+  "authors": [
+   "Yao He",
+   "Yuhang She",
+   "Tikang Chen",
+   "Ruixin Li",
+   "Ziyao Peng",
+   "Mi Guo",
+   "Heng Liu",
+   "Zhiqin Deng"
+  ],
+  "brief_by": "glm-4.7-flash",
+  "brief_from": "abstract",
+  "brief_v": 4,
+  "cross": false,
+  "date": "2026-12",
+  "doi": "10.1002/cctc.71220",
+  "first_seen": "2026-12-14T10:42:09Z",
+  "id": "10.1002/cctc.71220",
+  "kind": "journal",
+  "origin": "日常",
+  "score": 9,
+  "source": "ChemCatChem",
+  "tier": "background",
+  "title": "Prereduction‐Enabled Ru–Cu Interfaces for Efficient Nitrate‐to‐Ammonia Conversion Through Enhanced Hydrogenation",
+  "top": false,
+  "topics": [
+   "nh3"
+  ],
+  "url": "https://doi.org/10.1002/cctc.71220",
+  "via": "Crossref",
+  "watch": [],
+  "why": [
+   "Nitrate-to-Ammonia"
+  ],
+  "zh_brief": "研究通过离子交换和预还原策略制备了分散在 Cu2O 纳米线上的 3–5 nm Ru 纳米颗粒。实验表明 Cu 位点促进 NO3- 吸附活化，Ru 位点促进 H2O 解离产生 *H，协同作用使优化后的 Ru–Cu2O 催化剂在 -0.2 V 下获得 1.98 mmol·h−1·cm−2 的 NH3 产率和 84.2% 的法拉第效率。",
+  "zh_method": "电化学驱动，不等于床层焦耳热",
+  "zh_obj": "电化学硝酸盐还原；涉及Ru/钌体系",
+  "zh_title": "通过增强氢化作用的预还原型 Ru–Cu 界面用于高效硝酸盐-氨转化"
+ },
  "10.1002/ceat.70361": {
   "abstract": "ABSTRACT Ammonia is a potential source of CO 2 ‐free H 2 . Developing highly efficient and cost‐effective catalysts for ammonia decomposition to generate CO 2 ‐free H 2 is essential. In this study, CeO 2 was impregnated on γ‐Al 2 O 3 to prepare CeO 2 /γ‐Al 2 O 3 supports, which were impregnated with 1 wt% Ru. Ru/CeO 2 /Al 2 O 3 catalysts with Ce/Al molar ratios 0.5 and 1.0 presented the highest ammonia decomposition efficiency at 450°C, comparable to the pure CeO 2 ‐supported catalyst. Similar structural/physical characteristics of the catalysts with Ce/Al molar ratios 0.5 and 1.0 were considered a plausible reason for comparable ammonia decomposition activity to that attained for Ru/CeO 2 . The presence of low‐cost γ‐Al 2 O 3 in excess decreases the overall cost of the catalyst.",
   "authors": [
@@ -855,6 +936,51 @@
   "zh_obj": "电化学氮还原；涉及Fe/铁体系",
   "zh_title": "光阳极辅助锂介导的氮还原用于低电压氨合成"
  },
+ "10.1002/exp2.70262": {
+  "abstract": "Nitrogen is an essential nutrient element for organisms, but N 2 is chemically inert and biologically inaccessible. Biological nitrogen fixation and the Haber–Bosch process remain the main pathways for producing bioavailable nitrogen, but both have inherent limitations and high energy consumption. Therefore, there is an urgent need to develop sustainable alternative methods that can operate at ambient temperature and pressure. This perspective integrates mechanistic insights from natural nitrogenases with nanozyme design principles and constructs a framework linking active site construction, energy/proton management, and microenvironmental regulation to catalytic performance. Two pathways have emerged from recent studies: one is nanozymes that enhance biological nitrogen fixation (BNF) through modulating redox balance or enzyme stability, while the other is direct nitrogen‐fixing nanozymes that convert N 2 to NH 3 via electro‐, photo‐, or mechano‐driven pathways. Only the latter truly represents nitrogenase‐mimicking catalysis because it involves direct N≡N bond activation and N 2 reduction. Indirect nitrogen‐fixing nanozymes are agricultural‐aid nanoplatforms used to regulate nitrogen cycling or BNF processes. The field is moving toward developing truly biomimetic catalytic nanozymes that can directly perform nitrogen fixation under ambient conditions. We also emphasize that rigorous isotope validation, long‐term stability testing, scalable synthesis, and ecological safety assessments are all crucial for translating laboratory results into agricultural applications. These insights provide a mechanism‐driven roadmap to transform nitrogenase‐inspired nanozymes from conceptual constructs into practical solutions for sustainable agriculture and low‐carbon ammonia production.",
+  "authors": [
+   "Wei Wang",
+   "Shiqiang Zhao",
+   "Yixin Yu",
+   "Shang Wang",
+   "Shuman Wang",
+   "Guoming Sun",
+   "Peng Xue",
+   "Xinyao Zhou",
+   "Bing Jiang",
+   "Jianjun Jiang",
+   "Xiyun Yan",
+   "Kelong Fan"
+  ],
+  "brief_by": "glm-4.7-flash",
+  "brief_from": "abstract",
+  "brief_v": 4,
+  "cross": false,
+  "date": "2026-12-12",
+  "doi": "10.1002/exp2.70262",
+  "first_seen": "2026-12-14T10:42:09Z",
+  "id": "10.1002/exp2.70262",
+  "kind": "journal",
+  "origin": "日常",
+  "score": 9,
+  "source": "Exploration",
+  "tier": "background",
+  "title": "Toward Nanozyme‐Enabled Nitrogen Fixation: From Nitrogenase Principles to Rational Design",
+  "top": false,
+  "topics": [
+   "nh3"
+  ],
+  "url": "https://doi.org/10.1002/exp2.70262",
+  "via": "OpenAlex",
+  "watch": [],
+  "why": [
+   "Haber-Bosch"
+  ],
+  "zh_brief": "综述整合了天然氮酶的机理见解与纳米酶设计原则，构建了从活性位点构建、能量/质子管理到催化性能的框架。文章指出直接固氮纳米酶通过电、光或机械驱动路径直接活化 N≡N 键，是实现氮酶仿生催化的关键，并强调了同位素验证、长期稳定性测试等对实验室成果向农业应用转化的重要性。",
+  "zh_method": "未交代供热方式",
+  "zh_obj": "生物固氮（非气相热催化）",
+  "zh_title": "迈向纳米酶固氮：从氮酶原理到理性设计"
+ },
  "10.1002/jegt.70074": {
   "abstract": "ABSTRACT Decarbonising energy‐intensive sectors necessitates carbon‐free fuels and combustors capable of accommodating wide variations in fuel properties and reactivity. Depending on the application, promising chemical energy vectors include hydrogen and ammonia. Although hydrogen offers high reactivity and near‐zero carbon emissions at the point of use, it introduces challenges regarding flashback propensity, lean thermoacoustic susceptibility and storage/transport logistics. Conversely, ammonia is carbon‐free, liquid‐storable and easily transported, yet is characterised by slow reaction kinetics, low extinction limits and elevated emissions due to fuel‐bound nitrogen. Partial cracking of to / upstream of the combustor can combine the advantages of both: the added enhances ignition, flame stabilisation and lift‐off resistance, wherein the cracking ratio serves as a tunable parameter to balance reactivity, stability and safety alongside injector design and swirl/staging strategies. This work delineates how the cracking ratio modifies the stability envelope, encompassing flashback/blowout limits and susceptibility to limit cycles and mode switching, by linking heat‐release dynamics to acoustic coupling in a model combustor fuelled by / blends.",
   "authors": [
@@ -890,6 +1016,44 @@
   "zh_method": "未交代供热方式",
   "zh_obj": "氨分解制氢",
   "zh_title": "氨裂解比对旋流稳定燃烧器热声不稳定性影响的研究"
+ },
+ "10.1002/pc.71821": {
+  "abstract": "ABSTRACT The aerospace industry places higher demands on the fabrication of lightweight components, requiring improved production efficiency while reducing manufacturing costs. This study focuses on dynamic‐contact Joule heating as an efficient energy‐field regulation method, with emphasis on the heating mechanism during the additive manufacturing process. An additive manufacturing process for continuous carbon fiber‐reinforced thermoset composites is proposed. The effects of electrical parameters, working length, contact area, and tension control on the Joule heating behavior and the interlaminar shear strength (ILSS) of the printed parts were systematically investigated. The experimental results show that, under the optimized processing parameters, the printed CCF/epoxy composites achieved a maximum ILSS of 27.0 MPa. The synergistic optimization of the electrical and processing parameters can effectively improve the stability of Joule heating and the interlaminar bonding performance.",
+  "authors": [
+   "Yihan Wu",
+   "Kun Li",
+   "Yudong Lv",
+   "Zhengda Guo",
+   "Wenjuan Bai",
+   "Dianming Chu"
+  ],
+  "brief_by": "glm-4.7-flash",
+  "brief_from": "abstract",
+  "brief_v": 4,
+  "cross": false,
+  "date": "2026-12-13",
+  "doi": "10.1002/pc.71821",
+  "first_seen": "2026-12-14T10:42:09Z",
+  "id": "10.1002/pc.71821",
+  "kind": "journal",
+  "origin": "日常",
+  "score": 18,
+  "source": "Polymer Composites",
+  "tier": "transferable",
+  "title": "Additive Manufacturing of Continuous Carbon Fiber‐Reinforced Thermoset Composites Driven by Joule Heating",
+  "top": false,
+  "topics": [
+   "joule"
+  ],
+  "url": "https://doi.org/10.1002/pc.71821",
+  "via": "Crossref",
+  "watch": [],
+  "why": [
+   "Joule Heat"
+  ],
+  "zh_brief": "研究基于动态接触焦耳加热的连续碳纤维增强热固性复合材料增材制造工艺，系统考察了电参数、工作长度、接触面积和张力控制对焦耳加热行为及层间剪切强度的影响。实验结果表明，在优化的工艺参数下，打印出的 CCF/环氧复合材料实现了 27.0 MPa 的最大层间剪切强度。",
+  "zh_method": "未交代供热方式",
+  "zh_obj": "过程待核实"
  },
  "10.1002/smll.77000": {
   "abstract": "2D Mo- and W-based MXenes and MBenes are promising noble-metal-free catalysts for nitrate-to-ammonia conversion, yet their synthesis is hindered by conventional Lewis acidic molten salt etching. Such melts have weak oxidizing power to only remove interlayer A atoms and fail to oxidize high-redox-potential Mo/W metal sublattices, yielding substituted MAX phases or metal carbides/borides rather than surface-terminated 2D nanosheets. Here, we establish a universal thermodynamic rule that M-sublattice oxidation is mandatory for the topological transformation of MAX/MAB precursors into MXenes/MBenes, and develop a vapor-phase nonmetal halide etching strategy to overcome this long-standing bottleneck. High-potential gaseous etchants including CCl4, sulfur chlorides and selenium chlorides supply sufficient redox strength to eliminate A-layer atoms and tune Mo/W valence states, producing a library of Mo-based 2D materials with precisely controlled -Cl, -S and -Se terminations that can be exfoliated into stable few-layer colloidal sheets. XPS verifies electron-deficient Mo active sites formed after gas etching. With modulated Mo electronic structures and sulfur functionalization, Fe-alloyed MBenes deliver remarkable activity and cycling stability for electron-beam-driven nitrate reduction. This redox-potential-directed vapor etching provides a predictive route toward inaccessible Mo/W layered materials and expands the compositional space of 2D transition-metal carbides and borides for catalysis and energy applications.",
@@ -1323,6 +1487,48 @@
   "zh_method": "电化学驱动，不等于床层焦耳热",
   "zh_obj": "电化学硝酸盐还原；涉及Fe/铁体系、碳材料",
   "zh_title": "Fe–Cu 双单原子位点的电子耦合促进尿素高效电合成"
+ },
+ "10.1016/j.apcatb.2026.127930": {
+  "abstract": "",
+  "authors": [
+   "Yongli Li",
+   "Xin Kong",
+   "Jianhong Yi",
+   "Lan Jiang",
+   "Zhenhua Ge",
+   "Liang Liu",
+   "Feng Liu",
+   "Hao Cui",
+   "Xin You",
+   "Rui Bao"
+  ],
+  "brief_by": "glm-4.7-flash",
+  "brief_from": "title",
+  "brief_v": 4,
+  "cross": false,
+  "date": "2026-12",
+  "doi": "10.1016/j.apcatb.2026.127930",
+  "first_seen": "2026-12-14T10:42:09Z",
+  "id": "10.1016/j.apcatb.2026.127930",
+  "kind": "journal",
+  "origin": "日常",
+  "score": 9,
+  "source": "Applied Catalysis B: Environment and Energy",
+  "tier": "background",
+  "title": "Fe Single-Atom Lewis Acid Sites Engineered on Bi2MoO6 for Efficient Selective Photocatalytic Nitrate-to-Ammonia Reduction",
+  "top": false,
+  "topics": [
+   "nh3"
+  ],
+  "url": "https://doi.org/10.1016/j.apcatb.2026.127930",
+  "via": "Crossref",
+  "watch": [],
+  "why": [
+   "Nitrate-to-Ammonia"
+  ],
+  "zh_method": "光驱动",
+  "zh_obj": "光催化硝酸盐转化；涉及Fe/铁体系",
+  "zh_title": "Bi2MoO6 上工程化 Fe 单原子路易斯酸位点用于高效选择性光催化硝酸盐-氨还原"
  },
  "10.1016/j.applthermaleng.2026.134421": {
   "ab_check_v": 2,
@@ -2802,6 +3008,40 @@
   "zh_obj": "制氨路线未明确",
   "zh_title": "使用 ORC/TEG 和高压 PEM 电解槽堆的废热驱动氢和氨生产系统的技术经济评估"
  },
+ "10.1016/j.scib.2026.12.028": {
+  "abstract": "",
+  "authors": [
+   "Hong Chen",
+   "Jingjing Huang",
+   "Su-Jun Zheng",
+   "Meng-Meng Zhang",
+   "Jinmeng Cai",
+   "Shuang-Quan Zang"
+  ],
+  "cross": false,
+  "date": "2026-12",
+  "doi": "10.1016/j.scib.2026.12.028",
+  "first_seen": "2026-12-14T10:42:09Z",
+  "id": "10.1016/j.scib.2026.12.028",
+  "kind": "journal",
+  "origin": "日常",
+  "score": 9,
+  "source": "Science Bulletin",
+  "tier": "background",
+  "title": "Chirality-boosting electrocatalytic ammonia synthesis on copper bromide clusters",
+  "top": false,
+  "topics": [
+   "nh3"
+  ],
+  "url": "https://doi.org/10.1016/j.scib.2026.12.028",
+  "via": "Crossref",
+  "watch": [],
+  "why": [
+   "ammonia synthesis"
+  ],
+  "zh_method": "电化学驱动，不等于床层焦耳热",
+  "zh_obj": "制氨路线未明确"
+ },
  "10.1016/j.scienta.2026.115378": {
   "ab_check_v": 2,
   "ab_result": "found",
@@ -4212,6 +4452,66 @@
   "zh_obj": "电化学氮还原",
   "zh_title": "Pd 基单原子合金金属烯中氮还原的元素依赖性应变调控"
  },
+ "10.1049/icp.2026.5995": {
+  "abstract": "",
+  "authors": [
+   "Hui Su",
+   "Jie Sun"
+  ],
+  "cross": false,
+  "date": "2026-12-01",
+  "doi": "10.1049/icp.2026.5995",
+  "first_seen": "2026-12-14T10:42:09Z",
+  "id": "10.1049/icp.2026.5995",
+  "kind": "journal",
+  "origin": "日常",
+  "score": 9,
+  "source": "IET Conference Proceedings",
+  "tier": "background",
+  "title": "Reaction dynamics of the first proton coupled electron transfer for photothermal catalytic ammonia decomposition reaction on TiO 2",
+  "top": false,
+  "topics": [
+   "nh3"
+  ],
+  "url": "https://doi.org/10.1049/icp.2026.5995",
+  "via": "Crossref",
+  "watch": [],
+  "why": [
+   "ammonia decomposition"
+  ],
+  "zh_method": "未交代供热方式",
+  "zh_obj": "氨分解制氢"
+ },
+ "10.1049/icp.2026.6006": {
+  "abstract": "",
+  "authors": [
+   "Xiuting Shi",
+   "Jie Sun"
+  ],
+  "cross": false,
+  "date": "2026-12-01",
+  "doi": "10.1049/icp.2026.6006",
+  "first_seen": "2026-12-14T10:42:09Z",
+  "id": "10.1049/icp.2026.6006",
+  "kind": "journal",
+  "origin": "日常",
+  "score": 28,
+  "source": "IET Conference Proceedings",
+  "tier": "direct",
+  "title": "Freeze-drying synthesis of BA 0.5 SR 0.5 CO 0.3 FE 0.7 O 3 with in situ generated CoFe alloy for ammonia synthesis",
+  "top": false,
+  "topics": [
+   "nh3"
+  ],
+  "url": "https://doi.org/10.1049/icp.2026.6006",
+  "via": "Crossref",
+  "watch": [],
+  "why": [
+   "ammonia synthesis"
+  ],
+  "zh_method": "未交代供热方式",
+  "zh_obj": "制氨路线未明确；涉及Fe/铁体系"
+ },
  "10.1051/e3sconf/202676003003": {
   "abstract": "Ammonia is vital for industry and agriculture and a promising zero-carbon energy carrier. However, its production via the Haber-Bosch process is energy-intensive with high carbon emissions. Electrocatalytic synthesis through nitrate reduction (e-NO3RR) and nitrogen reduction (NRR) offers a green, mild-condition alternative. This review summarizes recent progress, firstly analyzing the thermodynamic advantages of shifting from NRR to nitrate reduction. It then dissects three catalyst design strategies: copper-accelerated structural reconstruction, electronic/coordination tuning of metal-organic frameworks, and defect engineering of amorphous carbon materials. Operando characterization and DFT calculations reveal dynamic catalyst evolution mechanisms. Future directions, including ammonia synthesis coupled with biomass oxidation and systems integration are discussed, aiming to guide the design of high-performance, high-selectivity electrocatalysts. Ammonia can be produced through electrocatalytic nitrate reduction (e-NO3RR), which not only utilizes the nitrate pollutants present in industrial or agricultural wastewater to achieve the goal of “transforming waste into treasure”, but also has the potential to be coupled with renewable energy electricity, promoting the green manufacturing of ammonia as a zero-carbon energy storage carrier.",
   "authors": [
@@ -4678,6 +4978,41 @@
   "zh_method": "未交代供热方式",
   "zh_obj": "生物固氮（非气相热催化）",
   "zh_title": "在氮肥减少的情况下维持豆类产量不需要等量的生物固氮增益"
+ },
+ "10.21203/rs.3.rs-12060178/v1": {
+  "abstract": "Abstract The Haber-Bosch process, which produces ammonia atom-economically from dinitrogen and dihydrogen, is one of the most revolutionary scientific technologies for industrial and human activities. However, this method consumes significant energy because of harsh reaction conditions at high temperatures and pressures, and it emits carbon dioxide during dihydrogen production from fossil fuels. Therefore, a next-generation environmentally friendly method for “green” ammonia production, i.e., solar-light-driven catalytic nitrogen fixation into ammonia from two of the most ubiquitous molecules, namely, dinitrogen and water, under ambient conditions, is highly desired. Here we show visible-light-driven, molecularly catalyzed selective ammonia formation from dinitrogen and water, without any sacrificial reagent, under ambient conditions. This reaction combines photocatalytic nitrogen fixation with molybdenum complexes as catalysts and molecular photosensitizers and photocatalytic water oxidation to dioxygen with surface-modified semiconductor powders in biphasic solutions, spatially separating the reaction sites into two parts. Our mechanistic studies revealed that electrons and protons generated via water oxidation in the aqueous phase were efficiently transported by two mediators to the organic phase, enabling Z-scheme electron transport to drive the highly endergonic reaction. This artificial photosynthetic one-pot system marks a milestone toward green ammonia production for a carbon-neutral, sustainable society based on energy carriers.",
+  "authors": [
+   "Yoshiaki Nishibayashi",
+   "Yasuomi Yamazaki",
+   "Takumi Michino"
+  ],
+  "brief_by": "glm-4.7-flash",
+  "brief_from": "abstract",
+  "brief_v": 4,
+  "cross": false,
+  "date": "2026-12-14",
+  "doi": "10.21203/rs.3.rs-12060178/v1",
+  "first_seen": "2026-12-14T10:42:09Z",
+  "id": "10.21203/rs.3.rs-12060178/v1",
+  "kind": "preprint",
+  "origin": "日常",
+  "score": 9,
+  "source": "Research Square",
+  "tier": "background",
+  "title": "Artificial Photosynthesis of Ammonia from Dinitrogen and Water under Ambient Conditions",
+  "top": false,
+  "topics": [
+   "nh3"
+  ],
+  "url": "https://doi.org/10.21203/rs.3.rs-12060178/v1",
+  "via": "Crossref",
+  "watch": [],
+  "why": [
+   "synthesis of Ammonia"
+  ],
+  "zh_brief": "展示了一种在常温常压下，利用可见光驱动分子催化剂，从 Dinitrogen 和 H2O 选择性合成 NH3 的光催化人工光合作用系统。该系统通过 Z-scheme 电子传输机制，实现了从 Dinitrogen 和 H2O 到 NH3 的光催化氮固定，为碳中和社会的绿色氨生产提供了新途径。",
+  "zh_method": "光驱动",
+  "zh_obj": "光催化固氮"
  },
  "10.25394/pgs.35233693": {
   "abstract": "The use of Density Functional Theory to determine the thermodynamic stability of surfaces under catalytic reactions, the free energy pathways of select reactions, and the development of physics-informed linear regression relationships to expedite future studies of catalytic phenomena. The reduction and hydration of iron oxide surfaces during the atomic layer deposition of dimethylaluminum isopropoxide (DMAI), as well as the reaction energy of DMAI on thermodynamically stable surfaces, was studied. Non-Oxidative Coupling of Methane (NOCM) on carbon catalyst models was also studied, and also included an analysis of thermodynamically stable surfaces. NOCM research also included reaction free energy pathways and microkinetic modeling. Finally, data generated during NOCM research allowed for the development of linear scaling and Bronsted-Evans-Polanyi relationships to demonstrate the utility of these relationships in expediting future catalyst studies.",
