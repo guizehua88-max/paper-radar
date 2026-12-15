@@ -43,14 +43,6 @@
  "cloud_imported": "2026-10-28T22:01:44Z",
  "history": [
   {
-   "at": "2026-11-14T17:09:43Z",
-   "errors": {
-    "补摘要": "部分请求失败（其余正常）：Semantic Scholar"
-   },
-   "new": 4,
-   "push": []
-  },
-  {
    "at": "2026-11-15T02:37:18Z",
    "errors": {
     "补摘要": "部分请求失败（其余正常）：Semantic Scholar、Europe PMC"
@@ -612,11 +604,25 @@
    "push": [
     "serverchan:ok"
    ]
+  },
+  {
+   "at": "2026-12-15T16:44:57Z",
+   "errors": {
+    "RSS · Advanced Energy Materials": "FetchError: HTTP 403 @ https://onlinelibrary.wiley.com/feed/16146840/most-recent",
+    "RSS · Advanced Functional Materials": "FetchError: HTTP 403 @ https://onlinelibrary.wiley.com/feed/16163028/most-recent",
+    "RSS · Advanced Materials": "FetchError: HTTP 403 @ https://onlinelibrary.wiley.com/feed/15214095/most-recent",
+    "RSS · Angewandte Chemie": "FetchError: HTTP 403 @ https://onlinelibrary.wiley.com/feed/15213773/most-recent",
+    "补摘要": "部分请求失败（其余正常）：Semantic Scholar、Europe PMC"
+   },
+   "new": 1,
+   "push": [
+    "serverchan:ok"
+   ]
   }
  ],
  "initialized": true,
  "last_daily_status": {
-  "at": "2026-12-15T08:40:54Z",
+  "at": "2026-12-15T16:44:57Z",
   "push": [
    "serverchan:ok"
   ],
@@ -625,37 +631,37 @@
     "calls": 20,
     "err": "",
     "fails": 0,
-    "n": 1430
+    "n": 1415
    },
    "OpenAlex": {
     "calls": 12,
     "err": "",
     "fails": 0,
-    "n": 21
+    "n": 30
    },
    "RSS · Advanced Energy Materials": {
     "calls": 1,
-    "err": "",
-    "fails": 0,
-    "n": 136
+    "err": "FetchError: HTTP 403 @ https://onlinelibrary.wiley.com/feed/16146840/most-recent",
+    "fails": 1,
+    "n": 0
    },
    "RSS · Advanced Functional Materials": {
     "calls": 1,
-    "err": "",
-    "fails": 0,
-    "n": 300
+    "err": "FetchError: HTTP 403 @ https://onlinelibrary.wiley.com/feed/16163028/most-recent",
+    "fails": 1,
+    "n": 0
    },
    "RSS · Advanced Materials": {
     "calls": 1,
-    "err": "",
-    "fails": 0,
-    "n": 263
+    "err": "FetchError: HTTP 403 @ https://onlinelibrary.wiley.com/feed/15214095/most-recent",
+    "fails": 1,
+    "n": 0
    },
    "RSS · Angewandte Chemie": {
     "calls": 1,
-    "err": "",
-    "fails": 0,
-    "n": 157
+    "err": "FetchError: HTTP 403 @ https://onlinelibrary.wiley.com/feed/15213773/most-recent",
+    "fails": 1,
+    "n": 0
    },
    "RSS · Chem": {
     "calls": 1,
@@ -673,7 +679,7 @@
     "calls": 1,
     "err": "",
     "fails": 0,
-    "n": 85
+    "n": 87
    },
    "RSS · Nature": {
     "calls": 1,
@@ -763,17 +769,17 @@
     "calls": 1,
     "err": "部分请求失败（其余正常）：Semantic Scholar、Europe PMC",
     "fails": 0,
-    "n": 211
+    "n": 219
    }
   },
-  "中文简介": "新写 10 篇",
-  "新增相关": 10,
+  "中文简介": "新写 1 篇",
+  "新增相关": 1,
   "模式": "日常",
-  "补摘要": "211/541",
+  "补摘要": "219/515",
   "达到推送标准": 1
  },
- "last_push_at": "2026-12-15T08:40:54Z",
- "last_run": "2026-12-15T08:40:54Z",
+ "last_push_at": "2026-12-15T16:44:57Z",
+ "last_run": "2026-12-15T16:44:57Z",
  "rebackfill": {
   "done": [
    "2024-01",

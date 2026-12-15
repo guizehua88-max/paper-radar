@@ -6090,6 +6090,44 @@
   "zh_obj": "材料制备/结构调控；涉及Fe/铁体系、碳材料",
   "zh_title": "利用闪蒸焦耳热可持续合成拉帕尼状结构用于长寿命锂硫电池"
  },
+ "10.3390/molecules31244624": {
+  "abstract": "Water addition and carbohydrate interactions influence NH3 formation during biomass conversion, but their effects depend on the molecular structure of organic nitrogen. Here, ReaxFF MD simulations were performed at 2000 K to investigate Glu, Phe, His, and their mixtures with glucose under five water-to-amino acid molar ratios (0–1.0). In situ DRIFTS experiments on Glu provided complementary evidence of structural evolution. Water exhibited a non-monotonic effect on NH3-N yields, with maxima of approximately 37% for Glu and 38% for Phe at a water ratio of 0.3, and 31% for His at 0.5. Higher water ratios (0.7–1.0) reduced yields below those of the water-free systems. Glucose increased the Glu yield from approximately 18% to 30% at a water-to-amino-acid mass ratio of 1.0 but decreased the Phe yield at a ratio of 0.3 and the His yield at a ratio of 0.5. Reaction pathway analysis indicated that net NH3 accumulation depended on competing NHX hydrogenation, NH3 conversion, and nitrogen-fragment recombination. DRIFTS revealed contrasting spectral responses to water addition, consistent with changes in vibrational environments. These findings demonstrate that water and glucose jointly regulate NH3 formation in a structure-dependent manner, providing molecular-scale insights into organic nitrogen conversion.",
+  "authors": [
+   "Yike Li",
+   "Yongping Kong",
+   "Chenchen Zhao",
+   "Shengjie Guo",
+   "Shuai Guo"
+  ],
+  "brief_by": "glm-4.7-flash",
+  "brief_from": "abstract",
+  "brief_v": 4,
+  "cross": false,
+  "date": "2026-12-15",
+  "doi": "10.3390/molecules31244624",
+  "first_seen": "2026-12-15T16:44:57Z",
+  "id": "10.3390/molecules31244624",
+  "kind": "journal",
+  "origin": "日常",
+  "score": 28,
+  "source": "Molecules",
+  "tier": "direct",
+  "title": "Water-Mediated Ammonia Production During Amino Acid Pyrolysis: Insights from ReaxFF Molecular Dynamics and In Situ DRIFTS",
+  "top": false,
+  "topics": [
+   "nh3"
+  ],
+  "url": "https://doi.org/10.3390/molecules31244624",
+  "via": "Crossref",
+  "watch": [],
+  "why": [
+   "Ammonia Production"
+  ],
+  "zh_brief": "利用ReaxFF分子动力学模拟和原位DRIFTS实验，研究了Glu、Phe、His及其与葡萄糖混合物在2000 K下的反应。结果表明，水对NH3-N产率呈非单调影响，Glu和Phe在0.3水摩尔比时产率最高约37%和38%，His在0.5时最高约31%。葡萄糖在1.0质量比时将Glu产率从约18%提升至30%。",
+  "zh_method": "未交代供热方式",
+  "zh_obj": "制氨路线未明确",
+  "zh_title": "氨基酸热解过程中水介导的氨生成：来自ReaxFF分子动力学和原位DRIFTS的见解"
+ },
  "10.3390/nitrogen7040145": {
   "abstract": "Nitrogen losses associated with denitrification can reduce nitrogen-use efficiency (NUE) and pose a significant challenge to sustainable rice production. Understanding the diversity and distribution of nitrogen-cycling bacteria is important for identifying microorganisms potentially involved in soil nitrogen transformations. However, information on these microbial communities in Philippine rice fields remains limited. This study characterized the bacterial community composition, particularly nitrifying and denitrifying taxa, in rice fields in Guimba, Nueva Ecija (GNE), and Mangatarem (MP) and Sual (SP), Pangasinan, Philippines. Three replicate soil samples were collected from each site and analyzed separately for selected soil physicochemical properties. For 16S rRNA gene amplicon sequencing, the three replicate samples from each site were pooled and homogenized to produce one composite sample per site. The bacterial community profiles revealed differences in taxonomic composition among the three sites. The GNE site exhibited higher relative abundances of Proteobacteria (22%) and Nitrospirae (5%) than the two Pangasinan sites. In contrast, Acidobacteria was the dominant phylum in MP and SP, accounting for 51% and 33% of the respective bacterial communities. Nitrospirae represented approximately 1% of the bacterial community in both Pangasinan sites. These site-level patterns coincided with differences in soil physicochemical properties, particularly soil pH, with Nitrospirae showing a higher relative abundance in near-neutral soils and Acidobacteria being relatively more abundant in slightly acidic soils. Bradyrhizobium, a genus containing species with denitrification capabilities, was detected at all sites and exhibited the highest relative abundance in MP (0.4%), suggesting the presence of taxa potentially involved in denitrification. Additionally, culture-dependent isolation and preliminary screening yielded candidate bacterial isolates for further investigation of their nitrogen-cycling capabilities. These findings provide preliminary insights into the distribution of bacterial taxa potentially involved in soil nitrogen transformations and identify candidate microorganisms for subsequent functional characterization.",
   "authors": [
