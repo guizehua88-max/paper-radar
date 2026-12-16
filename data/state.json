@@ -43,14 +43,6 @@
  "cloud_imported": "2026-10-28T22:01:44Z",
  "history": [
   {
-   "at": "2026-11-15T02:37:18Z",
-   "errors": {
-    "补摘要": "部分请求失败（其余正常）：Semantic Scholar、Europe PMC"
-   },
-   "new": 2,
-   "push": []
-  },
-  {
    "at": "2026-11-15T17:44:04Z",
    "errors": {
     "arXiv": "1/3 次请求失败（其余正常）",
@@ -618,11 +610,21 @@
    "push": [
     "serverchan:ok"
    ]
+  },
+  {
+   "at": "2026-12-16T05:02:48Z",
+   "errors": {
+    "补摘要": "部分请求失败（其余正常）：Semantic Scholar、Europe PMC"
+   },
+   "new": 7,
+   "push": [
+    "serverchan:ok"
+   ]
   }
  ],
  "initialized": true,
  "last_daily_status": {
-  "at": "2026-12-15T16:44:57Z",
+  "at": "2026-12-16T05:02:48Z",
   "push": [
    "serverchan:ok"
   ],
@@ -631,37 +633,37 @@
     "calls": 20,
     "err": "",
     "fails": 0,
-    "n": 1415
+    "n": 1293
    },
    "OpenAlex": {
     "calls": 12,
     "err": "",
     "fails": 0,
-    "n": 30
+    "n": 26
    },
    "RSS · Advanced Energy Materials": {
     "calls": 1,
-    "err": "FetchError: HTTP 403 @ https://onlinelibrary.wiley.com/feed/16146840/most-recent",
-    "fails": 1,
-    "n": 0
+    "err": "",
+    "fails": 0,
+    "n": 136
    },
    "RSS · Advanced Functional Materials": {
     "calls": 1,
-    "err": "FetchError: HTTP 403 @ https://onlinelibrary.wiley.com/feed/16163028/most-recent",
-    "fails": 1,
-    "n": 0
+    "err": "",
+    "fails": 0,
+    "n": 300
    },
    "RSS · Advanced Materials": {
     "calls": 1,
-    "err": "FetchError: HTTP 403 @ https://onlinelibrary.wiley.com/feed/15214095/most-recent",
-    "fails": 1,
-    "n": 0
+    "err": "",
+    "fails": 0,
+    "n": 302
    },
    "RSS · Angewandte Chemie": {
     "calls": 1,
-    "err": "FetchError: HTTP 403 @ https://onlinelibrary.wiley.com/feed/15213773/most-recent",
-    "fails": 1,
-    "n": 0
+    "err": "",
+    "fails": 0,
+    "n": 169
    },
    "RSS · Chem": {
     "calls": 1,
@@ -769,17 +771,17 @@
     "calls": 1,
     "err": "部分请求失败（其余正常）：Semantic Scholar、Europe PMC",
     "fails": 0,
-    "n": 219
+    "n": 202
    }
   },
-  "中文简介": "新写 1 篇",
-  "新增相关": 1,
+  "中文简介": "新写 7 篇",
+  "新增相关": 7,
   "模式": "日常",
-  "补摘要": "219/515",
-  "达到推送标准": 1
+  "补摘要": "202/515",
+  "达到推送标准": 2
  },
- "last_push_at": "2026-12-15T16:44:57Z",
- "last_run": "2026-12-15T16:44:57Z",
+ "last_push_at": "2026-12-16T05:02:48Z",
+ "last_run": "2026-12-16T05:02:48Z",
  "rebackfill": {
   "done": [
    "2024-01",
