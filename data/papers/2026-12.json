@@ -2990,6 +2990,58 @@
   "zh_obj": "电化学硝酸盐还原",
   "zh_title": "源自ZIF-67的协同三金属CuCoNi层状双氢氧化物纳米笼用于通过d带中心工程增强电催化硝酸盐还原为氨"
  },
+ "10.1016/j.jechem.2026.12.006": {
+  "ab_check_v": 2,
+  "ab_result": "partial",
+  "ab_source_checked_at": {
+   "OpenAlex": "2026-12-16"
+  },
+  "ab_sources_checked": [
+   "OpenAlex"
+  ],
+  "ab_try": "2026-12-16",
+  "abstract": "",
+  "authors": [
+   "Yifei Wei",
+   "Jinting Wu",
+   "Yong-Chao Zhang",
+   "Yue Du",
+   "Haijiao Lu",
+   "Xiaoke Yang",
+   "Zhi-Jun Zuo",
+   "Xiao-Dong Zhu",
+   "Guangbo Liu",
+   "Minghui Tan",
+   "Mingbo Wu"
+  ],
+  "brief_by": "glm-4.7-flash",
+  "brief_from": "title",
+  "brief_v": 4,
+  "cross": false,
+  "date": "2026-12",
+  "doi": "10.1016/j.jechem.2026.12.006",
+  "first_seen": "2026-12-16T10:11:36Z",
+  "id": "10.1016/j.jechem.2026.12.006",
+  "kind": "journal",
+  "origin": "日常",
+  "score": 9,
+  "source": "Journal of Energy Chemistry",
+  "tier": "background",
+  "title": "Enhancing electrocatalytic nitrate reduction to ammonia via oxygen-vacancy-mediated synergistic tandem catalysis",
+  "top": false,
+  "topics": [
+   "nh3"
+  ],
+  "url": "https://doi.org/10.1016/j.jechem.2026.12.006",
+  "via": "Crossref",
+  "watch": [],
+  "why": [
+   "nitrate reduction"
+  ],
+  "zh_method": "电化学驱动，不等于床层焦耳热",
+  "zh_obj": "电化学硝酸盐还原",
+  "zh_title": "通过氧空位介导的协同串联催化增强电催化硝酸还原制氨"
+ },
  "10.1016/j.jelechem.2026.120859": {
   "ab_check_v": 2,
   "ab_result": "partial",
@@ -5441,6 +5493,42 @@
   "zh_method": "未交代供热方式",
   "zh_obj": "材料制备/结构调控",
   "zh_title": "使用卤化物阻抗介质结合无水后处理进行冲击合成对水分敏感材料"
+ },
+ "10.1080/21622515.2026.2769810": {
+  "abstract": "Nitrate pollution remains a major environmental challenge, while most existing treatment technologies are designed for contaminant removal rather than nitrogen recovery. Electrochemical nitrate reduction (NO3RR) has emerged as a promising alternative by coupling water remediation with ammonia production under ambient conditions, thereby supporting circular nitrogen management and resource recovery. This review critically examines biomass-derived carbons and biochars as electrocatalysts and catalyst supports for NO₃RR, with emphasis on mechanistic understanding, structure-property-performance relationships, and practical implementation. The roles of pore architecture, defect chemistry, heteroatom functionalities, residual inorganic species, and metal-carbon interfaces are critically analysed to clarify how these materials regulate nitrate adsorption, intermediate stabilization, charge transfer, hydrogen utilization, and catalytic performance. The available evidence indicates that biomass-derived carbons may function as active carbon phases, conductive supports, interfacial modifiers, or combinations of these roles, depending on their composition and synthesis history. Although Faradaic efficiencies exceeding 90% are frequently reported, objective comparison among catalysts remains limited by inconsistent productivity metrics, incomplete nitrogen balances, insufficient durability assessment, and inadequate verification of ammonia origin. By integrating mechanistic analysis, critical benchmarking, and sustainability considerations, this review identifies the principal knowledge gaps and proposes practical guidelines for the rational development and evaluation of biomass-derived carbon electrocatalysts toward scalable electrochemical nitrate valorization, circular nitrogen recovery, and sustainable ammonia production.",
+  "authors": [
+   "Nicolás Alejandro Sacco",
+   "Fernanda Miranda Zoppas",
+   "Fernanda Albana Marchesini"
+  ],
+  "brief_by": "glm-4.7-flash",
+  "brief_from": "abstract",
+  "brief_v": 4,
+  "cross": false,
+  "date": "2026-12-15",
+  "doi": "10.1080/21622515.2026.2769810",
+  "first_seen": "2026-12-16T10:11:36Z",
+  "id": "10.1080/21622515.2026.2769810",
+  "kind": "journal",
+  "origin": "日常",
+  "score": 6,
+  "source": "Environmental Technology Reviews",
+  "tier": "background",
+  "title": "Biomass-derived carbon electrocatalysts for nitrate valorization at the water-energy-nitrogen nexus",
+  "top": false,
+  "topics": [
+   "nh3"
+  ],
+  "url": "https://doi.org/10.1080/21622515.2026.2769810",
+  "via": "OpenAlex",
+  "watch": [],
+  "why": [
+   "ammonia production"
+  ],
+  "zh_brief": "综述分析了生物质衍生碳作为电催化剂和载体在电化学硝酸还原中的应用，探讨了孔结构、缺陷化学和金属-碳界面等结构因素对吸附、中间体稳定性和催化性能的影响。文章指出虽然报道的库仑效率常超过90%，但由于指标不一致、氮平衡不完整和缺乏氨源验证，客观比较仍受限，并提出了开发可扩展电化学硝酸增值催化剂的指南。",
+  "zh_method": "电化学驱动，不等于床层焦耳热",
+  "zh_obj": "电化学硝酸盐还原",
+  "zh_title": "水-能源-氮循环中生物质衍生碳电催化剂用于硝酸增值"
  },
  "10.1093/ce/zkag089": {
   "abstract": "Abstract The electrocatalytic nitrate reduction reaction offers a sustainable route for ammonia synthesis while simultaneously addressing nitrate pollution in wastewater. However, the practical application of the nitrate reduction reaction is severely constrained by the competing hydrogen evolution reaction and the complex eight-electron transfer process, which limits the ammonia selectivity and Faradaic efficiency. Herein, we report the in-situ assembly of graphdiyne (GDY) layers on MnOOH nanosheets, constructing well-defined heterostructured interfaces (MnOOH@GDY) through a simple two-step strategy involving electrochemical deposition of MnOOH on carbon cloth followed by in-situ growth of GDY at 110 °C for 10 h. The newly formed heterointerface features strong sp-C∼Mn bonds and non-integer charge transfer between GDY and Mn atoms, which significantly enhances electrical conductivity, increases the number of active sites, and facilitates interfacial charge transfer. The intimate interfacial coupling also modulates the local electronic structure of Mn sites, benefiting to the efficient and selective conversion of nitrate to ammonia while effectively suppressing the competing hydrogen evolution reaction. Benefiting from these synergistic advantages, the MnOOH@GDY electrode achieves a high NH3 yield rate of 1450.79 μmol h-1 cm-2 at -1.13 V vs. reversible hydrogen electrode and a Faradaic efficiency of 99.69% at -0.73 V vs. reversible hydrogen electrode in alkaline electrolyte. Controlling experiments confirm that the produced ammonia originates exclusively from nitrate reduction. This work provides a general approach to constructing GDY-based heterostructured interfaces for high-performance ammonia production from wastewater under ambient conditions.",
