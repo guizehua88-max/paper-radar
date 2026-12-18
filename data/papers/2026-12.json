@@ -2127,14 +2127,14 @@
   "ab_source_checked_at": {
    "Crossref": "2026-12-16",
    "Europe PMC": "2026-12-16",
-   "OpenAlex": "2026-12-17"
+   "OpenAlex": "2026-12-18"
   },
   "ab_sources_checked": [
    "Crossref",
    "Europe PMC",
    "OpenAlex"
   ],
-  "ab_try": "2026-12-17",
+  "ab_try": "2026-12-18",
   "abstract": "",
   "authors": [
    "Joseph Jolley",
@@ -2279,19 +2279,20 @@
  },
  "10.1016/j.cattod.2026.116098": {
   "ab_check_v": 2,
-  "ab_result": "partial",
+  "ab_result": "found",
   "ab_source_checked_at": {
    "Crossref": "2026-12-13",
    "Europe PMC": "2026-12-12",
-   "OpenAlex": "2026-12-17"
+   "OpenAlex": "2026-12-18"
   },
   "ab_sources_checked": [
    "Crossref",
    "Europe PMC",
    "OpenAlex"
   ],
-  "ab_try": "2026-12-17",
-  "abstract": "",
+  "ab_try": "2026-12-18",
+  "abstract": "To effectively regulate NOx emissions, the NOx to Ammonia (NTA) has attracted attention as an innovative approach for resource recovery. However, the systematic design of dynamic operations for optimal NH 3 synthesis has not been fully investigated under inlet gas feed fluctuations. In this study, we performed the time-dependent NO-CO-H 2 O-H 2 reaction under fluctuating feed gases over Pt/TiO 2 via experiment and one-dimensional dynamic simulation. The high accuracy of predicted NH 3 yield was reported in our previous work utilizing kinetic model, incorporating the reaction rate equation with optimized parameters. Subsequently, several reductant feed methods (constant, dynamic, and multi-stepwise operations) were assessed by experiment and model-driven dynamic simulation under fluctuating NO concentration at different conditions. Generally, the time-dependent NH 3 concentrations were highly observed in the multi-stepwise reductant feeding over the operation time in both experiment and simulation. Moreover, the enhanced cumulative NH 3 production was experimentally demonstrated to increase by up to 15.0% at 200 °C, 3.9% at 250 °C, and 5.3% at 300 °C compared with constant operation, while maintaining a comparable reductant supply efficiency (~87%) and achieving the maximum NH 3 yield of 96.3% with suppression of byproduct. Subsequently, spatiotemporal analysis of reaction intermediates also demonstrated that forced dynamic reductant feed operations could affect the specific intermediate profiles along the reactor axial direction and enhance the availability of active sites for NH 3 synthesis. These results indicate that systematically designed reductant feed operations can improve NH 3 synthesis in a changing NO flow rate and provide an interpretable framework for the optimal NTA reaction processes.",
+  "abstract_source": "OpenAlex",
   "authors": [
    "Huichan Hwang",
    "Thossaporn Wijakmatee",
@@ -2300,8 +2301,8 @@
    "Tetsuya Nanba",
    "Hideyuki Matsumoto"
   ],
-  "brief_by": "glm-4.7-flash",
-  "brief_from": "title",
+  "brief_by": "glm-4-flash-250414",
+  "brief_from": "abstract",
   "brief_v": 4,
   "cross": false,
   "date": "2026-12",
@@ -2324,6 +2325,7 @@
   "why": [
    "NH3 synthesis"
   ],
+  "zh_brief": "研究对象为 NOx 到 NH3 的转化（NTA），在 Pt/TiO2 催化剂上通过实验和一维动态模拟研究 NO-CO-H2O-H2 反应，评估了不同条件下（200–300 °C）恒定、动态和多步还原剂进料对 NH3 产率的影响。多步还原剂进料在波动 NO 浓度下显著提高了 NH3 浓度和累积产量，在 200 °C、250 °C 和 300 °C 下分别增加 15.0%、3.9% 和 5.3%，同时保持约 87% 的还原剂供应效率，最大 NH3 产率达 96.3%，并抑制了副产物生成。",
   "zh_method": "未交代供热方式",
   "zh_obj": "过程待核实",
   "zh_title": "通过多级还原剂进料从尾气 NO 制备 NH3 的动态分析"
@@ -2600,14 +2602,14 @@
   "ab_source_checked_at": {
    "Crossref": "2026-12-10",
    "Europe PMC": "2026-12-10",
-   "OpenAlex": "2026-12-17"
+   "OpenAlex": "2026-12-18"
   },
   "ab_sources_checked": [
    "Crossref",
    "Europe PMC",
    "OpenAlex"
   ],
-  "ab_try": "2026-12-17",
+  "ab_try": "2026-12-18",
   "abstract": "",
   "authors": [
    "Daniela De Cata",
@@ -2705,7 +2707,7 @@
   "ab_result": "partial",
   "ab_source_checked_at": {
    "Crossref": "2026-12-16",
-   "OpenAlex": "2026-12-17",
+   "OpenAlex": "2026-12-18",
    "Semantic Scholar": "2026-12-16"
   },
   "ab_sources_checked": [
@@ -2713,7 +2715,7 @@
    "OpenAlex",
    "Semantic Scholar"
   ],
-  "ab_try": "2026-12-17",
+  "ab_try": "2026-12-18",
   "abstract": "",
   "authors": [
    "Shuyang Zhang",
@@ -2753,6 +2755,21 @@
   "zh_title": "闪蒸焦耳热驱动的城市生活垃圾焚烧飞灰同时解毒与石墨烯功能化"
  },
  "10.1016/j.cej.2026.185516": {
+  "ab_check_v": 2,
+  "ab_result": "not_found",
+  "ab_source_checked_at": {
+   "Crossref": "2026-12-18",
+   "Europe PMC": "2026-12-18",
+   "OpenAlex": "2026-12-18",
+   "Semantic Scholar": "2026-12-18"
+  },
+  "ab_sources_checked": [
+   "Crossref",
+   "Europe PMC",
+   "OpenAlex",
+   "Semantic Scholar"
+  ],
+  "ab_try": "2026-12-18",
   "abstract": "",
   "authors": [
    "Sara Garcia-Ballesteros",
@@ -2795,14 +2812,14 @@
   "ab_source_checked_at": {
    "Crossref": "2026-12-05",
    "Europe PMC": "2026-12-07",
-   "OpenAlex": "2026-12-17"
+   "OpenAlex": "2026-12-18"
   },
   "ab_sources_checked": [
    "Crossref",
    "Europe PMC",
    "OpenAlex"
   ],
-  "ab_try": "2026-12-17",
+  "ab_try": "2026-12-18",
   "abstract": "",
   "authors": [
    "Meghana Idamakanti",
@@ -3096,6 +3113,21 @@
   "zh_title": "单斜 WO3 上依赖晶面的氮还原：对中间体稳定化和竞争性氢吸附的见解"
  },
  "10.1016/j.electacta.2026.150658": {
+  "ab_check_v": 2,
+  "ab_result": "not_found",
+  "ab_source_checked_at": {
+   "Crossref": "2026-12-18",
+   "Europe PMC": "2026-12-18",
+   "OpenAlex": "2026-12-18",
+   "Semantic Scholar": "2026-12-18"
+  },
+  "ab_sources_checked": [
+   "Crossref",
+   "Europe PMC",
+   "OpenAlex",
+   "Semantic Scholar"
+  ],
+  "ab_try": "2026-12-18",
   "abstract": "",
   "authors": [
    "Jiahui Liu",
@@ -3271,6 +3303,21 @@
   "zh_title": "外加热氨分解反应器中尺度依赖催化剂几何形状性能的多尺度 CFD 研究"
  },
  "10.1016/j.fuel.2026.142787": {
+  "ab_check_v": 2,
+  "ab_result": "not_found",
+  "ab_source_checked_at": {
+   "Crossref": "2026-12-18",
+   "Europe PMC": "2026-12-18",
+   "OpenAlex": "2026-12-18",
+   "Semantic Scholar": "2026-12-18"
+  },
+  "ab_sources_checked": [
+   "Crossref",
+   "Europe PMC",
+   "OpenAlex",
+   "Semantic Scholar"
+  ],
+  "ab_try": "2026-12-18",
   "abstract": "",
   "authors": [
    "Ava N Nair",
@@ -3461,7 +3508,7 @@
   "ab_result": "partial",
   "ab_source_checked_at": {
    "Crossref": "2026-12-16",
-   "OpenAlex": "2026-12-17",
+   "OpenAlex": "2026-12-18",
    "Semantic Scholar": "2026-12-16"
   },
   "ab_sources_checked": [
@@ -3469,7 +3516,7 @@
    "OpenAlex",
    "Semantic Scholar"
   ],
-  "ab_try": "2026-12-17",
+  "ab_try": "2026-12-18",
   "abstract": "",
   "authors": [
    "Akhil Penmathsa",
@@ -3513,14 +3560,14 @@
   "ab_source_checked_at": {
    "Crossref": "2026-12-12",
    "Europe PMC": "2026-12-12",
-   "OpenAlex": "2026-12-17"
+   "OpenAlex": "2026-12-18"
   },
   "ab_sources_checked": [
    "Crossref",
    "Europe PMC",
    "OpenAlex"
   ],
-  "ab_try": "2026-12-17",
+  "ab_try": "2026-12-18",
   "abstract": "",
   "authors": [
    "Hafiz A. Ahmed",
@@ -3657,10 +3704,10 @@
  },
  "10.1016/j.jaap.2026.108345": {
   "ab_check_v": 2,
-  "ab_result": "retry",
+  "ab_result": "partial",
   "ab_source_checked_at": {
    "Crossref": "2026-12-17",
-   "OpenAlex": "2026-12-17",
+   "OpenAlex": "2026-12-18",
    "Semantic Scholar": "2026-12-17"
   },
   "ab_sources_checked": [
@@ -3668,7 +3715,7 @@
    "OpenAlex",
    "Semantic Scholar"
   ],
-  "ab_try": "2026-12-17",
+  "ab_try": "2026-12-18",
   "abstract": "",
   "authors": [
    "Tong Xiao",
@@ -4492,14 +4539,14 @@
   "ab_source_checked_at": {
    "Crossref": "2026-12-08",
    "Europe PMC": "2026-12-08",
-   "OpenAlex": "2026-12-17"
+   "OpenAlex": "2026-12-18"
   },
   "ab_sources_checked": [
    "Crossref",
    "Europe PMC",
    "OpenAlex"
   ],
-  "ab_try": "2026-12-17",
+  "ab_try": "2026-12-18",
   "abstract": "",
   "authors": [
    "Wenzheng Yang",
@@ -4542,7 +4589,7 @@
   "ab_source_checked_at": {
    "Crossref": "2026-12-03",
    "Europe PMC": "2026-12-10",
-   "OpenAlex": "2026-12-17",
+   "OpenAlex": "2026-12-18",
    "Semantic Scholar": "2026-12-03"
   },
   "ab_sources_checked": [
@@ -4551,7 +4598,7 @@
    "OpenAlex",
    "Semantic Scholar"
   ],
-  "ab_try": "2026-12-17",
+  "ab_try": "2026-12-18",
   "abstract": "",
   "authors": [
    "Hyun A Cho",
