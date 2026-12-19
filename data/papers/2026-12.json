@@ -2806,6 +2806,44 @@
   "zh_obj": "电化学硝酸盐还原",
   "zh_title": "受硬度驱动的基质限制影响的电化学硝酸盐制氨转化的受控评估，在模拟反渗透浓水中"
  },
+ "10.1016/j.cej.2026.185583": {
+  "abstract": "",
+  "authors": [
+   "Bhumana Teressa",
+   "Varun Subramanian",
+   "Shauvik De",
+   "Alexander P. van Bavel",
+   "Rene Bos",
+   "Himanshu Goyal"
+  ],
+  "brief_by": "glm-4.7-flash",
+  "brief_from": "title",
+  "brief_v": 4,
+  "cross": false,
+  "date": "2026-12",
+  "doi": "10.1016/j.cej.2026.185583",
+  "first_seen": "2026-12-19T02:04:54Z",
+  "id": "10.1016/j.cej.2026.185583",
+  "kind": "journal",
+  "origin": "日常",
+  "score": 18,
+  "source": "Chemical Engineering Journal",
+  "tier": "transferable",
+  "title": "Design and scale-up investigation of a Joule-heated steam methane reforming reactor using first principles",
+  "top": false,
+  "topics": [
+   "joule"
+  ],
+  "url": "https://doi.org/10.1016/j.cej.2026.185583",
+  "via": "Crossref",
+  "watch": [],
+  "why": [
+   "Joule-heat"
+  ],
+  "zh_method": "反应阶段焦耳/电阻供热",
+  "zh_obj": "其他催化反应",
+  "zh_title": "基于第一性原理设计的闪蒸焦耳加热蒸汽甲烷重整反应器及其放大研究"
+ },
  "10.1016/j.ces.2026.125783": {
   "ab_check_v": 2,
   "ab_result": "partial",
@@ -4386,6 +4424,56 @@
   "zh_obj": "制氨路线未明确",
   "zh_title": "使用 ORC/TEG 和高压 PEM 电解槽堆的废热驱动氢和氨生产系统的技术经济评估"
  },
+ "10.1016/j.rechem.2026.104175": {
+  "ab_check_v": 2,
+  "ab_result": "retry",
+  "ab_source_checked_at": {
+   "Europe PMC": "2026-12-19",
+   "OpenAlex": "2026-12-19"
+  },
+  "ab_sources_checked": [
+   "Europe PMC",
+   "OpenAlex"
+  ],
+  "ab_try": "2026-12-19",
+  "abstract": "",
+  "authors": [
+   "Adewale K. Ipadeola",
+   "Belal Salah",
+   "Adesola S. Adeyemi",
+   "A. Anto Jeffery",
+   "Zhongmin Wang",
+   "Muhammad-Sadeeq Balogun",
+   "Aboubakr M. Abdullah"
+  ],
+  "brief_by": "glm-4.7-flash",
+  "brief_from": "title",
+  "brief_v": 4,
+  "cross": false,
+  "date": "2026-12",
+  "doi": "10.1016/j.rechem.2026.104175",
+  "first_seen": "2026-12-19T02:04:54Z",
+  "id": "10.1016/j.rechem.2026.104175",
+  "kind": "journal",
+  "origin": "日常",
+  "score": 9,
+  "source": "Results in Chemistry",
+  "tier": "background",
+  "title": "Electronic coupling in Fe–M (M=Cu, Ag, Mo) nanoparticles embedded in biomass-derived porous carbon for ambient electrochemical nitrogen reduction",
+  "top": false,
+  "topics": [
+   "nh3"
+  ],
+  "url": "https://doi.org/10.1016/j.rechem.2026.104175",
+  "via": "Crossref",
+  "watch": [],
+  "why": [
+   "electrochemical nitrogen reduction"
+  ],
+  "zh_method": "电化学驱动，不等于床层焦耳热",
+  "zh_obj": "电化学氮还原；涉及Fe/铁体系、碳材料",
+  "zh_title": "生物质衍生多孔碳中嵌入 Fe-M（M=Cu, Ag, Mo）纳米颗粒用于常温电化学氮还原的电子耦合研究"
+ },
  "10.1016/j.scib.2026.12.028": {
   "ab_check_v": 2,
   "ab_result": "not_found",
@@ -4972,6 +5060,45 @@
   "zh_method": "等离子体驱动",
   "zh_obj": "等离子体制氨",
   "zh_title": "使用放电N2等离子体电子能量分布研究氮分解：通过等离子体/液体反应增加氨合成"
+ },
+ "10.1021/acs.jpclett.6c03468": {
+  "abstract": "Abstract Accurately describing the electrified solid–liquid interface remains a major challenge in computational electrochemistry, limiting mechanistic understanding of the nitrogen reduction reaction (NRR). Here, we combine a grand canonical deep potential framework with hybrid Monte Carlo and path-integral sampling to investigate the first protonation step (*NN + H+ + e– → *NNH) of NRR on Ru-N4-C under constant-potential conditions. The simulation shows potential-dependent interfacial solvent reorganization, including water-dipole reorientation and changes in local hydrogen-bond structure, accompanied by remarkable charge-potential response and changes in the free-energy landscape of the reaction. Across the sampled potential range of 0 to −1.0 V vs SHE, the free-energy barrier of forming *NNH decreases by approximately 0.2 eV, while the produced *NNH state retains its weak-stability characteristics with a small or absent reverse barrier to go back to the reactant state. Nuclear quantum effects further reduce the forward free energy cost by about 0.1 eV. Replacing the transferring proton with deuterium gives an estimated kinetic isotope effect of approximately 2 at 300 K, suggesting that tunneling might only play a minor role in the observed quantum correction. These results provide a picture of dynamically coupled electron, solvent, and potential and of how nuclear quantum effects influence this key step of NRR.",
+  "authors": [
+   "Bowen Zhang",
+   "Pengchao Zhang",
+   "Menglin Sun",
+   "Bin Jin",
+   "Shenzhen Xu",
+   "Xuefei Xu"
+  ],
+  "brief_by": "glm-4.7-flash",
+  "brief_from": "abstract",
+  "brief_v": 4,
+  "cross": false,
+  "date": "2026-12-18",
+  "doi": "10.1021/acs.jpclett.6c03468",
+  "first_seen": "2026-12-19T02:04:54Z",
+  "id": "10.1021/acs.jpclett.6c03468",
+  "kind": "journal",
+  "origin": "日常",
+  "score": 9,
+  "source": "The Journal of Physical Chemistry Letters",
+  "tier": "background",
+  "title": "Unraveling Solvent Reorganization and Nuclear Quantum Effects in Electrocatalytic Nitrogen Reduction via Grand Canonical Deep Potential Molecular Simulations",
+  "top": false,
+  "topics": [
+   "nh3"
+  ],
+  "url": "https://doi.org/10.1021/acs.jpclett.6c03468",
+  "via": "Crossref",
+  "watch": [],
+  "why": [
+   "nitrogen reduction reaction"
+  ],
+  "zh_brief": "利用 Grand Canonical Deep Potential 框架结合混合蒙特卡洛和路径积分采样，在恒电位条件下研究了 Ru-N4-C 上 NRR 的质子化步骤。模拟显示在 0 到 −1.0 V vs SHE 范围内，形成 *NNH 的自由能垒降低了约 0.2 eV，核量子效应进一步降低了约 0.1 eV 的正向自由能成本，且 *NNH 状态保持弱稳定性。",
+  "zh_method": "电化学驱动，不等于床层焦耳热",
+  "zh_obj": "电化学氮还原；涉及Ru/钌体系",
+  "zh_title": "Grand Canonical Deep Potential 分子模拟揭示电催化氮还原中的溶剂重排与核量子效应"
  },
  "10.1021/acs.langmuir.6c04555": {
   "abstract": "Abstract Metal-free carbon nitride (CN) intrinsically suffers from electron localization arising from pz orbital overlap, resulting in inefficient charge separation and sluggish photocatalytic nitrate reduction kinetics. Herein, an intramolecular ternary homojunction is rationally engineered through the in situ thermal copolymerization of 2-aminopyridine, nicotinic acid, and urea. The resulting architecture integrates pristine heptazine-based unique carbon nitride (UCN), pyridine-functionalized UCN, and niacin-incorporated UCN into a compact multicomponent system. The synergistic coupling of edge functionalization and the ternary homojunction effectively delocalizes electrons, regulates the local electronic structure, and promotes multistep directional charge migration, thereby substantially accelerating charge separation and interfacial reaction kinetics. Consequently, the optimized A/NUCN-25 with high crystallinity achieves an NH3 production rate of 0.56 mmol gcat–1 h–1, with an NH3 selectivity as high as 98% and an apparent quantum efficiency of 8.56% at 420 nm. Notably, the catalyst maintains good activity under unconcentrated natural sunlight, demonstrating the practical applicability of this strategy. This work demonstrates an effective molecular engineering strategy to overcome electron localization in carbon nitride, providing a promising platform for efficient solar-driven nitrate-to-ammonia conversion.",
