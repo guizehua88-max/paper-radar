@@ -2135,7 +2135,7 @@
    "OpenAlex"
   ],
   "ab_try": "2026-12-18",
-  "abstract": "",
+  "abstract": "The growing integration of intermittent renewables such as wind and solar makes effective energy storage and utilization essential for grid stability. In current literature, little attention has been given to how electrochemical systems (e.g. electrolysers) and electrothermal reactors respond to fluctuating power inputs typical of renewable energy sources. Their responsive ability to efficiently convert highly volatile energy inputs over extended duration remains largely unexplored. This challenge is poised to become increasingly significant as countries accelerate the deployment of renewables, necessitating energy systems that are not only efficient but also inherently adaptable to variability. To address this, we present an integrated approach that merges a Ni ALD CeO 2 /C surface-engineered catalyst prepared by selective vapor deposition with a localized Joule heating graphene architecture. This configuration enables steam methanol reforming, a reaction that converts methanol and steam to hydrogen and carbon dioxide (with low concentrations of carbon monoxide) with time constants of ~10 s, achieving near-instantaneous thermal responsiveness suitable for highly volatile renewable power inputs. Furthermore, the Ni ALD CeO 2 /C catalyst exhibits a 100-fold enhancement in steam methanol reforming activity compared with its CeO 2 /C counterpart when extrapolating the CO 2 rate Arrhenius profile to 324 °C, demonstrating the significant catalytical benefit of Ni addition through atomic layer deposition under differential conditions. Both Ni ALD CeO 2 /C and CeO 2 /C exhibit a temperature-dependent electrical resistance characteristic of semiconducting materials, enabling direct control of reactor temperature through electrical power input.",
   "authors": [
    "Joseph Jolley",
    "Ning Wang",
@@ -2701,6 +2701,55 @@
   "zh_method": "电化学驱动，不等于床层焦耳热",
   "zh_obj": "电化学硝酸盐还原",
   "zh_title": "协同硼掺杂和 Co2+ 富集在 Co3O4/TiO2 纳米管阵列中用于高效的硝酸盐至氨电催化"
+ },
+ "10.1016/j.cej.2026.185439": {
+  "ab_check_v": 2,
+  "ab_result": "partial",
+  "ab_source_checked_at": {
+   "Europe PMC": "2026-12-19",
+   "OpenAlex": "2026-12-19"
+  },
+  "ab_sources_checked": [
+   "Europe PMC",
+   "OpenAlex"
+  ],
+  "ab_try": "2026-12-19",
+  "abstract": "",
+  "authors": [
+   "Zheming Feng",
+   "Shuai Zhang",
+   "Kang Du",
+   "Xinru Lin",
+   "Xinyuan Yang",
+   "Peng Song"
+  ],
+  "brief_by": "glm-4.7-flash",
+  "brief_from": "title",
+  "brief_v": 4,
+  "cross": false,
+  "date": "2026-12-16",
+  "doi": "10.1016/j.cej.2026.185439",
+  "first_seen": "2026-12-19T15:54:50Z",
+  "id": "10.1016/j.cej.2026.185439",
+  "kind": "journal",
+  "origin": "日常",
+  "score": 18,
+  "source": "Chemical Engineering Journal",
+  "tier": "transferable",
+  "title": "Pd nanoparticle-decorated MoO3 nanobands via ALD: A promising candidate for trimethylamine detection",
+  "top": false,
+  "topics": [
+   "ald"
+  ],
+  "url": "https://doi.org/10.1016/j.cej.2026.185439",
+  "via": "OpenAlex",
+  "watch": [],
+  "why": [
+   "ALD"
+  ],
+  "zh_method": "未交代供热方式",
+  "zh_obj": "材料制备/结构调控",
+  "zh_title": "Pd 纳米粒子通过原子层沉积装饰的 MoO3 纳米带：一种用于三甲胺检测的有前景的候选材料"
  },
  "10.1016/j.cej.2026.185488": {
   "ab_check_v": 2,
@@ -4389,6 +4438,56 @@
   "zh_obj": "电化学硝酸盐还原",
   "zh_title": "用于高效电催化硝酸盐还原的多级筛选TM@C8N8单原子催化剂：电子结构见解与机器学习描述符"
  },
+ "10.1016/j.nanoen.2026.112716": {
+  "ab_check_v": 2,
+  "ab_result": "partial",
+  "ab_source_checked_at": {
+   "Europe PMC": "2026-12-19",
+   "OpenAlex": "2026-12-19"
+  },
+  "ab_sources_checked": [
+   "Europe PMC",
+   "OpenAlex"
+  ],
+  "ab_try": "2026-12-19",
+  "abstract": "",
+  "authors": [
+   "Songhao Yu",
+   "Juanjuan Huo",
+   "Chengjian Xiao",
+   "Yihao Liu",
+   "Mingjin Cui",
+   "Yuhai Dou",
+   "Wenxian Li",
+   "Hua-Kun Liu",
+   "Zhongchao Bai",
+   "Riyue Ge",
+   "Shi Xue Dou"
+  ],
+  "cross": false,
+  "date": "2026-12-16",
+  "doi": "10.1016/j.nanoen.2026.112716",
+  "first_seen": "2026-12-19T15:54:50Z",
+  "id": "10.1016/j.nanoen.2026.112716",
+  "kind": "journal",
+  "origin": "日常",
+  "score": 9,
+  "source": "Nano Energy",
+  "tier": "background",
+  "title": "Embedded alloy–oxide interfaces enable efficient nitrate-to-ammonia electrosynthesis in neutral/alkaline media via interfacial hydrogen spillover",
+  "top": false,
+  "topics": [
+   "nh3"
+  ],
+  "url": "https://doi.org/10.1016/j.nanoen.2026.112716",
+  "via": "OpenAlex",
+  "watch": [],
+  "why": [
+   "nitrate-to-ammonia"
+  ],
+  "zh_method": "电化学驱动，不等于床层焦耳热",
+  "zh_obj": "电化学硝酸盐还原"
+ },
  "10.1016/j.psep.2026.109973": {
   "ab_check_v": 2,
   "ab_result": "partial",
@@ -4685,6 +4784,53 @@
   "zh_method": "未交代供热方式",
   "zh_obj": "制氨路线未明确",
   "zh_title": "高海拔和氮输入对高山草甸自生固氮的升温抑制"
+ },
+ "10.1016/j.solidstatesciences.2026.108597": {
+  "ab_check_v": 2,
+  "ab_result": "partial",
+  "ab_source_checked_at": {
+   "Europe PMC": "2026-12-19",
+   "OpenAlex": "2026-12-19"
+  },
+  "ab_sources_checked": [
+   "Europe PMC",
+   "OpenAlex"
+  ],
+  "ab_try": "2026-12-19",
+  "abstract": "",
+  "authors": [
+   "Ziyan Zhang",
+   "Zhihua Liu",
+   "Xiangfeiyi Yu",
+   "Feifei Tao"
+  ],
+  "brief_by": "glm-4.7-flash",
+  "brief_from": "title",
+  "brief_v": 4,
+  "cross": false,
+  "date": "2026-12-16",
+  "doi": "10.1016/j.solidstatesciences.2026.108597",
+  "first_seen": "2026-12-19T15:54:50Z",
+  "id": "10.1016/j.solidstatesciences.2026.108597",
+  "kind": "journal",
+  "origin": "日常",
+  "score": 9,
+  "source": "Solid State Sciences",
+  "tier": "background",
+  "title": "g-C3N4 quantum dots modified CuO/ZnO hollow microspheres for boosting photocatalytic nitrogen fixation",
+  "top": false,
+  "topics": [
+   "nh3"
+  ],
+  "url": "https://doi.org/10.1016/j.solidstatesciences.2026.108597",
+  "via": "OpenAlex",
+  "watch": [],
+  "why": [
+   "nitrogen fixation"
+  ],
+  "zh_method": "未交代供热方式",
+  "zh_obj": "制氨路线未明确",
+  "zh_title": "g-C3N4 量子点修饰的 CuO/ZnO 空心微球用于增强光催化氮固定"
  },
  "10.1016/j.surfin.2026.111478": {
   "ab_check_v": 2,
