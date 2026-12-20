@@ -1391,6 +1391,43 @@
   "zh_obj": "生物固氮（非气相热催化）",
   "zh_title": "迈向纳米酶固氮：从氮酶原理到理性设计"
  },
+ "10.1002/fuce.70194": {
+  "abstract": "ABSTRACT The utilization and mechanistic understanding of facet effects in Cu‐based nitrate reduction (NO 3 RR) electrocatalysts have largely focused on low‐index surfaces. High‐index Cu facets expand the range of surface structures available for catalyst design, yet their catalytic potential remains insufficiently understood. Herein, we employed grand‐canonical density functional theory (GC‐DFT) with implicit continuum solvation model to systematically evaluate NO 3 RR on seven representative high‐index Cu facets under constant potential condition in alkaline media. All seven facets exhibit stronger nitrate adsorption than low‐index Cu surfaces and generally retain favorable adsorption to more negative potentials. On the basis of thermodynamic, kinetic, and competitive adsorption analyses, Cu(2 1 0) was identified as the most promising facet for ammonia production. Cu(2 1 0) combines relatively positive ammonia onset potentials with both low O‐site and N‐site * NO hydrogenation barriers. It maintains its nitrate adsorption advantage over * H to the most negative potential of −0.65 V versus reversible hydrogen electrode (RHE), yielding the widest predicted O‐site and N‐site reaction windows of 0.50 and 0.65 V, as well as the second widest concerted reaction window of 0.96 V. Particles enclosed by {2 1 0} alone or combined with {1 0 0} are further proposed as promising candidate designs through Wulff constructions, providing theoretical guidance for future development of Cu‐based NO 3 RR catalysts.",
+  "authors": [
+   "Yangge Guo",
+   "Bingsheng Liu",
+   "Xiaohui Yan",
+   "Xianglong Luo"
+  ],
+  "brief_by": "glm-4.7-flash",
+  "brief_from": "abstract",
+  "brief_v": 4,
+  "cross": false,
+  "date": "2026-12",
+  "doi": "10.1002/fuce.70194",
+  "first_seen": "2026-12-20T16:10:08Z",
+  "id": "10.1002/fuce.70194",
+  "kind": "journal",
+  "origin": "日常",
+  "score": 9,
+  "source": "Fuel Cells",
+  "tier": "background",
+  "title": "Nitrate Reduction to Ammonia on High‐Index Copper Surfaces: A Constant Potential First‐Principles Study",
+  "top": false,
+  "topics": [
+   "nh3"
+  ],
+  "url": "https://doi.org/10.1002/fuce.70194",
+  "via": "Crossref",
+  "watch": [],
+  "why": [
+   "ammonia production"
+  ],
+  "zh_brief": "利用巨正则密度泛函理论在碱性介质恒电位条件下系统评估了七种高指数铜晶面上的硝酸盐还原反应。研究发现所有高指数晶面对硝酸盐的吸附均强于低指数铜表面，其中Cu(2 1 0)晶面表现出最有利的氨生成起始电位和较低的氢化能垒，预测反应窗口分别为0.50 V和0.65 V。基于伍尔夫构建法提出的仅由{2 1 0}或{2 1 0}与{1 0 0}包围的颗粒结构被确认为极具潜力的催化剂设计候选。",
+  "zh_method": "电化学驱动，不等于床层焦耳热",
+  "zh_obj": "电化学硝酸盐还原",
+  "zh_title": "碱性介质中恒电位下高指数铜表面硝酸盐还原制氨：第一性原理研究"
+ },
  "10.1002/jegt.70074": {
   "abstract": "ABSTRACT Decarbonising energy‐intensive sectors necessitates carbon‐free fuels and combustors capable of accommodating wide variations in fuel properties and reactivity. Depending on the application, promising chemical energy vectors include hydrogen and ammonia. Although hydrogen offers high reactivity and near‐zero carbon emissions at the point of use, it introduces challenges regarding flashback propensity, lean thermoacoustic susceptibility and storage/transport logistics. Conversely, ammonia is carbon‐free, liquid‐storable and easily transported, yet is characterised by slow reaction kinetics, low extinction limits and elevated emissions due to fuel‐bound nitrogen. Partial cracking of to / upstream of the combustor can combine the advantages of both: the added enhances ignition, flame stabilisation and lift‐off resistance, wherein the cracking ratio serves as a tunable parameter to balance reactivity, stability and safety alongside injector design and swirl/staging strategies. This work delineates how the cracking ratio modifies the stability envelope, encompassing flashback/blowout limits and susceptibility to limit cycles and mode switching, by linking heat‐release dynamics to acoustic coupling in a model combustor fuelled by / blends.",
   "authors": [
@@ -5164,6 +5201,45 @@
   "zh_method": "电化学驱动，不等于床层焦耳热",
   "zh_obj": "电化学氮还原；涉及Ru/钌体系",
   "zh_title": "电催化氨氧化：钌多吡啶配合物的经验教训"
+ },
+ "10.1021/acs.energyfuels.6c05119": {
+  "abstract": "The transition toward sustainable energy and low-carbon chemical technologies requires reaction platforms that overcome kinetic and mass-transfer limitations while reducing energy demand. Water microdroplets provide an unconventional reaction environment in which gas−liquid interfacial effects can create physicochemical conditions distinct from those of bulk water. This review examines microdroplets as a platform for sustainable energy conversion and fuel-related chemistry, focusing on interfacial mechanisms, reaction pathways, applications, and engineering constraints. Depending on droplet-generation method and formulation, these systems can exhibit large interfacial areas, nonequilibrium charging, evaporative concentration, and short residence times, which may influence local electric fields, reactive oxygen species (ROS) formation, and reaction kinetics. Accordingly, microdroplet-driven chemistry is discussed in terms of electric-field-dominated, radical-mediated, and interface-governed selective transformations, with recognition that these categories can overlap. Energy and fuel applications include hydrogen production from ammonia and liquid organic hydrogen carriers, methane conversion, and nitrogen fixation, alongside pollutant treatment and organic synthesis. Importantly, this review distinguishes reaction-rate enhancement from process-level sustainability. Although microdroplets can accelerate selected reactions and reduce reliance on conventional catalysts or reagents, droplet generation requires energy, while low throughput, nozzle instability, solvent loss, and dilute-product separation impose process penalties. An integrated energy and engineering framework therefore considers process-level net energy balances and a screening-level process energy-benefit ratio (EBR), alongside throughput, separation burden, and system-level emissions, to assess practical scalability. The analysis identifies potential niches in intensified energy conversion, distributed hydrogen generation, targeted pollutant treatment, and selected high-value chemical transformations, while defining the evidence and engineering requirements that must be met before broader deployment can be justified.",
+  "authors": [
+   "Xinying Liu",
+   "Xinyu Jiao",
+   "Haoran Yan",
+   "Huanhuan Li",
+   "Zhang Shu",
+   "Yong Dong Huang"
+  ],
+  "brief_by": "glm-4.7-flash",
+  "brief_from": "abstract",
+  "brief_v": 4,
+  "cross": false,
+  "date": "2026-12-21",
+  "doi": "10.1021/acs.energyfuels.6c05119",
+  "first_seen": "2026-12-20T16:10:08Z",
+  "id": "10.1021/acs.energyfuels.6c05119",
+  "kind": "journal",
+  "origin": "日常",
+  "score": 6,
+  "source": "Energy & Fuels",
+  "tier": "background",
+  "title": "Water Microdroplets as a Field-Driven Platform for Sustainable Energy Conversion and Fuel-Related Chemistry: Mechanisms, Applications, and Engineering Boundaries",
+  "top": false,
+  "topics": [
+   "nh3"
+  ],
+  "url": "https://doi.org/10.1021/acs.energyfuels.6c05119",
+  "via": "OpenAlex",
+  "watch": [],
+  "why": [
+   "nitrogen fixation"
+  ],
+  "zh_brief": "综述了水微液滴作为可持续能源转换和燃料化学平台的特性，重点探讨了界面效应、反应路径及工程限制。微液滴系统可产生非平衡带电、蒸发浓缩和短停留时间等独特条件，从而影响局部电场、活性氧物种生成及反应动力学。文章讨论了电场主导、自由基介导和界面控制的选择性转化机制，涵盖氨制氢、甲烷转化及氮固定等应用，并强调了需从过程级净能量平衡角度评估其可持续性。",
+  "zh_method": "电场辅助，未证实焦耳供热",
+  "zh_obj": "制氨路线未明确",
+  "zh_title": "水微液滴作为可持续能源转换和燃料相关化学的场驱动平台：机理、应用与工程边界"
  },
  "10.1021/acs.est.6c09681": {
   "abstract": "Abstract The cocontamination of high-concentration ammonia nitrogen and heavy metal ions in industrial wastewater poses a long-standing challenge for environmental remediation. Herein, we revealed that coexisting metal ions (e.g., Cu, Co, Ni) and NH3 molecules could be repurposed as efficient interfacial redox shuttles to accelerate photoelectrochemical (PEC) ammonia decomposition on semiconductor photoanodes. By forming metal-NH3 complexes in the electrolyte, these species rapidly captured photogenerated holes from the photoanode surface and were oxidized to high-valent metal intermediates (e.g., CuIII, CoIV, NiIV), thereby alleviating the intrinsic mismatch between the short lifetime of holes and the sluggish kinetics of multistep ammonia oxidation reaction (AOR). Consequently, the interfacial charge transfer efficiency of the photoanode increased from 24% to 91%, accompanied by up to a 6.6-fold enhancement in N2 production rate for metal-assisted AOR. This high-valent metal-NH3 complex strategy was further applied to treat real industrial wastewater, achieving 92% NH3 removal (from 2510 to 213 mg L–1 as N) and thus enabling a pretreatment step for downstream biological degradation. These findings offer a promising “waste-to-treat-waste” strategy for NH3-rich wastewater remediation.",

@@ -43,16 +43,6 @@
  "cloud_imported": "2026-10-28T22:01:44Z",
  "history": [
   {
-   "at": "2026-11-20T03:57:35Z",
-   "errors": {
-    "补摘要": "部分请求失败（其余正常）：Semantic Scholar、Europe PMC"
-   },
-   "new": 3,
-   "push": [
-    "serverchan:ok"
-   ]
-  },
-  {
    "at": "2026-11-20T19:07:01Z",
    "errors": {
     "补摘要": "部分请求失败（其余正常）：Semantic Scholar"
@@ -615,26 +605,32 @@
    "push": [
     "serverchan:ok"
    ]
+  },
+  {
+   "at": "2026-12-20T16:10:08Z",
+   "errors": {
+    "补摘要": "部分请求失败（其余正常）：Semantic Scholar"
+   },
+   "new": 2,
+   "push": []
   }
  ],
  "initialized": true,
  "last_daily_status": {
-  "at": "2026-12-20T01:52:38Z",
-  "push": [
-   "serverchan:ok"
-  ],
+  "at": "2026-12-20T16:10:08Z",
+  "push": [],
   "sources": {
    "Crossref": {
     "calls": 20,
     "err": "",
     "fails": 0,
-    "n": 1037
+    "n": 1047
    },
    "OpenAlex": {
     "calls": 12,
     "err": "",
     "fails": 0,
-    "n": 34
+    "n": 35
    },
    "RSS · Advanced Energy Materials": {
     "calls": 1,
@@ -646,13 +642,13 @@
     "calls": 1,
     "err": "",
     "fails": 0,
-    "n": 300
+    "n": 380
    },
    "RSS · Advanced Materials": {
     "calls": 1,
     "err": "",
     "fails": 0,
-    "n": 302
+    "n": 352
    },
    "RSS · Angewandte Chemie": {
     "calls": 1,
@@ -766,17 +762,17 @@
     "calls": 1,
     "err": "部分请求失败（其余正常）：Semantic Scholar",
     "fails": 0,
-    "n": 226
+    "n": 240
    }
   },
-  "中文简介": "新写 0 篇",
+  "中文简介": "新写 2 篇",
   "新增相关": 2,
   "模式": "日常",
-  "补摘要": "226/482",
-  "达到推送标准": 1
+  "补摘要": "240/486",
+  "达到推送标准": 0
  },
  "last_push_at": "2026-12-20T01:52:38Z",
- "last_run": "2026-12-20T01:52:38Z",
+ "last_run": "2026-12-20T16:10:08Z",
  "rebackfill": {
   "done": [
    "2024-01",
