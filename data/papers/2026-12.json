@@ -897,6 +897,92 @@
   "zh_obj": "电化学硝酸盐还原；涉及Ru/钌体系",
   "zh_title": "共价有机框架集成调节活性氢用于选择性尿素电合成"
  },
+ "10.1002/anie.4714003": {
+  "abstract": "A light-driven nitrogenase platform was created by engineering a surface-accessible cofactor-binding site into BchNB of protochlorophyllide-oxidoreductase. Photoexcited protochlorophyllide delivers electrons through the native [Fe 4 S 4 ] cluster to a surface-bound L- or M-cluster, enabling ATP-independent reduction of N 2 to NH 4 + and providing a modular framework for coupling light harvesting to nitrogenase catalysis. ABSTRACT Biological nitrogen fixation and chlorophyll biosynthesis share remarkable evolutionary and structural homologies, highlighting dark-operative protochlorophyllide oxidoreductase (DPOR) as an attractive scaffold for engineering light-driven nitrogenase activity. However, previous work revealed steric constraints between the photosensitizer protochlorophyllide (Pchlide) and nitrogenase cofactors that hindered functional photochemical electron relays. Here, we report the engineering of a surface-exposed cofactor-binding site in DPOR (BchNB) by transplanting a cysteine-containing surface loop from NifEN. The resulting variant (BchNB S2 ) spatially separates Pchlide from an L- or M-cluster while establishing an internal electron relay. Spectroscopic analyses confirm that photoexcited electrons from Pchlide flow through the native [Fe 4 S 4 ] cluster to the surface-bound nitrogenase cofactor. Moreover, upon illumination, this hybrid enzyme drives ATP-independent, light-powered reduction of 15 N 2 to 15 NH 4 + without requiring an obligate reductase. This work establishes a modular platform for coupling photosynthetic light harvesting with nitrogenase catalysis, opening opportunities for the further development of light-driven biological nitrogen fixation.",
+  "authors": [
+   "Chi Chung Lee",
+   "Yimo Yang",
+   "Steve Ortiz",
+   "David M. Dinh",
+   "Yilin Hu",
+   "Markus W. Ribbe"
+  ],
+  "brief_by": "glm-4.7-flash",
+  "brief_from": "abstract",
+  "brief_v": 4,
+  "cross": false,
+  "date": "2026-12-20",
+  "doi": "10.1002/anie.4714003",
+  "first_seen": "2026-12-21T20:15:33Z",
+  "id": "10.1002/anie.4714003",
+  "kind": "journal",
+  "origin": "日常",
+  "score": 13,
+  "source": "Angewandte Chemie",
+  "tier": "background",
+  "title": "Rewiring a DPOR Scaffold With a Surface Nitrogenase Cofactor Site for Photochemical Dinitrogen Reduction",
+  "top": true,
+  "topics": [
+   "nh3"
+  ],
+  "url": "https://doi.org/10.1002/anie.4714003",
+  "via": "RSS·Angewandte Chemie",
+  "watch": [],
+  "why": [
+   "nitrogen fixation"
+  ],
+  "zh_brief": "通过在原叶绿素脱饱和酶的BchNB位点引入表面可接近的辅因子结合位点，构建了光驱动氮酶平台。光激发的原叶绿素通过[Fe4S4]簇向表面结合的L-或M簇传递电子，实现了ATP非依赖性的N2还原为NH4+。",
+  "zh_method": "未交代供热方式",
+  "zh_obj": "生物固氮（非气相热催化）；涉及Fe/铁体系"
+ },
+ "10.1002/anie.5722619": {
+  "abstract": "Molybdenum (Mo) nitrogenase NifDK of Rhodobacter capsulatus can harbor three different active-site clusters. Depending on the prevalence of Mo and the maturase NifEN, NifDK harbors the [Fe 8 S 9 C] L-cluster, the FeMo cluster, or the conventional FeMoco. Each variant has different catalytic properties. These findings explain discoveries of maturase-deficient organisms, suggest a stepwise nitrogenase evolution and simplify a minimal nitrogenase. ABSTRACT The rise of the molybdenum (Mo)-nitrogenase represents a key step in the evolution of life, enabling nitrogen (N 2 )-fixation and providing organisms access to this central element. Conventionally, the Mo-nitrogenase cofactor maturation proceeds via the NifB-produced [Fe 8 S 9 C] L-cluster to the [MoFe 7 S 9 C-( R -homocitrate)] FeMo-cofactor (FeMoco), formed on the NifEN-maturase, which is finally transferred to the Mo-nitrogenase. However, several bacteria do not harbor NifEN-maturase genes, suggesting that FeMoco can be formed without NifEN-maturase. Here, we show that, upon NifEN-maturase deletion, a diminished level of biological N 2 -fixation is retained in Rhodobacter capsulatus . Activities, biochemical, and structural analyses show a previously unanticipated maturase activity of the Mo-nitrogenase, in addition to its N 2 -fixing function. Thus, we firstly illustrate that the Mo-nitrogenase can harbor three active-site clusters in vivo, the [Fe 8 S 9 C] L-cluster, the homocitrate-lacking [MoFe 7 S 9 C] FeMo-cluster, and the canonical FeMoco, depending on the presence of NifEN and the availability of Mo. Apart from simplifying the nitrogenase system for biotechnological applications, our findings suggest an iterative model for the enigmatic nitrogenase evolution: First, nitrogenases relied on the [Fe 8 S 9 C] L-cluster for N 2 -fixation. Second, Mo was incorporated, resulting in the FeMo-cluster lacking homocitrate. Third, a separate maturase evolved and attached homocitrate to the FeMo-cluster, giving rise to FeMoco and improving N 2 -fixation.",
+  "authors": [
+   "Leonard Ernst",
+   "Frederik V. Schmidt",
+   "Charles J. Buchanan",
+   "Marcello Herzog",
+   "Darshil Kapadia",
+   "Niels N. Oehlmann",
+   "Sarya Derado",
+   "Grgo Marijan",
+   "Jing Chen",
+   "Emily Rothemann",
+   "Jan Zarzycki",
+   "D. Flemming Hansen",
+   "Simone Prinz",
+   "Nicole Paczia",
+   "Tobias J. Erb",
+   "Georg K. A. Hochberg",
+   "Antonio J. Pierik",
+   "Johannes G. Rebelein"
+  ],
+  "brief_by": "glm-4.7-flash",
+  "brief_from": "abstract",
+  "brief_v": 4,
+  "cross": false,
+  "date": "2026-12-20",
+  "doi": "10.1002/anie.5722619",
+  "first_seen": "2026-12-21T20:15:33Z",
+  "id": "10.1002/anie.5722619",
+  "kind": "journal",
+  "origin": "日常",
+  "score": 10,
+  "source": "Angewandte Chemie",
+  "tier": "background",
+  "title": "Maturase‐Devoid Molybdenum Nitrogenase Fixes Molecular Nitrogen",
+  "top": true,
+  "topics": [
+   "nh3"
+  ],
+  "url": "https://doi.org/10.1002/anie.5722619",
+  "via": "RSS·Angewandte Chemie",
+  "watch": [],
+  "why": [],
+  "zh_brief": "研究证明在缺失NifEN成熟酶的情况下，摩根氏菌的钼氮酶NifDK可容纳三种不同的活性位点簇，包括[Fe8S9C] L-簇、[MoFe7S9C] FeMo-簇和传统的FeMoco。这表明氮酶具有未预料的成熟酶活性，并简化了最小氮酶系统。",
+  "zh_method": "未交代供热方式",
+  "zh_obj": "生物固氮（非气相热催化）；涉及Fe/铁体系"
+ },
  "10.1002/anie.6117440": {
   "abstract": "ABSTRACT Current syntheses of ethylamines largely rely on ammonia (NH 3 )‐centered processes. However, NH 3 production via the Haber–Bosch process is highly energy‐ and carbon‐intensive, and its thermodynamic stability typically necessitates noble‐metal‐catalyzed systems for subsequent C─N bond formation. Here, we report a one‐vessel, sequential mechanochemical ball‐milling process for the conversion of nitrogen (N 2 ) and ethanol into ethylamines, bypassing the limitations associated with NH 3 ‐mediated pathways. Experimental results show that an iron–copper (Fe–Cu) bimetallic system affords high selectivity and yield for ethylamines. Under mechanical impact and shear, Fe activates N 2 to form iron nitride (Fe(N*)) intermediates, while Cu promotes ethanol dehydrogenation, enabling the consumption of Fe(N*) and subsequent C─N bond formation with ethanol‐derived intermediates. This work establishes a one‐vessel, sequential mechanochemical pathway for the conversion of N 2 to value‐added ethylamines using non‐noble metals.",
   "authors": [
@@ -1663,6 +1749,44 @@
   "zh_obj": "电化学硝酸盐还原",
   "zh_title": "体相到界面电荷管理实现高性能有机光阳极用于光电化学硝酸盐到氨转化"
  },
+ "10.1002/smll.77307": {
+  "abstract": "ABSTRACT Transition‐metal oxides are extensively explored as electrocatalysts, where porosity and oxygen vacancies are commonly invoked as synergistic factors governing electrochemical activity. However, the spatial relationship between these two features remains poorly understood because conventional characterization techniques provide only ensemble‐averaged information. Here, we employ scanning transmission electron microscopy coupled with electron energy‐loss spectroscopy, and energy dispersive spectroscopy techniques to investigate hydrothermally synthesized CuO nano‐leaves containing intrinsic nanopores and oxygen vacancies. The pore diameter increases from ∼ 3 nm near the nano‐leaf edges to ∼11 nm toward the interior. Interestingly, the chemical distribution does not follow this pore gradient. Oxygen‐vacancy‐associated changes in the O K‐edge and Cu L‐edge are localized within ∼20–28 nm of the relatively non‐porous edges, whereas the pore‐rich interior remains oxygen‐rich. Further, electrochemical measurements and density functional theory reveal complementary roles for these spatially separated regions: oxygen‐vacancy‐rich edges strengthen NH 3 adsorption by modifying the local Cu electronic structure, while the oxygen‐sufficient porous interior provides accessible sites that facilitate subsequent deprotonation and oxidation of adsorbed nitrogen intermediates. Observations of the formation of nitrite and nitrate after prolonged electrolysis further support continued oxidation within these oxygen‐sufficient regions. These findings establish a spatially resolved framework for engineering defect chemistry and porosity in oxide electrocatalysts.",
+  "authors": [
+   "T. P Shankamitra",
+   "Balakrishnan Janani",
+   "Suman Ghanta",
+   "Shotaro Tada",
+   "Ahin Roy",
+   "Tiju Thomas",
+   "Elangovan Hemaprabha"
+  ],
+  "brief_by": "glm-4.7-flash",
+  "brief_from": "abstract",
+  "brief_v": 4,
+  "cross": false,
+  "date": "2026-12-21",
+  "doi": "10.1002/smll.77307",
+  "first_seen": "2026-12-21T20:15:33Z",
+  "id": "10.1002/smll.77307",
+  "kind": "journal",
+  "origin": "日常",
+  "score": 6,
+  "source": "Small",
+  "tier": "background",
+  "title": "Spatial Decoupling of Oxygen Vacancies and Porosity in CuO Nano‐Leaves by STEM–EELS–EDS: Implications for Ammonia Electrooxidation",
+  "top": false,
+  "topics": [
+   "nh3"
+  ],
+  "url": "https://doi.org/10.1002/smll.77307",
+  "via": "Crossref",
+  "watch": [],
+  "why": [],
+  "zh_brief": "利用扫描透射电子显微镜结合电子能量损失谱和能谱技术研究水热合成 CuO 纳米叶的孔隙与氧空位空间关系。发现孔隙直径从边缘的约 3 nm 增加到内部的约 11 nm，但氧空位主要富集在非多孔边缘的约 20–28 nm 范围内，内部保持富氧。电化学和密度泛函理论表明，富氧空位边缘增强 NH3 吸附，而富氧多孔内部促进中间体脱质子和氧化，延长电解后检测到亚硝酸盐和硝酸盐。",
+  "zh_method": "电化学驱动，不等于床层焦耳热",
+  "zh_obj": "电化学硝酸盐还原",
+  "zh_title": "STEM–EELS–EDS 揭示 CuO 纳米叶中氧空位与孔隙的空间解耦及其对氨电氧化的启示"
+ },
  "10.1002/smm2.70132": {
   "abstract": "Water electrolysis driven by renewable energy is widely regarded as a key pathway toward a carbon‐neutral energy system. Nevertheless, its large‐scale application remains constrained by the high cost and inadequate catalytic performance of electrocatalysts for hydrogen evolution reaction (HER) and oxygen evolution reaction (OER). In recent years, ultrafast Joule heating technology has gradually overcome the performance limitations associated with traditional heat treatment, due to its unique advantages in introducing non‐equilibrium synthesis pathways, constructing metastable phases, and enriching defect structures. Based on this foundation, the combination of AI‐assisted machine learning and high‐throughput technologies not only precisely elucidates the complex relationships between synthesis parameters and catalytic activity but also establishes a fully closed‐loop process spanning the component prediction, ultrafast preparation, performance feedback, and iterative optimization. This synergistic procedure of algorithm‐driven design and precise synthesis offers a rational design for high‐performance and durable electrocatalytic materials. This review provides a systematical overview of recent progress in Joule heating‐based ultrafast synthesis techniques and AI‐assisted catalyst design for electrochemical water splitting. It highlights emerging opportunities from their interdisciplinary integration and discusses the remaining challenges and future directions for scalable electrocatalyst fabrication and practical green hydrogen production technologies.",
   "authors": [
@@ -1698,6 +1822,50 @@
   "zh_method": "电化学驱动，不等于床层焦耳热",
   "zh_obj": "析氢反应",
   "zh_title": "用于电化学水分解的AI驱动纳米催化剂超快合成"
+ },
+ "10.1002/smtd.71325": {
+  "abstract": "ABSTRACT Electrocatalytic nitrate reduction (NO 3 RR) is promising for addressing nitrate (NO 3 − ) pollution and green ammonia (NH 3 ) synthesis, but its complex multi‐electron/proton pathway generates various byproducts, making high NH 3 selectivity a major challenge. In this study, we developed a tandem catalyst (CoTPP‐CuO/rGO) comprising cobalt porphyrin (CoTPP) and copper oxide (CuO) nanoparticles supported on reduced graphene oxide (rGO). The excellent NO 3 RR performance originates from a tandem mechanism, in which Cu 2 O species formed via electrochemical reduction of CuO effectively reduces NO 3 − to NO 2 − , while adjacent CoTPP site subsequently converts NO 2 − to NH 3 . At −0.8 V, the NH 3 yield was 15.20 mg h −1 cm −2 and the Faradaic efficiency (FE) was 97.93%. The practical applicability of the CoTPP‐CuO/rGO cathode was further validated in real industrial wastewater. Furthermore, when utilizing CoTPP‐CuO/rGO as the catalyst cathode, the Zn‐NO 3 − battery exhibits remarkable power density (12.18 mW cm −2 ), open‐circuit voltage (1.49 V), FE (92.78%), and NH 3 yield (2.71 mg h −1 cm −2 ). The active intermediates and reaction pathways of CoTPP‐CuO/rGO in NO 3 RR process are revealed by differential electrochemical mass spectroscopy and theoretical calculations. This tandem strategy enables both efficient NH 3 production from nitrogen‐containing pollutants and rational design of cascade catalysts for multi‐step reactions.",
+  "authors": [
+   "Zhixiang Chen",
+   "Yin Yue",
+   "Xuguan An",
+   "Jing Zhang",
+   "Qian Liu",
+   "Zhao Li",
+   "Xiaolei Li",
+   "Huaiyuan Liu",
+   "Weitang Yao",
+   "Ran Wang",
+   "Lisi Xie",
+   "Qingquan Kong"
+  ],
+  "brief_by": "glm-4.7-flash",
+  "brief_from": "abstract",
+  "brief_v": 4,
+  "cross": false,
+  "date": "2026-12-20",
+  "doi": "10.1002/smtd.71325",
+  "first_seen": "2026-12-21T20:15:33Z",
+  "id": "10.1002/smtd.71325",
+  "kind": "journal",
+  "origin": "日常",
+  "score": 9,
+  "source": "Small Methods",
+  "tier": "background",
+  "title": "Tandem Nitrate‐to‐Ammonia Electroreduction via Collaboration of Cobalt Porphyrin and Copper Oxide",
+  "top": false,
+  "topics": [
+   "nh3"
+  ],
+  "url": "https://doi.org/10.1002/smtd.71325",
+  "via": "Crossref",
+  "watch": [],
+  "why": [
+   "Nitrate-to-Ammonia"
+  ],
+  "zh_brief": "开发了由钴卟啉和氧化铜纳米颗粒负载在还原氧化石墨烯上的串联催化剂CoTPP-CuO/rGO。CuO电化学还原生成的Cu2O物种将NO3-还原为NO2-，邻近的CoTPP位点随后将NO2-转化为NH3。在-0.8 V下，NH3产率为15.20 mg h-1 cm-2，法拉第效率为97.93%。该催化剂在工业废水和Zn-NO3-电池中均表现出优异的性能。",
+  "zh_method": "电化学驱动，不等于床层焦耳热",
+  "zh_obj": "电化学硝酸盐还原；涉及Fe/铁体系、碳材料"
  },
  "10.1007/s10562-026-05596-x": {
   "ab_check_v": 2,
@@ -3952,6 +4120,49 @@
   "zh_obj": "电化学硝酸盐还原",
   "zh_title": "工程化分级 ZIF-8-和 ZIF-67-修饰的 Cu 泡沫电极以增强电化学硝酸盐还原制氨"
  },
+ "10.1016/j.ijhydene.2026.159346": {
+  "ab_check_v": 2,
+  "ab_result": "retry",
+  "ab_source_checked_at": {
+   "Europe PMC": "2026-12-21",
+   "OpenAlex": "2026-12-21"
+  },
+  "ab_sources_checked": [
+   "Europe PMC",
+   "OpenAlex"
+  ],
+  "ab_try": "2026-12-21",
+  "abstract": "",
+  "authors": [
+   "Chong Liu",
+   "Paramasivan Balasubramanian",
+   "Pengyan Zhang",
+   "Fayong Li"
+  ],
+  "cross": false,
+  "date": "2026-12-21",
+  "doi": "10.1016/j.ijhydene.2026.159346",
+  "first_seen": "2026-12-21T20:15:33Z",
+  "id": "10.1016/j.ijhydene.2026.159346",
+  "kind": "journal",
+  "origin": "日常",
+  "score": 9,
+  "source": "International Journal of Hydrogen Energy",
+  "tier": "background",
+  "title": "Uncertainty-Aware Machine Learning Screening of Dilute Alloy Catalysts for Hydrogen Production by Plasma-Assisted Ammonia Decomposition",
+  "top": false,
+  "topics": [
+   "nh3"
+  ],
+  "url": "https://doi.org/10.1016/j.ijhydene.2026.159346",
+  "via": "Crossref",
+  "watch": [],
+  "why": [
+   "Ammonia Decomposition"
+  ],
+  "zh_method": "未交代供热方式",
+  "zh_obj": "氨分解制氢"
+ },
  "10.1016/j.jaap.2026.108345": {
   "ab_check_v": 2,
   "ab_result": "partial",
@@ -5393,6 +5604,48 @@
   "zh_obj": "电化学硝酸盐还原；涉及Fe/铁体系、碳材料",
   "zh_title": "离子交换树脂低温合成碳负载 Cu–Fe 双金属催化剂用于高效电催化硝酸盐还原制氨"
  },
+ "10.1021/acs.iecr.6c05126": {
+  "abstract": "Abstract The electrocatalytic nitrate reduction reaction (NO3RR) offers a promising approach for coupling nitrate remediation with sustainable ammonia production. However, efficient NO3RR under initially neutral conditions remains challenging due to sluggish water dissociation and insufficient utilization of active hydrogen (*H) during the multistep hydrogenation process. Here, we report an Ag-modified Fe2O3 catalyst supported on N-doped porous carbon fibers, featuring a Fe–OV–Ag local interfacial environment. Ag introduction promotes oxygen-vacancy (OV) formation and modulates the electronic structure of Fe. These features facilitate a tandem pathway in which Ag sites favor the initial reduction of NO3– to NO2–, while neighboring Fe–OV sites promote subsequent hydrogenation toward NH3. Consequently, the catalyst achieves an NH3 Faradaic efficiency of 97.5% and a yield rate of 16.71 mg h–1 mgcat–1 under initially neutral conditions, outperforming its monometallic counterparts. The catalyst also maintains stable performance during 50 h of batch electrolysis. This work highlights the importance of multisite cooperative design in promoting electrocatalytic nitrate reduction to NH3 under initially neutral conditions.",
+  "authors": [
+   "Yiwei Gao",
+   "Zhenxiao Wang",
+   "Siyuan Zhong",
+   "Yangping Zhang",
+   "Yanyun Wang",
+   "Danhong Shang",
+   "Sai Zhang",
+   "Chao Yu",
+   "Fu Yang"
+  ],
+  "brief_by": "glm-4.7-flash",
+  "brief_from": "abstract",
+  "brief_v": 4,
+  "cross": false,
+  "date": "2026-12-21",
+  "doi": "10.1021/acs.iecr.6c05126",
+  "first_seen": "2026-12-21T20:15:33Z",
+  "id": "10.1021/acs.iecr.6c05126",
+  "kind": "journal",
+  "origin": "日常",
+  "score": 6,
+  "source": "Industrial & Engineering Chemistry Research",
+  "tier": "background",
+  "title": "Fe–OV–Ag Interfacial Environment Boosts *H Utilization in Tandem Nitrate Electroreduction to Ammonia under Initially Neutral Conditions",
+  "top": false,
+  "topics": [
+   "nh3"
+  ],
+  "url": "https://doi.org/10.1021/acs.iecr.6c05126",
+  "via": "Crossref",
+  "watch": [],
+  "why": [
+   "ammonia production"
+  ],
+  "zh_brief": "研究在氮掺杂多孔碳纤维上负载 Ag 改性 Fe2O3 催化剂，利用 Fe–OV–Ag 局部界面环境促进硝酸盐还原。Ag 促进氧空位形成并调节 Fe 电子结构，使 Ag 位点利于 NO3– 还原为 NO2–，邻近 Fe–OV 位点促进后续氢化生成 NH3。该催化剂在初始中性条件下实现 97.5% 的氨法拉第效率和 16.71 mg h–1 mgcat–1 的产率，50 小时批次电解中保持稳定。",
+  "zh_method": "电化学驱动，不等于床层焦耳热",
+  "zh_obj": "电化学硝酸盐还原；涉及Fe/铁体系、碳材料",
+  "zh_title": "Fe–OV–Ag 界面环境促进初始中性条件下串联硝酸盐电还原合成氨"
+ },
  "10.1021/acs.inorgchem.6c05254": {
   "abstract": "Abstract Electrocatalytic nitrate reduction reaction (NO3RR) represents a sustainable route for nitrogenous wastewater remediation and green ammonia (NH3) synthesis. Herein, N-doped carbon-supported CuCo dilute alloy nanoparticles immobilized on carbon cloth (CuCo@NC/CC) were developed via a flash Joule heating strategy. The unique Co-to-Cu charge transfer establishes asymmetric polarized dual sites, in which Cu sites can be enriched with electrons to anchor NO3−, while Co sites drive water dissociation to supply active hydrogen (*H). Such synergy endows CuCo@NC/CC with outstanding NO3RR performance, delivering a 94.78% Faradaic efficiency (FE) for NH3 and a peak NH3 yield of 21.92 mg h−1 cm−2 at −0.6 V, coupled with robust cycling stability. Comprehensive in situ spectroscopic analyses and theoretical calculations unveil that the exceptional NO3RR performance originates from the formation of CuCo bimetallic sites and the associated Co-to-Cu charge transfer. This electronic modulation optimizes the d-band center of Co and reduces the kinetic barrier of the rate-determining step. Furthermore, the spatial decoupling of NO3− adsorption on Cu and *H supply from Co sites provides an intrinsic rationale for the enhanced NH3 selectivity. This study not only deciphers the atomic-scale synergy in CuCo dilute alloys but also validates an efficient avenue for green NH3 synthesis.",
   "authors": [
@@ -6327,6 +6580,41 @@
   "zh_obj": "通用催化方法",
   "zh_title": "诺贝尔奖的真正价值是什么？"
  },
+ "10.1038/s41467-026-80020-x": {
+  "abstract": "",
+  "authors": [
+   "Haldrian Iriawan",
+   "Louis Ah",
+   "Antonia Herzog",
+   "Sunmoon Yu",
+   "Alexander Nitsche",
+   "Daniel J. Zheng",
+   "Yang Shao-Horn"
+  ],
+  "cross": false,
+  "date": "2026-12-21",
+  "doi": "10.1038/s41467-026-80020-x",
+  "first_seen": "2026-12-21T20:15:33Z",
+  "id": "10.1038/s41467-026-80020-x",
+  "kind": "journal",
+  "origin": "日常",
+  "score": 13,
+  "source": "Nature Communications",
+  "tier": "background",
+  "title": "Bridging electrolyte and solid electrolyte interphase design principles to enhance lithium-mediated electrochemical ammonia synthesis",
+  "top": true,
+  "topics": [
+   "nh3"
+  ],
+  "url": "https://doi.org/10.1038/s41467-026-80020-x",
+  "via": "Crossref",
+  "watch": [],
+  "why": [
+   "ammonia synthesis"
+  ],
+  "zh_method": "电化学驱动，不等于床层焦耳热",
+  "zh_obj": "制氨路线未明确"
+ },
  "10.1038/s41467-026-80174-8": {
   "abstract": "Ammonia is indispensable to global food and energy systems, yet its industrial synthesis via the Haber–Bosch process remains energy-intensive. Electrochemical nitrate reduction offers a sustainable and decentralized route, but high efficiency in acidic media remains elusive due to intensified hydrogen evolution reaction and catalyst instability, creating trade-offs in activity, selectivity, and durability. Here we introduce a nano-sandwiched interlocked Ru–Si glass heterointerface (IRSGH) that addresses this limitation. Its interfacial charge redistribution creates a built-in electric field for synergistic catalysis, driving efficient N–O bond cleavage and *N-mediated NH x formation while curbing hydrogen evolution. The interlocked glass heterointerface, forged under harsh etching conditions, ensures structural robustness. Consequently, IRSGH achieves near-100% Faradaic efficiency for NH 3 (FE NH3 ) at pH 1 (2 M NO 3 − ) and reaches a yield rate of 74.4 mol h −1 g cat −1 at reduced catalyst loading. It further maintains near 100% FE NH3 over 180 hours at 1000 mA cm −2 . This interlocked-glass-heterointerface strategy provides an approach to balancing activity, selectivity, and stability in nitrogen electrocatalysis.",
   "authors": [
@@ -6426,6 +6714,37 @@
   "zh_method": "未交代供热方式",
   "zh_obj": "过程待核实",
   "zh_title": "GaN/Si光电极上金属簇催化的硝酸盐还原为氨：作者更正"
+ },
+ "10.1038/s41467-026-80780-6": {
+  "abstract": "Electrocatalytic coupling of carbon dioxide and nitrate offers a sustainable route to urea synthesis. Here, the authors report a pulsed electrochemical carbon capture strategy to enrich carbon dioxide near active sites and coordinate reactive intermediate generation for urea synthesis.",
+  "authors": [
+   "Qingshuo Li"
+  ],
+  "brief_by": "glm-4.7-flash",
+  "brief_from": "abstract",
+  "brief_v": 4,
+  "cross": false,
+  "date": "2026-12-21",
+  "doi": "10.1038/s41467-026-80780-6",
+  "first_seen": "2026-12-21T20:15:33Z",
+  "id": "10.1038/s41467-026-80780-6",
+  "kind": "journal",
+  "origin": "日常",
+  "score": 10,
+  "source": "Nature Communications",
+  "tier": "background",
+  "title": "Spatiotemporal programming for sustainable urea electrosynthesis via electrochemical carbon capture",
+  "top": true,
+  "topics": [
+   "nh3"
+  ],
+  "url": "https://doi.org/10.1038/s41467-026-80780-6",
+  "via": "RSS·Nature Communications",
+  "watch": [],
+  "why": [],
+  "zh_brief": "报道了一种脉冲电化学碳捕获策略，用于富集二氧化碳活性位点附近的浓度并协调尿素合成反应中间体的生成。",
+  "zh_method": "电化学驱动，不等于床层焦耳热",
+  "zh_obj": "电化学硝酸盐还原"
  },
  "10.1038/s41563-026-02810-4": {
   "abstract": "Microbial consortia encapsulated in stimulus-responsive polysaccharides form discrete niches that, through their own metabolism, fuse into compartmentalized yet interconnected living materials. These materials support patterning, communication and division of labour, and serve as automated evolutionary platforms or as living seed coatings that aid plant bioremediation and nitrogen fixation.",
@@ -6620,6 +6939,43 @@
   "zh_method": "电化学驱动，不等于床层焦耳热",
   "zh_obj": "电化学硝酸盐还原",
   "zh_title": "单相 La-Sr-Ti-Cu 钙钛矿氧化物协同 A 位和 B 位工程用于选择性电催化硝酸盐还原制氨"
+ },
+ "10.1039/d6cy01329e": {
+  "abstract": "Electrocatalytic nitrate/nitrite reduction has gained much attention in recent years, as a greener and sustainable approach for producing ammonia under ambient environments, which is a better alternative to a highly...",
+  "authors": [
+   "Rijak Kaur Bhatia",
+   "Varsha Singh",
+   "Vikram Rathour",
+   "Anshu Yadav",
+   "Vellaichamy Ganesan"
+  ],
+  "brief_by": "glm-4.7-flash",
+  "brief_from": "abstract",
+  "brief_v": 4,
+  "cross": false,
+  "date": "2026-12-21",
+  "doi": "10.1039/d6cy01329e",
+  "first_seen": "2026-12-21T20:15:33Z",
+  "id": "10.1039/d6cy01329e",
+  "kind": "journal",
+  "origin": "日常",
+  "score": 9,
+  "source": "Catalysis Science & Technology",
+  "tier": "background",
+  "title": "Integrating Metal-Organic Framework-Derived Co-V Oxide on Multiwalled Carbon Nanotubes: An Efficient Electrocatalyst for Ambient Nitrate and Nitrite Reduction to Ammonia",
+  "top": false,
+  "topics": [
+   "nh3"
+  ],
+  "url": "https://doi.org/10.1039/d6cy01329e",
+  "via": "Crossref",
+  "watch": [],
+  "why": [
+   "producing ammonia"
+  ],
+  "zh_brief": "将金属有机框架衍生的Co-V氧化物集成到多壁碳纳米管上，作为环境条件下硝酸盐和亚硝酸盐还原制氨的高效电催化剂。",
+  "zh_method": "电化学驱动，不等于床层焦耳热",
+  "zh_obj": "电化学硝酸盐还原；涉及碳材料"
  },
  "10.1039/d6ee05510a": {
   "abstract": "Electrocatalytic conversion of nitrate to ammonia in real seawater is achieved by employing FePSe 3 nanosheets as an efficient and robust electrocatalyst, delivering an NH 4 + yield rate of 37.8 mg h −1 mg cat −1 and operational stability exceeding 600 h.",
@@ -7019,6 +7375,43 @@
   "zh_method": "电化学驱动，不等于床层焦耳热",
   "zh_obj": "电化学氮还原",
   "zh_title": "Pd 基单原子合金金属烯中氮还原的元素依赖性应变调控"
+ },
+ "10.1039/d6ta09741c": {
+  "abstract": "Natural montmorillonite is transformed into a selective nitrate-to-ammonia electrocatalyst through interlayer Fe-ion exchange engineering and is further integrated into a Zn–NO 3 − battery for simultaneous ammonia production and power generation.",
+  "authors": [
+   "Zhaoheng Yu",
+   "Tianqi Chen",
+   "Dongfang Zhang",
+   "Dengxiang Zhang",
+   "Ning Zhang"
+  ],
+  "brief_by": "glm-4.7-flash",
+  "brief_from": "abstract",
+  "brief_v": 4,
+  "cross": false,
+  "date": "2026-12-21",
+  "doi": "10.1039/d6ta09741c",
+  "first_seen": "2026-12-21T20:15:33Z",
+  "id": "10.1039/d6ta09741c",
+  "kind": "journal",
+  "origin": "日常",
+  "score": 9,
+  "source": "Journal of Materials Chemistry A",
+  "tier": "background",
+  "title": "Interlayer Fe-ion engineering of natural montmorillonite for selective nitrate-to-ammonia electrocatalysis",
+  "top": false,
+  "topics": [
+   "nh3"
+  ],
+  "url": "https://doi.org/10.1039/d6ta09741c",
+  "via": "Crossref",
+  "watch": [],
+  "why": [
+   "ammonia production"
+  ],
+  "zh_brief": "通过层间Fe离子交换工程将天然蒙脱土转化为选择性硝酸盐到氨电催化剂，并将其集成到Zn-NO3-电池中以实现氨气生产与发电的同步。",
+  "zh_method": "电化学驱动，不等于床层焦耳热",
+  "zh_obj": "电化学硝酸盐还原；涉及Fe/铁体系"
  },
  "10.1049/icp.2026.5995": {
   "ab_check_v": 2,
@@ -7776,6 +8169,42 @@
   "zh_obj": "生物固氮（非气相热催化）",
   "zh_title": "在氮肥减少的情况下维持豆类产量不需要等量的生物固氮增益"
  },
+ "10.21203/rs.3.rs-12025829/v1": {
+  "abstract": "Abstract Axial heat redistribution during ammonia decomposition was simulated with a twodimensional nonisothermal palladium membrane reactor model. Across nine uniform-furnace operating conditions, mean absolute errors in ammonia conversion and hydrogen recovery were 0.661 and 3.861 percentage points, respectively. At fixed total heat input, prescribed upstream-biased heat flux increased middle-zone net permeation relative to uniform flux. Net axial hydrogen supply increased more than local generation declined. Zoned furnace comparisons at nominal transmembrane pressure differences of 0.30 and 0.40 MPa matched total bedside net heat uptake and middle-zone heat gains near 0.45 or 0.90 W. Predicted hydrogen recovery with downstream heat reduction was 1.65 to 3.64 percentage points higher than with upstream heat reduction and 1.17 to 2.51 percentage points higher than with uniform furnace heating. For the representative pair at 0.40 MPa and approximately 0.90 W, most of the permeation gain corresponded to reduced retentate hydrogen discharge.",
+  "authors": [
+   "haonan yin",
+   "Wenming Liu",
+   "Jing Zhang",
+   "Yu Zhang"
+  ],
+  "brief_by": "glm-4.7-flash",
+  "brief_from": "abstract",
+  "brief_v": 4,
+  "cross": false,
+  "date": "2026-12-21",
+  "doi": "10.21203/rs.3.rs-12025829/v1",
+  "first_seen": "2026-12-21T20:15:33Z",
+  "id": "10.21203/rs.3.rs-12025829/v1",
+  "kind": "preprint",
+  "origin": "日常",
+  "score": 9,
+  "source": "Research Square",
+  "tier": "background",
+  "title": "Effect of axial heat redistribution on hydrogen recovery in a palladium membrane reactor for ammonia decomposition",
+  "top": false,
+  "topics": [
+   "nh3"
+  ],
+  "url": "https://doi.org/10.21203/rs.3.rs-12025829/v1",
+  "via": "Crossref",
+  "watch": [],
+  "why": [
+   "ammonia decomposition"
+  ],
+  "zh_brief": "利用二维非等温钯膜反应器模型模拟氨分解过程中的轴向热重分布。结果表明，在固定总热输入下，指定上游偏置热通量相比均匀热通量增加了中间区域的净渗透量，下游热减少使氢回收率比上游热减少或均匀加热高1.65至3.64个百分点。",
+  "zh_method": "未交代供热方式",
+  "zh_obj": "氨分解制氢"
+ },
  "10.21203/rs.3.rs-12060178/v1": {
   "abstract": "Abstract The Haber-Bosch process, which produces ammonia atom-economically from dinitrogen and dihydrogen, is one of the most revolutionary scientific technologies for industrial and human activities. However, this method consumes significant energy because of harsh reaction conditions at high temperatures and pressures, and it emits carbon dioxide during dihydrogen production from fossil fuels. Therefore, a next-generation environmentally friendly method for “green” ammonia production, i.e., solar-light-driven catalytic nitrogen fixation into ammonia from two of the most ubiquitous molecules, namely, dinitrogen and water, under ambient conditions, is highly desired. Here we show visible-light-driven, molecularly catalyzed selective ammonia formation from dinitrogen and water, without any sacrificial reagent, under ambient conditions. This reaction combines photocatalytic nitrogen fixation with molybdenum complexes as catalysts and molecular photosensitizers and photocatalytic water oxidation to dioxygen with surface-modified semiconductor powders in biphasic solutions, spatially separating the reaction sites into two parts. Our mechanistic studies revealed that electrons and protons generated via water oxidation in the aqueous phase were efficiently transported by two mediators to the organic phase, enabling Z-scheme electron transport to drive the highly endergonic reaction. This artificial photosynthetic one-pot system marks a milestone toward green ammonia production for a carbon-neutral, sustainable society based on energy carriers.",
   "authors": [
@@ -8112,6 +8541,41 @@
   "zh_method": "未交代供热方式",
   "zh_obj": "制氨路线未明确；涉及Fe/铁体系",
   "zh_title": "基于沸石吸附剂的吸附增强氨合成：实验概念验证及催化剂-吸附剂排列方式的影响"
+ },
+ "10.26434/chemrxiv.15014564/v1": {
+  "abstract": "Joule heating can use low-carbon electricity to heat catalytic packed-bed reactors. However, when a current flows through the bed, effects beyond temperature are observed, and their nature remains elusive. If a heterogeneous catalytic process proceeds through a mixed-potential mechanism rather than the Langmuir–Hinshelwood mechanism, it becomes sensitive to the voltage drop at the ends of the catalyst particle. Bipolar electrochemistry describes this voltage drop as the result of a current flowing through a resistive medium. The combination of these two theories can provide a model for Joule-heated reactors. We tested this hypothesis by immersing an ideal platinum-on-carbon catalyst, separated into its components, in a dilute electrolyte. During nitrobenzene hydrogenation, the current between the two ends of the ideal particle depended on the external circuit imposing the voltage drop, and more phenyl-N-hydroxylamine was produced as a result. These data support combining mixed-potential theory and bipolar electrochemistry to explain effects beyond temperature in Joule-heated reactors.",
+  "authors": [
+   "Enrico Lepre",
+   "Thomas Moehl",
+   "S. David Tilley"
+  ],
+  "brief_by": "glm-4.7-flash",
+  "brief_from": "abstract",
+  "brief_v": 4,
+  "cross": false,
+  "date": "2026-12-21",
+  "doi": "10.26434/chemrxiv.15014564/v1",
+  "first_seen": "2026-12-21T20:15:33Z",
+  "id": "10.26434/chemrxiv.15014564/v1",
+  "kind": "preprint",
+  "origin": "日常",
+  "score": 15,
+  "source": "ChemRxiv",
+  "tier": "transferable",
+  "title": "Wireless Faradaic Promotion of Catalytic Nitrobenzene Hydrogenation through Bipolar Electrochemistry",
+  "top": false,
+  "topics": [
+   "joule"
+  ],
+  "url": "https://doi.org/10.26434/chemrxiv.15014564/v1",
+  "via": "Crossref",
+  "watch": [],
+  "why": [
+   "Joule heat"
+  ],
+  "zh_brief": "研究利用闪蒸焦耳热加热催化填充床反应器时，电流通过床层产生的除温度外的效应。通过将理想铂碳催化剂浸入稀电解质中，结合混合电位理论和双极电化学，发现电流依赖外部电路施加的电压降，导致苯基-N-羟基胺产率增加。",
+  "zh_method": "电化学驱动，不等于床层焦耳热",
+  "zh_obj": "其他催化反应"
  },
  "10.26599/nr.2027.94909402": {
   "abstract": "Abstract Photocatalytic nitrate reduction to ammonia (NO3RR) offers a sustainable approach for environmental remediation and nitrogen recycling, yet its practical application is hindered by the competitive hydrogen evolution reaction (HER) and low ammonia selectivity. Herein, Co single atoms were anchored on ZnIn2S4 (ZIS) via photodeposition to modulate the electronic structure of ZIS and activate NO3-. The resultant sulfur bridge introduced a reverse hydrogen spillover enables directional *H transfer from In-S sites to Co centers, promoting sequential hydrogenation of nitrogenous intermediates into ammonia whilst suppressing HER. The energy barrier of the rate-determining *NO→*NOH step was significantly reduced on Co-ZIS, which facilitates *NOH formation hence promoting the subsequent hydrogenation. The optimized Co0.05-ZIS achieved an NH3 yield of 486.3 μmol g-1 h-1 (i.e., 2.75 times of that of ZIS) and a high NH3 selectivity of 90.68%. The catalyst maintained stable activity during 10 consecutive reaction cycles, with consistent NH3 yield above 450μmol g-1 h-1 and NH3 selectivity exceeding 90%. This work provides a basis for designing high-performance photocatalysts towards solar-driven nitrate valorization.",
@@ -8463,6 +8927,46 @@
   "zh_obj": "制氨路线未明确",
   "zh_title": "氨基酸热解过程中水介导的氨生成：来自ReaxFF分子动力学和原位DRIFTS的见解"
  },
+ "10.3390/nano16241685": {
+  "abstract": "The electrochemical nitrogen reduction reaction (NRR) provides a potential route for ammonia synthesis under ambient conditions. However, its development is hindered by the difficulty of N2 activation and the competing hydrogen evolution reaction (HER). Herein, Mo–W–S nanosheet catalysts were prepared by a one-pot hydrothermal method followed by annealing. The annealed Mo0.89W0.11S2 catalyst exhibited substantial morphological reconstruction, an increased specific surface area, and structural features consistent with the emergence of a 1T-phase-related structure. X-ray photoelectron spectroscopy further revealed annealing-induced changes in the electronic environments of Mo, W, and S. These structural and electronic changes were accompanied by improved charge-transfer behavior and enhanced electrochemical performance in a neutral electrolyte. Under the tested conditions, Faradaic efficiencies exceeding 20% were obtained when the catalyst was supported on nickel foam or carbon paper. Online proton nuclear magnetic resonance (1H NMR) and indophenol-blue colorimetry consistently confirm ammonia formation. This work demonstrates the potential of combining compositional control with annealing-induced structural regulation to develop bimetallic sulfide nanomaterials for ambient electrocatalytic ammonia synthesis.",
+  "authors": [
+   "Hu Guo",
+   "Yong Chen",
+   "Yudi Wu",
+   "Yahan Song",
+   "Yang Zhang",
+   "Ziling Wang",
+   "Xi Chen",
+   "Wenchao Wang"
+  ],
+  "brief_by": "glm-4.7-flash",
+  "brief_from": "abstract",
+  "brief_v": 4,
+  "cross": false,
+  "date": "2026-12-19",
+  "doi": "10.3390/nano16241685",
+  "first_seen": "2026-12-21T20:15:33Z",
+  "id": "10.3390/nano16241685",
+  "kind": "journal",
+  "origin": "日常",
+  "score": 9,
+  "source": "Nanomaterials",
+  "tier": "background",
+  "title": "Phase-Engineered 1T-Mo0.89W0.11S2 Nanosheets for Efficient Electrochemical Nitrogen Reduction to Ammonia",
+  "top": false,
+  "topics": [
+   "nh3"
+  ],
+  "url": "https://doi.org/10.3390/nano16241685",
+  "via": "Crossref",
+  "watch": [],
+  "why": [
+   "ammonia synthesis"
+  ],
+  "zh_brief": "通过一锅水热法结合退火处理制备了Mo-W-S纳米片催化剂，退火后的Mo0.89W0.11S2表现出显著的形貌重构和1T相相关结构特征。X射线光电子能谱揭示了Mo、W和S电子环境的变化，改善了电荷转移行为，在镍泡沫或碳纸上实现了超过20%的法拉第效率。在线质子核磁共振和靛酚蓝比色法一致证实了氨气的生成。",
+  "zh_method": "电化学驱动，不等于床层焦耳热",
+  "zh_obj": "电化学氮还原；涉及碳材料"
+ },
  "10.3390/nitrogen7040145": {
   "abstract": "Nitrogen losses associated with denitrification can reduce nitrogen-use efficiency (NUE) and pose a significant challenge to sustainable rice production. Understanding the diversity and distribution of nitrogen-cycling bacteria is important for identifying microorganisms potentially involved in soil nitrogen transformations. However, information on these microbial communities in Philippine rice fields remains limited. This study characterized the bacterial community composition, particularly nitrifying and denitrifying taxa, in rice fields in Guimba, Nueva Ecija (GNE), and Mangatarem (MP) and Sual (SP), Pangasinan, Philippines. Three replicate soil samples were collected from each site and analyzed separately for selected soil physicochemical properties. For 16S rRNA gene amplicon sequencing, the three replicate samples from each site were pooled and homogenized to produce one composite sample per site. The bacterial community profiles revealed differences in taxonomic composition among the three sites. The GNE site exhibited higher relative abundances of Proteobacteria (22%) and Nitrospirae (5%) than the two Pangasinan sites. In contrast, Acidobacteria was the dominant phylum in MP and SP, accounting for 51% and 33% of the respective bacterial communities. Nitrospirae represented approximately 1% of the bacterial community in both Pangasinan sites. These site-level patterns coincided with differences in soil physicochemical properties, particularly soil pH, with Nitrospirae showing a higher relative abundance in near-neutral soils and Acidobacteria being relatively more abundant in slightly acidic soils. Bradyrhizobium, a genus containing species with denitrification capabilities, was detected at all sites and exhibited the highest relative abundance in MP (0.4%), suggesting the presence of taxa potentially involved in denitrification. Additionally, culture-dependent isolation and preliminary screening yielded candidate bacterial isolates for further investigation of their nitrogen-cycling capabilities. These findings provide preliminary insights into the distribution of bacterial taxa potentially involved in soil nitrogen transformations and identify candidate microorganisms for subsequent functional characterization.",
   "authors": [
@@ -8499,6 +9003,40 @@
   "zh_method": "未交代供热方式",
   "zh_obj": "氨相关分离/检测/资源系统（非制氨反应证据）",
   "zh_title": "菲律宾水稻土壤中硝化菌和反硝化菌的 16s rRNA 基因扩增子序列分析：可持续氮管理的启示"
+ },
+ "10.3390/nitrogen7040154": {
+  "abstract": "Continuous cultivation of rice and wheat in the rice–wheat cropping system (RWS) depletes soil fertility, reduces crop productivity, and increases environmental risks. This two-year field study (2011–2013) in Northwest Pakistan evaluated the economic profitability—measured via net returns (NR) and value–cost ratio (VCR)—of six organic nitrogen (N) sources (poultry, sheep, and cattle manures; onion, berseem, and wheat residues) applied either alone or in three combinations (75:25, 50:50, and 25:75 N ratios) with urea in hybrid rice and their residual effects on subsequent wheat. Among sole organic sources, poultry manure achieved the highest system NR (410,948 PKR ha−1), whereas wheat residues produced the lowest NR (110,513 PKR ha−1) and VCR (9.5). Conversely, onion residues recorded the highest sole-source VCR (68.7) due to low input costs. Across N ratios, the 50:50 urea-to-organic N ratio maximized system NR (462,193 PKR ha−1), whereas the 75:25 ratio yielded the highest VCR (33.1). Among integrated mixtures, urea plus poultry manure ranked first in system NR (540,047 PKR ha−1), while urea plus onion residues achieved the highest VCR (63.5). Integrating organic and inorganic N fertilizers substantially enhances smallholder profitability and long-term sustainability in rice–wheat systems.",
+  "authors": [
+   "Amanullah",
+   "Hidayat Ullah",
+   "Hamayoon Khan"
+  ],
+  "brief_by": "glm-4.7-flash",
+  "brief_from": "abstract",
+  "brief_v": 4,
+  "cross": false,
+  "date": "2026-12-19",
+  "doi": "10.3390/nitrogen7040154",
+  "first_seen": "2026-12-21T20:15:33Z",
+  "id": "10.3390/nitrogen7040154",
+  "kind": "journal",
+  "origin": "日常",
+  "score": 6,
+  "source": "Nitrogen",
+  "tier": "background",
+  "title": "Integrated Organic and Inorganic Nitrogen Management Boosts Profitability in Rice–Wheat Cropping Systems",
+  "top": false,
+  "topics": [
+   "nh3"
+  ],
+  "url": "https://doi.org/10.3390/nitrogen7040154",
+  "via": "Crossref",
+  "watch": [],
+  "why": [],
+  "zh_brief": "对巴基斯坦西北部稻麦轮作系统进行两年田间试验，评估六种有机氮源（禽粪、羊粪、牛粪、洋葱秸秆、三叶草秸秆、小麦秸秆）单独或与尿素混合施用的经济效益。结果表明，尿素加禽粪组合的系统净收益最高（540,047 PKR ha−1），尿素加洋葱秸秆组合的投入产出比最高（63.5）。有机与无机氮肥的协同施用显著提高了小农的盈利能力和长期可持续性。",
+  "zh_method": "未交代供热方式",
+  "zh_obj": "氨相关分离/检测/资源系统（非制氨反应证据）",
+  "zh_title": "有机与无机氮协同管理提升稻麦轮作系统盈利能力"
  },
  "10.3390/physchem6040078": {
   "abstract": "Pt/C electrocatalysts for the ammonia oxidation reaction (AOR) were synthesized by pulse-controlled Flash Joule Heating (PC-FJH) using electrical discharge pulses and characterized by XRD, TEM, Raman spectroscopy, ex situ FTIR, cyclic voltammetry and direct ammonia fuel cell tests. XRD showed progressive formation of the face-centered cubic Pt phase with increasing pulse number, while TEM revealed improved nanoparticle dispersion up to 200 pulses, followed by agglomeration at 250 pulses. Raman spectra indicated minimal changes in the carbon support, suggesting that its structural integrity was largely preserved during the ultrafast synthesis. Electrochemical tests showed that Pt/C-200 exhibited an ammonia oxidation onset potential of approximately −0.47 V vs. Ag/AgCl, approximately 70 mV lower than that of commercial Pt/C, together with the highest activity among the PC-FJH catalysts (20.8 mA mgPt−1, ≈48% of the BASF® benchmark). FTIR detected nitrogen-containing species in the electrolyte, consistent with the proposed reaction pathway. Pt/C-200 also presented the widest operating potential window, reduced nitrate/nitrite signals, and the highest maximum power density (3.56 mW cm−2), indicating promising performance for direct ammonia fuel cells.",
@@ -8802,6 +9340,68 @@
   "zh_method": "未交代供热方式",
   "zh_obj": "氨相关分离/检测/资源系统（非制氨反应证据）",
   "zh_title": "评估地中海条件下栽培的硬粒小麦的产率性能和低投入氮管理"
+ },
+ "10.47297/taposatwsp2633-456907.20260710": {
+  "abstract": "",
+  "authors": [
+   "Zhang Chun"
+  ],
+  "cross": false,
+  "date": "2026-12-21",
+  "doi": "10.47297/taposatwsp2633-456907.20260710",
+  "first_seen": "2026-12-21T20:15:33Z",
+  "id": "10.47297/taposatwsp2633-456907.20260710",
+  "kind": "journal",
+  "origin": "日常",
+  "score": 9,
+  "source": "Theory and Practice of Science and Technology",
+  "tier": "background",
+  "title": "MOF-Derived Cu2O@C Nanoarrays Supported on Copper Foam for Electrocatalytic Nitrate Reduction to Ammonia",
+  "top": false,
+  "topics": [
+   "nh3"
+  ],
+  "url": "https://doi.org/10.47297/taposatwsp2633-456907.20260710",
+  "via": "Crossref",
+  "watch": [],
+  "why": [
+   "Nitrate Reduction"
+  ],
+  "zh_method": "电化学驱动，不等于床层焦耳热",
+  "zh_obj": "电化学硝酸盐还原"
+ },
+ "10.52804/ijaas2026.7216": {
+  "abstract": "An evanescent-field absorption gas sensor based on a silicon-on-sapphire (SOS) slot waveguide is analyzed for trace ammonia (〖\"NH\" 〗_3) detection in the mid-infrared region (2.7\"-\" 3.3\" \" μ\"m\" ). The design achieves an analytical sensitivity of 7.29×10^(-5) 〖\" ppm\" 〗^(-1) and an ultra-low limit of detection of 4.8\" ppb\" for 〖\"NH\" 〗_3, outperforming conventional waveguide sensors. The study systematically evaluates the impact of coexisting atmospheric gases, focusing on water vapor (\"H\" _2 \"O\" ) cross-sensitivity across different gas mixing ratios. Quantitative analysis reveals that elevated moisture levels degrade sensor performance, reducing sensitivity by approximately 10% at 40% relative humidity. Combining high sensitivity, sub-ppb detection capabilities, and CMOS compatibility, the proposed SOS slot-waveguide sensor offers a robust, scalable platform for real-time agricultural emission tracking and field-deployable environmental monitoring while highlighting the critical need to account for ambient spectral interference in integrated optical gas sensors.",
+  "authors": [
+   "Karishma Joshi, Neha Yadav, Kanchan Gehlot",
+   "Bharat Lal Meena"
+  ],
+  "brief_by": "glm-4.7-flash",
+  "brief_from": "abstract",
+  "brief_v": 4,
+  "cross": false,
+  "date": "2026-12-20",
+  "doi": "10.52804/ijaas2026.7216",
+  "first_seen": "2026-12-21T20:15:33Z",
+  "id": "10.52804/ijaas2026.7216",
+  "kind": "journal",
+  "origin": "日常",
+  "score": 6,
+  "source": "International Journal of Agricultural and Applied Sciences",
+  "tier": "background",
+  "title": "Investigation of Spectral Interference Effects in a Mid-Infrared Silicon-on-Sapphire Slot Waveguide for Ammonia Sensing",
+  "top": false,
+  "topics": [
+   "nh3"
+  ],
+  "url": "https://doi.org/10.52804/ijaas2026.7216",
+  "via": "Crossref",
+  "watch": [],
+  "why": [],
+  "zh_brief": "分析基于硅上蓝宝石槽波导的消逝场吸收气体传感器在 2.7–3.3 μm 中红外区域检测痕量 NH3 的性能。该设计实现 7.29×10^(-5) ppm^(-1) 的分析灵敏度和 4.8 ppb 的超低检测限。研究系统评估了共存大气气体的影响，发现水蒸气在不同混合比下存在交叉敏感性，湿度升高导致传感器性能下降，在 40% 相对湿度下灵敏度降低约 10%。",
+  "zh_method": "未交代供热方式",
+  "zh_obj": "氨相关分离/检测/资源系统（非制氨反应证据）",
+  "zh_title": "硅上蓝宝石槽波导中光谱干扰效应对氨气传感的影响研究"
  },
  "10.5281/zenodo.24927726": {
   "abstract": "The presentation addresses the development of advanced 3D-printed structured catalysts for the intensification of ammonia synthesis and decomposition processes. It provides an overview of additive manufacturing techniques for producing Periodic Open Cellular Structures (POCS) and Triply Periodic Minimal Surface (TPMS) geometries, including BCC, Kelvin and Gyroid structures. The presentation covers: Design and manufacturing of 3D-printed Ni-alloy structured supports. Morphological characterisation, porosity and pressure-drop evaluation. Computational Fluid Dynamics (CFD) modelling of pressure drop and heat transfer. Catalyst coating and activation using Ru/Al₂O₃ formulations. Experimental evaluation of catalytic activity for ammonia synthesis and decomposition. Comparison of structured catalyst geometries and their potential for process intensification. The results highlight the potential of additive manufacturing combined with catalytic coating techniques to produce structured catalysts with high porosity, enhanced heat transfer and reduced pressure drops compared with conventional packed-bed configurations.",

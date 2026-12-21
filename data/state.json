@@ -43,14 +43,6 @@
  "cloud_imported": "2026-10-28T22:01:44Z",
  "history": [
   {
-   "at": "2026-11-21T03:57:02Z",
-   "errors": {
-    "补摘要": "部分请求失败（其余正常）：Semantic Scholar"
-   },
-   "new": 1,
-   "push": []
-  },
-  {
    "at": "2026-11-21T17:58:24Z",
    "errors": {
     "补摘要": "部分请求失败（其余正常）：Semantic Scholar、Europe PMC"
@@ -611,18 +603,26 @@
    },
    "new": 1,
    "push": []
+  },
+  {
+   "at": "2026-12-21T20:15:33Z",
+   "errors": {
+    "补摘要": "部分请求失败（其余正常）：Semantic Scholar"
+   },
+   "new": 16,
+   "push": []
   }
  ],
  "initialized": true,
  "last_daily_status": {
-  "at": "2026-12-21T02:00:12Z",
+  "at": "2026-12-21T20:15:33Z",
   "push": [],
   "sources": {
    "Crossref": {
     "calls": 20,
     "err": "",
     "fails": 0,
-    "n": 1038
+    "n": 1101
    },
    "OpenAlex": {
     "calls": 12,
@@ -634,7 +634,7 @@
     "calls": 1,
     "err": "",
     "fails": 0,
-    "n": 136
+    "n": 174
    },
    "RSS · Advanced Functional Materials": {
     "calls": 1,
@@ -760,17 +760,17 @@
     "calls": 1,
     "err": "部分请求失败（其余正常）：Semantic Scholar",
     "fails": 0,
-    "n": 243
+    "n": 227
    }
   },
-  "中文简介": "新写 1 篇",
-  "新增相关": 1,
+  "中文简介": "新写 13 篇",
+  "新增相关": 16,
   "模式": "日常",
-  "补摘要": "243/497",
+  "补摘要": "227/552",
   "达到推送标准": 0
  },
  "last_push_at": "2026-12-20T01:52:38Z",
- "last_run": "2026-12-21T02:00:12Z",
+ "last_run": "2026-12-21T20:15:33Z",
  "rebackfill": {
   "done": [
    "2024-01",
