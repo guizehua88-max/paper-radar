@@ -242,6 +242,46 @@
   "zh_obj": "光催化硝酸盐转化",
   "zh_title": "通过光催化生产太阳能肥料：分散式和资源高效固氮的跨越式策略"
  },
+ "10.1002/adfm.80397": {
+  "abstract": "Nonequilibrium thermal shock constructs spatially homogeneous Pd nanoparticle ensembles by limiting diffusion-mediated growth after nucleation. Under methane combustion conditions, these metastable nanoparticles dynamically reconstruct into active PdO x states, enabling reversible Pd/PdO x redox cycling and enhanced lattice-oxygen participation. This strategy achieves high methane combustion activity together with excellent long-term durability and hydrothermal stability. ABSTRACT Supported noble-metal catalysts face a fundamental thermodynamic–kinetic paradox: elevated temperatures accelerate catalytic turnover yet inevitably induce Ostwald ripening, a surface-energy-driven process that coarsens nanoparticles and compromises active-site accessibility. This challenge is particularly pronounced in methane combustion, where Pd-based catalysts undergo continuous structural and redox evolution under harsh hydrothermal conditions. Herein, we engineer spatially homogeneous Pd nanoparticle ensembles on MFI zeolite by employing the nonequilibrium thermal shock (NETS) strategy. The ultrafast heating–quenching process limits further diffusion-mediated growth of nanoparticles after nucleation, thereby suppressing aggregation and reducing nanoscale heterogeneity. Systematic regulation of heating rate, peak temperature, and dwell time defines a transient processing window governing nanoparticle uniformity and subsequent catalyst-state evolution. Under methane combustion, metastable Pd nanoparticles (∼4.8 nm) dynamically reconstruct into active PdO x states and undergo reversible Pd/PdO x redox cycling. Consequently, Pd/MFI-NETS delivers high wet methane combustion activity (T 50 = 334 °C), excellent long-term durability (>99% conversion for 100 h), and remarkable hydrothermal stability. Extension of NETS to conventional Al 2 O 3 supports and platinum-group metals (Pt, Ir, and Rh) further demonstrates its versatility for constructing homogeneous supported noble-metal nanoparticles. These findings position nonequilibrium kinetic control as a transferable strategy for regulating nanoparticle uniformity and functional stability.",
+  "authors": [
+   "Yanwei Sun",
+   "Chang Liu",
+   "Yajie Pan",
+   "Hanyu Guo",
+   "Guangyan Xu",
+   "Yunbo Yu",
+   "Hong He"
+  ],
+  "brief_by": "glm-4-flash-250414",
+  "brief_from": "abstract",
+  "brief_v": 4,
+  "cross": false,
+  "date": "2026-12-21",
+  "doi": "10.1002/adfm.80397",
+  "first_seen": "2026-12-22T17:58:48Z",
+  "id": "10.1002/adfm.80397",
+  "kind": "journal",
+  "origin": "日常",
+  "score": 15,
+  "source": "Advanced Functional Materials",
+  "tier": "transferable",
+  "title": "Nonequilibrium Thermal Shock Constructs Homogeneous Pd Nanoparticle Ensembles for Robust Methane Combustion",
+  "top": false,
+  "topics": [
+   "joule"
+  ],
+  "url": "https://doi.org/10.1002/adfm.80397",
+  "via": "RSS·Advanced Functional Materials",
+  "watch": [],
+  "why": [
+   "ultrafast heating"
+  ],
+  "zh_brief": "非平衡热冲击通过限制成核后的扩散介导生长构建空间均匀的 Pd 纳米粒子集合。在甲烷燃烧条件下，这些亚稳态纳米粒子动态重构成活性 PdOx 状态，实现可逆的 Pd/PdOx 氧化还原循环和增强的晶格氧参与。该策略实现了高甲烷燃烧活性，同时具有优异的长期耐久性和水热稳定性。负载贵金属催化剂面临一个基本的热力学-动力学悖论：升高温度加速催化周转，但不可避免地诱导奥斯特瓦尔德熟化，这是一个由表面能驱动的过程，会使纳米粒子粗化并损害活性位点可及性。这一挑战在甲烷燃烧中尤为突出，其中 Pd 基催化剂在苛刻的水热条件下经历持续的结构和氧化还原演变。本文采用非平衡热冲击 NETS 策略在 MFI 沸石上设计空间均匀的 Pd 纳米粒子集合。超快加热-淬火过程限制成核后的纳米粒子扩散介导生长，从而抑制聚集并减少纳米级异质性。系统地调节加热速率、峰值温度和停留时间定义了一个控制纳米粒子均匀性和后续催化剂状态演变",
+  "zh_method": "未交代供热方式",
+  "zh_obj": "材料制备/结构调控",
+  "zh_title": "非平衡热冲击构建均匀的 Pd 纳米粒子集合用于鲁棒的甲烷燃烧"
+ },
  "10.1002/adma.75935": {
   "abstract": "ABSTRACT Plasma‐electrocatalytic tandem synthesis offers a promising mild route to NH 3 from air and water, yet efficient operation requires simultaneous rapid electron transport, interfacial water activation, and selective hydrogenation of NO x − intermediates. Here, a conductive‐active support synergy is realized by embedding highly dispersed Cu species within a CrO x framework on electrospun carbon nanofibers (CuCrO x /CNFs). The continuous CNF scaffold provides efficient electron‐transport pathways, while the local Cu‐CrO x environment couples interfacial water regulation with nitrogen‐intermediate conversion. Structural analyses support the incorporation of predominantly O‐coordinated, highly dispersed Cu species into CrO x . CuCrO x /CNFs delivers an NH 3 Faradaic efficiency of ≈97% and a production rate of ≈89.25 mg cm −2 h −1 at −0.9 V (vs. RHE) for NO 2 − reduction. Potential‐dependent in situ infrared spectroscopy reveals enrichment of strongly hydrogen‐bonded interfacial water under cathodic polarization. Differential electrochemical mass spectrometry and density functional theory calculations indicate that the Cu─CrO x structure facilitates surface *H generation and lowers the thermodynamic requirement for the *NO → *HNO step. Using an authentic plasma‐derived NO x − absorbate, the catalyst maintains a Faradaic efficiency above 90% and a production rate of ≈100 mg cm −2 h −1 at 1 A cm −2 for 7 d. Recovery of NH 3 /NH 4 Cl and techno‐economic analysis highlight the potential of this process.",
   "authors": [
@@ -5776,6 +5816,44 @@
   "zh_obj": "电化学氮还原；涉及Ru/钌体系",
   "zh_title": "Grand Canonical Deep Potential 分子模拟揭示电催化氮还原中的溶剂重排与核量子效应"
  },
+ "10.1021/acs.langmuir.6c04252": {
+  "abstract": "Abstract Polymers have attracted significant attention in microelectronics, particularly as photoresists, due to their low-cost, low-temperature processing and chemically tailorable functionalities. However, as device dimensions continue to shrink, purely organic photoresists often lack sufficient etch resistance, leading to challenges in maintaining structural integrity. Consequently, atomic layer deposition (ALD) of inorganic films both on and in organic resists has gained increasing interest as an effective strategy for enhancing their etch contrast. In this work, we explore the effects of the precursor structure, polymer functional groups, and processing conditions on the ALD infiltration of polymers. Specifically, we demonstrate how Al-precursor choice (trimethylaluminum, TMA; triethylaluminum, TEA; and triisobutylaluminum, TIBA) and process temperature influence Al2O3 ALD infiltration into ∼25 nm thin films of polystyrene and its derivatives [polystyrene, PS; poly(4-methylstyrene), PMS; and poly(4-tert-butylstyrene), PtBS]. Characterization techniques reveal aluminum incorporation throughout the film depth, indicating precursor diffusion and nucleation within the polymer matrix. X-ray photoelectron spectroscopy (XPS) results show that TMA and TEA exhibit similar growth trends across the three polymers, with the highest amount of Al2O3 observed on PtBS at 120 °C and less deposited on PS and PMS. In contrast, the largest precursor, TIBA, shows comparable amounts of Al2O3 deposition across all three polymers at each cycle number tested at 120 °C. Furthermore, depositions at 200 °C reveal low Al uptake across all precursor–polymer combinations, underscoring the important role of temperature in this process. Depth-profiling experiments reveal that the distribution of Al throughout the polymer thin film at 120 and 200 °C depends on several factors such as the polymer glass transition temperature (Tg) and precursor size. After polymer removal via thermal annealing, XPS analysis shows that the Al2O3 content from TMA is similar across all polymers, whereas less Al2O3 is deposited from TIBA than TMA. This work offers guidance for the rational design of ALD processes on polymeric and other organic substrates.",
+  "authors": [
+   "Maggy Harake",
+   "Tzu-Ling Liu",
+   "Yu-Sen Jiang",
+   "Bang T. Nhan",
+   "Stacey F. Bent"
+  ],
+  "brief_by": "glm-4-flash-250414",
+  "brief_from": "abstract",
+  "brief_v": 4,
+  "cross": false,
+  "date": "2026-12-22",
+  "doi": "10.1021/acs.langmuir.6c04252",
+  "first_seen": "2026-12-22T17:58:48Z",
+  "id": "10.1021/acs.langmuir.6c04252",
+  "kind": "journal",
+  "origin": "日常",
+  "score": 18,
+  "source": "Langmuir",
+  "tier": "transferable",
+  "title": "Polymer Functional Groups and Precursor Sterics Influence Al2O3 Atomic Layer Deposition Uptake and Distribution in Polystyrene Derivatives",
+  "top": false,
+  "topics": [
+   "ald"
+  ],
+  "url": "https://doi.org/10.1021/acs.langmuir.6c04252",
+  "via": "Crossref",
+  "watch": [],
+  "why": [
+   "Atomic Layer Deposit"
+  ],
+  "zh_brief": "研究 Al-前驱体选择（三甲基铝 TMA；三乙基铝 TEA；三异丁基铝 TIBA）和处理温度对 Al2O3 原子层沉积在约 25 nm 厚的聚苯乙烯及其衍生物[聚苯乙烯 PS；聚(4-甲基苯乙烯) PMS；聚(4-叔丁基苯乙烯) PtBS]中的渗透影响。表征技术显示铝在整个膜厚度中均匀掺入，表明前驱体扩散和聚合物基质中的成核。X 射线光电子能谱 XPS 结果显示 TMA 和 TEA 在三种聚合物上表现出相似的生长趋势，在 120 °C 时 PtBS 上沉积的 Al2O3 最多，而在 PS 和 PMS 上沉积较少。相比之下，体积最大的 TIBA 在 120 °C 时在三种聚合物上沉积的 Al2O3 量相当。此外，200 °C 时的沉积显示所有前驱体-聚合物组合的 Al 摄取量都很低，突出了温度在此过程中的重要作用。深度剖析实验揭示了 Al 的分布...",
+  "zh_method": "未交代供热方式",
+  "zh_obj": "材料制备/结构调控；涉及原子层沉积",
+  "zh_title": "聚合物官能团和前驱体立体结构影响 Al2O3 原子层沉积在聚苯乙烯衍生物中的摄取和分布"
+ },
  "10.1021/acs.langmuir.6c04555": {
   "abstract": "Abstract Metal-free carbon nitride (CN) intrinsically suffers from electron localization arising from pz orbital overlap, resulting in inefficient charge separation and sluggish photocatalytic nitrate reduction kinetics. Herein, an intramolecular ternary homojunction is rationally engineered through the in situ thermal copolymerization of 2-aminopyridine, nicotinic acid, and urea. The resulting architecture integrates pristine heptazine-based unique carbon nitride (UCN), pyridine-functionalized UCN, and niacin-incorporated UCN into a compact multicomponent system. The synergistic coupling of edge functionalization and the ternary homojunction effectively delocalizes electrons, regulates the local electronic structure, and promotes multistep directional charge migration, thereby substantially accelerating charge separation and interfacial reaction kinetics. Consequently, the optimized A/NUCN-25 with high crystallinity achieves an NH3 production rate of 0.56 mmol gcat–1 h–1, with an NH3 selectivity as high as 98% and an apparent quantum efficiency of 8.56% at 420 nm. Notably, the catalyst maintains good activity under unconcentrated natural sunlight, demonstrating the practical applicability of this strategy. This work demonstrates an effective molecular engineering strategy to overcome electron localization in carbon nitride, providing a promising platform for efficient solar-driven nitrate-to-ammonia conversion.",
   "authors": [
@@ -7658,6 +7736,44 @@
   "zh_obj": "通用催化方法；涉及原子层沉积",
   "zh_title": "贵金属的原子层沉积：薄膜结构与应用的关联"
  },
+ "10.1063/5.0363003": {
+  "abstract": "The electrocatalytic nitrogen reduction reaction (NRR) is severely hampered by the competing hydrogen evolution reaction (HER) and the inertness of the N≡N bond. Herein, first-principles calculations are employed to systematically investigate late 3d M2C (M = Fe, Co, Ni, Cu, Zn) MXenes. Phonon and ab initio molecular dynamics simulations identify Fe2C, Co2C, and Ni2C as candidate metastable phases. Co2C exhibits the least negative NRR limiting potential (−0.65 V vs reversible hydrogen electrode) among the three catalysts. Computational hydrogen electrode calculations suggest a clearer thermodynamic preference for NRR over HER on Fe2C and Co2C than on Ni2C. Mechanistically, N2 preferentially adsorbs end-on. Although the side-on-initiated pathway on Fe2C exhibits a more favorable limiting potential (−0.25 V) than the end-on-initiated pathway (−0.69 V), Boltzmann estimates indicate a negligible side-on N2 population under adsorption pre-equilibrium (side-on/end-on population ratios of 10−8–10−5 at 298.15 K), making this advantage conditional. After the first hydrogenation, the end-on *NNH intermediate can rearrange into the more stable side-on *N–*NH configuration, with low activation free-energy barriers of 0.21–0.27 eV. COHP analyses reveal multiple M–N interactions and weakened N–N bonding in the side-on hydrogenated intermediates. The d-band center provides a qualitative descriptor of variations in N2 adsorption and NRR thermodynamics. These findings link adsorption-configuration evolution and multi-site interactions to N2 capture and activation on late 3d M2C MXenes.",
+  "authors": [
+   "Wei Qin",
+   "Zhiwei Wang",
+   "Min Wang",
+   "Jin Luo",
+   "Fu-Quan Bai"
+  ],
+  "brief_by": "glm-4-flash-250414",
+  "brief_from": "abstract",
+  "brief_v": 4,
+  "cross": false,
+  "date": "2026-12-22",
+  "doi": "10.1063/5.0363003",
+  "first_seen": "2026-12-22T17:58:48Z",
+  "id": "10.1063/5.0363003",
+  "kind": "journal",
+  "origin": "日常",
+  "score": 9,
+  "source": "The Journal of Chemical Physics",
+  "tier": "background",
+  "title": "Cooperative end-on capture and side-on activation of N2 on M2C MXenes for nitrogen reduction reaction",
+  "top": false,
+  "topics": [
+   "nh3"
+  ],
+  "url": "https://doi.org/10.1063/5.0363003",
+  "via": "Crossref",
+  "watch": [],
+  "why": [
+   "nitrogen reduction reaction"
+  ],
+  "zh_brief": "电催化氮还原反应 NRR 受竞争的析氢反应 HER 和 N≡N 键的惰性严重阻碍。本文采用第一性原理计算系统研究晚期 3d M2C（M = Fe, Co, Ni, Cu, Zn）MXenes。声子和从头算分子动力学模拟确定 Fe2C、Co2C 和 Ni2C 是候选亚稳态相。Co2C 在三种催化剂中表现出最负的 NRR 限制电位（-0.65 V vs 可逆氢电极）。计算氢电极计算表明 Fe2C 和 Co2C 比 Ni2C 更清楚地显示出 NRR 对 HER 的热力学偏好。机制上，N2 优先端基吸附。尽管 Fe2C 上的侧基启动途径比端基启动途径（-0.69 V）具有更有利的限制电位（-0.25 V），但玻尔兹曼估计表明在吸附预平衡下侧基 N2 人口可忽略不计（298.15 K 下的侧基/端基人口比率为 10^-8–10^-5），使这种优势有条件。在第一个氢化后，端基 *NNH 中间体可以重排",
+  "zh_method": "电化学驱动，不等于床层焦耳热",
+  "zh_obj": "电化学氮还原；涉及Fe/铁体系",
+  "zh_title": "M2C MXenes 对 N2 的协同端基捕获和侧基活化用于氮还原反应"
+ },
  "10.1080/01904167.2026.2760837": {
   "ab_check_v": 2,
   "ab_result": "found",
@@ -8683,6 +8799,49 @@
   "zh_method": "未交代供热方式",
   "zh_obj": "氨分解制氢",
   "zh_title": "从催化剂到工艺：氨裂解中连接研究与工业需求"
+ },
+ "10.3389/fnano.2026.1978087": {
+  "abstract": "The integration of high- k dielectrics with two-dimensional semiconductors remains challenging due to their limited surface reactivity and sensitivity to processing conditions. Methyl-terminated germanane ( GeCH 3 ) offers improved thermal stability compared with hydrogen-terminated germanane, making it a promising candidate for dielectric integration. Here, we investigate thermal atomic layer deposition of Al 2 O 3 on mechanically exfoliated GeCH 3 at 200 °C. Conventional atomic layer deposition results in sparse nucleation and nonuniform oxide growth. By introducing shortened purge intervals during the initial cycles, we achieve enhanced nucleation and more homogeneous Al 2 O 3 coverage without additional surface functionalization. Atomic force microscopy and scanning electron microscopy with energy-dispersive X-ray spectroscopy support oxide deposition on GeCH 3 while showing preservation of the overall flake morphology. X-ray photoelectron spectroscopy reveals partial Ge oxidation and a shift in the Ge 2p binding energy, whereas Raman and photoluminescence spectroscopic measurements indicate that the characteristic vibrational modes and optical emission energy are largely retained following deposition. These results demonstrate a practical approach to improving dielectric growth on methyl-terminated germanane and represent a step toward its integration into electronic and optoelectronic devices.",
+  "authors": [
+   "Saeed Rasouli",
+   "Zahra Kamranipour",
+   "Francesco Laudani",
+   "Annette Foelske",
+   "Abhijit Bera",
+   "Maharram Jabrayilov",
+   "Jeremy B. Essner",
+   "Matthew G. Panthani",
+   "Walter M. Weber",
+   "Daniele Nazzari"
+  ],
+  "brief_by": "glm-4-flash-250414",
+  "brief_from": "abstract",
+  "brief_v": 4,
+  "cross": false,
+  "date": "2026-12-22",
+  "doi": "10.3389/fnano.2026.1978087",
+  "first_seen": "2026-12-22T17:58:48Z",
+  "id": "10.3389/fnano.2026.1978087",
+  "kind": "journal",
+  "origin": "日常",
+  "score": 18,
+  "source": "Frontiers in Nanotechnology",
+  "tier": "transferable",
+  "title": "Atomic layer deposition of Al2O3 on methyl-terminated germanane",
+  "top": false,
+  "topics": [
+   "ald"
+  ],
+  "url": "https://doi.org/10.3389/fnano.2026.1978087",
+  "via": "Crossref",
+  "watch": [],
+  "why": [
+   "Atomic layer deposit"
+  ],
+  "zh_brief": "研究在 200 °C 时对机械剥离的甲基端基锗烷 GeCH3 的热原子层沉积 Al2O3。传统原子层沉积导致稀疏成核和不均匀的氧化层生长。通过在初始循环中引入缩短的吹扫间隔，实现了增强的成核和更均匀的 Al2O3 覆盖，而无需额外的表面官能化。原子力显微镜和扫描电子显微镜结合能 dispersive X-ray spectroscopy 支持在 GeCH3 上沉积氧化物，同时保持整体薄片形态。X 射线光电子能谱揭示部分 Ge 氧化和 Ge 2p 结合能的变化，而拉曼光谱和光致发光光谱测量表明沉积后特征振动模式和光致发光能量基本保留。这些结果展示了一种改善甲基端基锗烷上介电层生长的实用方法，并代表将其集成到电子和光电子器件中的一步...",
+  "zh_method": "未交代供热方式",
+  "zh_obj": "其他催化反应；涉及原子层沉积",
+  "zh_title": "在甲基端基锗烷上原子层沉积 Al2O3"
  },
  "10.3390/catal16121089": {
   "abstract": "Mechanochemical synthesis offers an effective route for preparing and modifying supported oxide catalysts by driving solid-state reactions and regulating defect populations, metal dispersion, and metal–support interfaces, often with reduced solvent consumption. This review focuses primarily on supported oxide catalysts, including metal species and atomically dispersed sites anchored on oxide supports, together with closely related oxide-based composites. Selected metallic, MOF-derived, and other non-oxide systems are discussed only as illustrative examples of mechanochemical activation and active-site regulation rather than as a comprehensive survey of these catalyst classes. However, the relationships among milling conditions, active-site formation, and catalytic performance are still difficult to quantify. We examine mechanical energy transfer, synthesis strategies, milling parameters, and reaction monitoring, emphasizing defect engineering, interfacial regulation, and single-atom catalysts. The review distinguishes structures formed during milling from those generated during subsequent thermal treatment or catalytic operation. We compare activity, selectivity, and stability in the selective catalytic reduction of NOx with ammonia (NH3-SCR), oxidation of carbon monoxide (CO) and volatile organic compounds (VOCs), CO2 conversion, and electrocatalysis. Across these reactions, increased milling intensity, defect abundance, or metal loading does not consistently improve catalytic performance; the coordination, accessibility, and stability of active sites are critical. Challenges include quantitative process characterization, synthesis reproducibility, equipment-derived contamination, continuous processing, and verification of environmental benefits. To relate milling conditions to catalyst performance, researchers need to pair mechanical measurements with time-resolved structural analysis and assess catalytic durability alongside process-level energy and material consumption. Such evidence is needed to identify when mechanochemical routes offer reproducible structural and functional advantages over conventional catalyst preparation.",

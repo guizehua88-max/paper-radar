@@ -43,14 +43,6 @@
  "cloud_imported": "2026-10-28T22:01:44Z",
  "history": [
   {
-   "at": "2026-11-22T03:06:14Z",
-   "errors": {
-    "补摘要": "部分请求失败（其余正常）：Semantic Scholar"
-   },
-   "new": 2,
-   "push": []
-  },
-  {
    "at": "2026-11-22T18:31:46Z",
    "errors": {
     "OpenAlex": "本次停用：HTTP 429（日常检索第 3 次）",
@@ -609,24 +601,36 @@
    },
    "new": 1,
    "push": []
+  },
+  {
+   "at": "2026-12-22T17:58:48Z",
+   "errors": {
+    "补摘要": "部分请求失败（其余正常）：Semantic Scholar"
+   },
+   "new": 4,
+   "push": [
+    "serverchan:ok"
+   ]
   }
  ],
  "initialized": true,
  "last_daily_status": {
-  "at": "2026-12-22T03:53:19Z",
-  "push": [],
+  "at": "2026-12-22T17:58:48Z",
+  "push": [
+   "serverchan:ok"
+  ],
   "sources": {
    "Crossref": {
     "calls": 20,
     "err": "",
     "fails": 0,
-    "n": 1155
+    "n": 1129
    },
    "OpenAlex": {
     "calls": 12,
     "err": "",
     "fails": 0,
-    "n": 15
+    "n": 18
    },
    "RSS · Advanced Energy Materials": {
     "calls": 1,
@@ -650,13 +654,13 @@
     "calls": 1,
     "err": "",
     "fails": 0,
-    "n": 169
+    "n": 146
    },
    "RSS · Chem": {
     "calls": 1,
     "err": "",
     "fails": 0,
-    "n": 46
+    "n": 47
    },
    "RSS · Communications Chemistry": {
     "calls": 1,
@@ -758,17 +762,17 @@
     "calls": 1,
     "err": "部分请求失败（其余正常）：Semantic Scholar",
     "fails": 0,
-    "n": 200
+    "n": 239
    }
   },
-  "中文简介": "新写 1 篇",
-  "新增相关": 1,
+  "中文简介": "新写 4 篇",
+  "新增相关": 4,
   "模式": "日常",
-  "补摘要": "200/542",
-  "达到推送标准": 0
+  "补摘要": "239/529",
+  "达到推送标准": 2
  },
- "last_push_at": "2026-12-20T01:52:38Z",
- "last_run": "2026-12-22T03:53:19Z",
+ "last_push_at": "2026-12-22T17:58:48Z",
+ "last_run": "2026-12-22T17:58:48Z",
  "rebackfill": {
   "done": [
    "2024-01",
