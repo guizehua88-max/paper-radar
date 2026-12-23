@@ -3160,6 +3160,39 @@
   "zh_obj": "其他催化反应",
   "zh_title": "基于第一性原理设计的闪蒸焦耳加热蒸汽甲烷重整反应器及其放大研究"
  },
+ "10.1016/j.cej.2026.185602": {
+  "abstract": "",
+  "authors": [
+   "Mingchen Gou",
+   "Bin Zhang",
+   "Yang Su",
+   "Xiaoxu Deng",
+   "Peng Chen"
+  ],
+  "cross": false,
+  "date": "2026-12",
+  "doi": "10.1016/j.cej.2026.185602",
+  "first_seen": "2026-12-23T03:18:13Z",
+  "id": "10.1016/j.cej.2026.185602",
+  "kind": "journal",
+  "origin": "日常",
+  "score": 9,
+  "source": "Chemical Engineering Journal",
+  "tier": "background",
+  "title": "Charge confluence effect promoted by positional engineering for ultradilute nitrate-to-ammonia photoreduction",
+  "top": false,
+  "topics": [
+   "nh3"
+  ],
+  "url": "https://doi.org/10.1016/j.cej.2026.185602",
+  "via": "Crossref",
+  "watch": [],
+  "why": [
+   "nitrate-to-ammonia"
+  ],
+  "zh_method": "未交代供热方式",
+  "zh_obj": "过程待核实"
+ },
  "10.1016/j.cej.2026.185628": {
   "ab_check_v": 2,
   "ab_result": "partial",
@@ -3471,6 +3504,43 @@
   "zh_method": "电化学驱动，不等于床层焦耳热",
   "zh_obj": "电化学氮还原；涉及Fe/铁体系、碳材料",
   "zh_title": "基于吡嗪基石墨烯负载异核铁基催化剂电还原氮气生成氨的理论研究"
+ },
+ "10.1016/j.cjsc.2026.101181": {
+  "abstract": "",
+  "authors": [
+   "Li Chen",
+   "Fangrui Zhao",
+   "Yani Dong",
+   "Guangmin Ren",
+   "Jiaxin Liu",
+   "Tuo Guo",
+   "Qingjie Guo"
+  ],
+  "cross": false,
+  "date": "2026-12",
+  "doi": "10.1016/j.cjsc.2026.101181",
+  "first_seen": "2026-12-23T03:18:13Z",
+  "id": "10.1016/j.cjsc.2026.101181",
+  "kind": "journal",
+  "origin": "日常",
+  "score": 21,
+  "source": "Chinese Journal of Structural Chemistry",
+  "tier": "transferable",
+  "title": "Facet-Dependent Oxygen Vacancy Engineering in CeO2 Nanocrystals via Joule Heating for Enhanced Photocatalytic Nitrogen Reduction",
+  "top": false,
+  "topics": [
+   "nh3",
+   "joule"
+  ],
+  "url": "https://doi.org/10.1016/j.cjsc.2026.101181",
+  "via": "Crossref",
+  "watch": [],
+  "why": [
+   "Photocatalytic Nitrogen Reduction",
+   "Joule Heat"
+  ],
+  "zh_method": "焦耳热用于制备",
+  "zh_obj": "制氨路线未明确"
  },
  "10.1016/j.cplett.2026.143169": {
   "ab_check_v": 2,
@@ -5535,6 +5605,46 @@
   "zh_obj": "电化学氮还原；涉及Ru/钌体系",
   "zh_title": "电催化氨氧化：钌多吡啶配合物的经验教训"
  },
+ "10.1021/acs.energyfuels.6c04042": {
+  "abstract": "Abstract Defect engineering on a TiO2-based photocatalyst via argon-jet plasma modification for improving photocatalytic green ammonia production is poorly understood. Here, we investigate the effect of argon-jet plasma-induced oxygen vacancy (Ov) concentration on TiO2 for photocatalytic ammonium (NH4+). Compared to pristine TiO2 (1162.4 mg L−1 g h−1), TiO2 with 30 min of argon-jet plasma treatment (P25/P30) exhibited a 5.4-fold higher NH4+ formation rate (6333.6 mg L−1 g h−1). The Rietveld refinement X-ray diffraction suggested that the expansion of the lattice cell of anatase with the increased plasma exposure time up to 30 min, with contraction of the lattice cell for 45 min, correlated with the photocatalytic NH4+ production performance. This is because of the expansion of the anatase lattice cell via plasma treatment increasing the Ov and defect density. Photoluminescence and time-resolved photoluminescence analysis revealed that the Ar-jet plasma treatment on TiO2 induced mid-bandgap formation, enabling visible-light excitation. In situ surface-enhanced Raman spectroscopy analysis revealed that the Ar-jet plasma-treated TiO2 improved the N2 interaction via the defect sites and •NO radical production. This study highlights the importance of Ar-jet plasma treatment time on TiO2 to improve the mid-bandgap formation via inducing Ov and improving the photocatalytic NH4+ production.",
+  "authors": [
+   "Tae-I Kang",
+   "Jun Sup Lim",
+   "Farahin Mohd Jais",
+   "Yun Liu",
+   "Eun Ha Choi",
+   "Yeomin Yoon",
+   "Min Jang",
+   "Choe Earn Choong"
+  ],
+  "brief_by": "glm-4.7-flash",
+  "brief_from": "abstract",
+  "brief_v": 4,
+  "cross": false,
+  "date": "2026-12-22",
+  "doi": "10.1021/acs.energyfuels.6c04042",
+  "first_seen": "2026-12-23T03:18:13Z",
+  "id": "10.1021/acs.energyfuels.6c04042",
+  "kind": "journal",
+  "origin": "日常",
+  "score": 9,
+  "source": "Energy & Fuels",
+  "tier": "background",
+  "title": "Mid-Bandgap Engineering of TiO2 via Argon-Jet Plasma for Enhancing Photocatalytic Ammonia Production",
+  "top": false,
+  "topics": [
+   "nh3"
+  ],
+  "url": "https://doi.org/10.1021/acs.energyfuels.6c04042",
+  "via": "Crossref",
+  "watch": [],
+  "why": [
+   "Ammonia Production"
+  ],
+  "zh_brief": "Ar-jet plasma 处理 TiO2 诱导氧空位形成中带隙，30 min 处理后的 P25/P30 样品 NH4+ 生成速率比原始 TiO2 高 5.4 倍，且晶格膨胀增加了缺陷密度。",
+  "zh_method": "光驱动",
+  "zh_obj": "等离子体制氨"
+ },
  "10.1021/acs.energyfuels.6c05119": {
   "abstract": "The transition toward sustainable energy and low-carbon chemical technologies requires reaction platforms that overcome kinetic and mass-transfer limitations while reducing energy demand. Water microdroplets provide an unconventional reaction environment in which gas−liquid interfacial effects can create physicochemical conditions distinct from those of bulk water. This review examines microdroplets as a platform for sustainable energy conversion and fuel-related chemistry, focusing on interfacial mechanisms, reaction pathways, applications, and engineering constraints. Depending on droplet-generation method and formulation, these systems can exhibit large interfacial areas, nonequilibrium charging, evaporative concentration, and short residence times, which may influence local electric fields, reactive oxygen species (ROS) formation, and reaction kinetics. Accordingly, microdroplet-driven chemistry is discussed in terms of electric-field-dominated, radical-mediated, and interface-governed selective transformations, with recognition that these categories can overlap. Energy and fuel applications include hydrogen production from ammonia and liquid organic hydrogen carriers, methane conversion, and nitrogen fixation, alongside pollutant treatment and organic synthesis. Importantly, this review distinguishes reaction-rate enhancement from process-level sustainability. Although microdroplets can accelerate selected reactions and reduce reliance on conventional catalysts or reagents, droplet generation requires energy, while low throughput, nozzle instability, solvent loss, and dilute-product separation impose process penalties. An integrated energy and engineering framework therefore considers process-level net energy balances and a screening-level process energy-benefit ratio (EBR), alongside throughput, separation burden, and system-level emissions, to assess practical scalability. The analysis identifies potential niches in intensified energy conversion, distributed hydrogen generation, targeted pollutant treatment, and selected high-value chemical transformations, while defining the evidence and engineering requirements that must be met before broader deployment can be justified.",
   "authors": [
@@ -6137,6 +6247,52 @@
   "zh_method": "未交代供热方式",
   "zh_obj": "氨分解制氢",
   "zh_title": "氧如何重塑 Rh/Al2O3 上氨分解：空间分辨的相变与 DFT 深度洞察"
+ },
+ "10.1021/acscatal.6c08209": {
+  "abstract": "Abstract The pronounced structure sensitivity of ammonia synthesis dictates that ultrasmall Ru clusters typically exhibit low activity due to the scarcity of B5 sites. However, the underlying electronic regulation mechanism of this size effect, particularly the role of electronic metal−support interactions (eMSIs) in modulating Ru structure and electron density and exacerbating hydrogen poisoning, remains poorly understood. Here, we elucidate the electronic modulation mechanism behind this size effect via a facile thermal tailoring strategy. By modulating eMSIs of Ru/CeO2, we achieve an order-of-magnitude higher ammonia synthesis activity than that obtained via conventional oxidative-reductive treatment (OR). Unlike the electron-deficient, highly dispersed Ru clusters from conventional treatment that suffer from severe active-site blocking, direct reductive (DR) treatment generates electron-rich Ru nanoparticles with abundant B5 sites for enhanced N2 activation. Moreover, kinetic analysis estimates that this strategy reduces hydrogen coverage from 79 to 28% (a factor of 2.8), effectively alleviating hydrogen poisoning. This work provides a rational design strategy for efficient ammonia synthesis and offers fundamental insights into mitigating hydrogen poisoning in structure-sensitive catalysis.",
+  "authors": [
+   "Yukun Bai",
+   "Yuanchao Shao",
+   "Guangting Zou",
+   "Hangjin Wu",
+   "Yongpeng Ren",
+   "Haojie Li",
+   "Yaru Li",
+   "Tao Jin",
+   "Haoran Shi",
+   "Yuanjie Xu",
+   "Yu Tang",
+   "Kunming Pan",
+   "Jinshu Tian",
+   "Xiaonian Li"
+  ],
+  "brief_by": "glm-4.7-flash",
+  "brief_from": "abstract",
+  "brief_v": 4,
+  "cross": false,
+  "date": "2026-12-22",
+  "doi": "10.1021/acscatal.6c08209",
+  "first_seen": "2026-12-23T03:18:13Z",
+  "id": "10.1021/acscatal.6c08209",
+  "kind": "journal",
+  "origin": "日常",
+  "score": 32,
+  "source": "ACS Catalysis",
+  "tier": "direct",
+  "title": "Metal−Support Interactions Governed by Tuning Thermal Treatment for Enhanced Ammonia Synthesis",
+  "top": true,
+  "topics": [
+   "nh3"
+  ],
+  "url": "https://doi.org/10.1021/acscatal.6c08209",
+  "via": "Crossref",
+  "watch": [],
+  "why": [
+   "Ammonia Synthesis"
+  ],
+  "zh_brief": "通过调节 Ru/CeO2 的电子金属-载体相互作用，直接还原处理生成电子富集的 Ru 纳米颗粒，其氨合成活性比传统氧化还原处理高出一个数量级，氢覆盖率从 79% 降至 28%。",
+  "zh_method": "未交代供热方式",
+  "zh_obj": "制氨路线未明确；涉及Ru/钌体系"
  },
  "10.1021/acsenergylett.6c02231": {
   "abstract": "Abstract Lithium-mediated nitrogen reduction (Li-NRR) is a promising route to green ammonia, but its efficiency is limited by parasitic electrolyte degradation. Here, we combine a Cantor high-entropy alloy (HEA) cathode (CoCrFeMnNi) with the sterically hindered, biomass-derived solvent 2-methyltetrahydrofuran (MeTHF) to limit electrolyte degradation under ambient conditions. Differential electrochemical mass spectrometry (DEMS) of the feed gas and Ar controls excluded significant contributions from adventitious nitrogen sources. Raman spectra of the electrolyte after electrolysis showed poly-THF formation in THF, whereas MeTHF remained unchanged. XPS revealed similar inorganic SEI constituents (Li2CO3 and LiOH) in both solvents; however, on the alloy, MeTHF yields discrete, faceted deposits in which ex situ Raman resolves the same constituents as crystalline Li2CO3 and LiOH·H2O, instead of the fragmented, C-rich deposits formed in THF. This system achieves a faradaic efficiency (FE) of 55.9% at ambient pressure and a low current density (0.6 mA cm−2) and remains stable over 10 h, whereas on Cu, the same solvent gives only 10.5% FE. These findings establish synergistic electrocatalyst−solvent design, based on electrolyte stability and deposit morphology, as a strategic tool for sustainable nitrogen fixation.",
@@ -8759,6 +8915,43 @@
   "zh_brief": "研究者在 ZnIn2S4 上通过光沉积锚定 Co 单原子以调控电子结构并活化 NO3-。引入的硫桥实现了从 In-S 位点到 Co 中心的逆向氢溢流，促进氮中间体逐步氢化为氨并抑制析氢反应。优化后的 Co0.05-ZIS 在 10 次循环中保持稳定，NH3 产率为 486.3 μmol g-1 h-1，选择性高达 90.68%。",
   "zh_method": "光驱动",
   "zh_obj": "光催化硝酸盐转化"
+ },
+ "10.26599/nr.2027.94909431": {
+  "abstract": "Abstract The antenna-reactor architecture has emerged as a distinctive catalyst design that enables efficient light harvesting and catalytic conversion. In this system, plasmonic metal antennas capture electromagnetic energy, while reactor components containing active sites promote chemical transformations. Plasmon excitation supplies energy through hot-carrier transfer, near-field coupling, resonance energy transfer, chemical interface damping, and localized heating; the dominant channel is set by the interface and reaction conditions. This separation of optical and catalytic functions enables antenna-reactor photocatalysts to regulate reaction rates and product selectivity. The central task is therefore to connect energy-transfer evidence and reactor-site chemistry to reaction-specific structural design. This review summarizes recent advances in antenna-reactor photocatalysts. We first discuss the fundamental principles of localized surface plasmon resonance-driven energy conversion and energy transfer pathways, including hot-carrier injection, near-field coupling, plasmon-induced resonance energy transfer, chemical interface damping, and photothermal effects. We then examine how heterodimer, core-shell and satellite, multi-reactor, single-atom, dual-plasmonic, and earth-abundant architectures address field localization, carrier extraction, catalytic-site identity, heat management, and stability. Finally, we highlight their applications in ammonia synthesis, water splitting, organic transformations, and carbon dioxide reduction, and emphasize the importance of establishing mechanism-guided design strategies for next-generation antenna-reactor photocatalysts.",
+  "authors": [
+   "Yuqi Zhang",
+   "Yujie Li",
+   "Zijun Li",
+   "Longlu Wang",
+   "Shiyan Wang"
+  ],
+  "brief_by": "glm-4.7-flash",
+  "brief_from": "abstract",
+  "brief_v": 4,
+  "cross": false,
+  "date": "2026-12-15",
+  "doi": "10.26599/nr.2027.94909431",
+  "first_seen": "2026-12-23T03:18:13Z",
+  "id": "10.26599/nr.2027.94909431",
+  "kind": "journal",
+  "origin": "日常",
+  "score": 6,
+  "source": "Nano Research",
+  "tier": "background",
+  "title": "Antenna-reactor photocatalysts: fundamental mechanisms, rational design and diverse catalytic applications",
+  "top": false,
+  "topics": [
+   "nh3"
+  ],
+  "url": "https://doi.org/10.26599/nr.2027.94909431",
+  "via": "Crossref",
+  "watch": [],
+  "why": [
+   "ammonia synthesis"
+  ],
+  "zh_brief": "该综述总结了天线-反应器光催化剂的原理，包括局域表面等离激元共振驱动的能量转换路径，以及异二聚体、核壳、单原子等结构在光捕获和催化转化中的应用。",
+  "zh_method": "光驱动",
+  "zh_obj": "制氨路线未明确"
  },
  "10.3389/fenrg.2026.1826597": {
   "abstract": "Ammonia cracking is a key technology that enables hydrogen to be used as a clean energy carrier, particularly in decentralized applications where direct hydrogen transport is impractical. Despite extensive research on catalyst development, most studies are conducted under laboratory conditions which fail to replicate industrial environments, characterized by high temperatures, high pressures, elevated gas hourly space velocity (GHSV), and the presence of feed impurities. This work addresses this gap by benchmarking a reference catalyst alongside other relevant catalysts under industrially relevant conditions: pressures up to 50 bar g, GHSV up to 25′000 h -1 , and feed compositions including 1 vol% H 2 O, as typically found in commercial-grade ammonia. Tests were performed across a wide temperature range (350°C–700 °C), with each condition held at steady state for 90 min. Results reveal significant differences in catalyst performance under these demanding conditions. While the benchmark Ni-based catalyst demonstrates robust activity and water tolerance, the benchmarked Ba–Co formulation exhibits superior low-temperature activity but suffers from strong sensitivity to water. These findings highlight the importance of incorporating realistic operating conditions in laboratory benchmarking to guide catalyst selection and process design, ensuring that laboratory results reliably translate to commercial performance and reduce scale-up uncertainties.",
