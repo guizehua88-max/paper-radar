@@ -853,6 +853,50 @@
   "zh_method": "电化学驱动，不等于床层焦耳热",
   "zh_obj": "电化学氮还原"
  },
+ "10.1002/anie.1406701": {
+  "abstract": "Electrochemical nitrate reduction reaction (NO 3 RR) for ammonia (NH 3) synthesis offers a sustainable ambient route but suffers from a complex proton‐coupled electron transfer (PCET) process with severe hydrogen evolution reaction (HER) competition. Conventional Cu catalysts favor NO 3 − adsorption and suppress HER, yet are limited by the insufficient proton transfer especially under alkaline conditions. Herein, we report an anti‐deprotonation microenvironment regulation strategy to boost proton transfer for efficient NO 3 RR by constructing Cu and Co single‐atom sites on a sulfonated lignin‐functionalized polyaniline (SL‐PANI) support (CuCo/SL‐PANI). By incorporating SL, SL‐PANI maintains a protonated structure in 1 M KOH, ensuring efficient proton hopping between single‐atom sites. Additionally, SL optimizes the coordination environment of single‐atom sites, thereby lowering the energy barrier for the key *NO to *NOH protonation step. Meanwhile, SL acts synergistically with the Co‐N 2 O 2 site to provide sufficient protons for the hydrogenation process. Consequently, the CuCo/SL‐PANI achieves a maximum NH 3 yield rate of 89.33 mg h −1 cm −2 under industry‐relevant current densities and operated stably for 100 h in flow cells, outperforming most state‐of‐the‐art catalysts. This work establishes an ideal solution for proton transfer enhancement of complex PCET electrocatalytic processes and emphasizes the significant potential of biomass like lignin in the regulation of catalyst performance.",
+  "authors": [
+   "Tairan Pang",
+   "Mingxuan Liu",
+   "Yifan Shao",
+   "Junkai Li",
+   "Yinjuan Wan",
+   "Yuanjiamei Zhou",
+   "Guanhua Wang",
+   "Wenjie Sui",
+   "Xin Shi",
+   "Hu Li",
+   "Chuanling Si"
+  ],
+  "brief_by": "glm-4.7-flash",
+  "brief_from": "abstract",
+  "brief_v": 4,
+  "cross": false,
+  "date": "2026-12-23",
+  "doi": "10.1002/anie.1406701",
+  "first_seen": "2026-12-24T17:46:12Z",
+  "id": "10.1002/anie.1406701",
+  "kind": "journal",
+  "origin": "日常",
+  "score": 10,
+  "source": "Angewandte Chemie International Edition",
+  "tier": "background",
+  "title": "Lignin‐Polyaniline Anchored CuCo Single Atoms Enable Sustained Proton Transfer for Efficient Nitrate Electroreduction to Ammonia",
+  "top": true,
+  "topics": [
+   "nh3"
+  ],
+  "url": "https://doi.org/10.1002/anie.1406701",
+  "via": "OpenAlex",
+  "watch": [],
+  "why": [
+   "nitrate reduction"
+  ],
+  "zh_brief": "报道通过在磺化木质素功能化聚苯胺（SL-PANI）载体上构建 Cu 和 Co 单原子位点，利用抗脱质子微环境调控策略提升质子转移。CuCo/SL-PANI 在 1 M KOH 中实现最大氨产率 89.33 mg h−1 cm−2，并在流池中稳定运行 100 h。",
+  "zh_method": "电化学驱动，不等于床层焦耳热",
+  "zh_obj": "电化学硝酸盐还原",
+  "zh_title": "木质素-聚苯胺锚定 CuCo 单原子实现高效硝酸盐电还原制氨"
+ },
  "10.1002/anie.2190580": {
   "abstract": "Cathodic reconstruction of CuBi 2 O 4 , selected with *NO binding as a descriptor, yields an amorphous BiCu catalyst proposed to contain Bi-rich surface sites modulated by subsurface Cu. It reaches 97.22% ± 0.2% Faradaic efficiency for nitrate-to-hydroxylamine electrosynthesis at an NH 2 OH partial current density of 106.24 ± 5.7 mA cm − 2 , and the recovered NH 2 OH is used to synthesize oximes. ABSTRACT Electrochemical nitrate reduction is a green alternative route to hydroxylamine (NH 2 OH), a key precursor to oximes. However, its electrosynthesis faces an activity–selectivity trade-off: fast hydrogenation of nitrate-derived intermediates is needed for high rates, but over-hydrogenation reduces NH 2 OH to NH 3 . DFT calculations on eight monometallic surfaces identify *NO binding as a common descriptor for *NO→*NHO hydrogenation (governing activity) and NH 2 OH desorption (governing selectivity), coupling the two through scaling relations. Guided by these relations, we selected CuBi 2 O 4 as a precursor that reconstructs under acidic nitrate reduction into a BiCu catalyst with a Bi-rich surface and Cu-enriched subsurface. An idealized BiCu model deviates favorably from these relations, facilitating *NO hydrogenation without strengthening *NH 2 OH binding and thus favoring NH 2 OH release over further reduction. The reconstructed catalyst achieves 97.22% ± 0.2% NH 2 OH Faradaic efficiency at a partial current density of 106.24 ± 5.7 mA cm − 2 and retains 93.47% ± 1.7% efficiency at 170.16 ± 3.1 mA cm − 2 . In a flow cell, it maintains >80% efficiency for 240 h at 400 mA cm − 2 , and NH 2 OH is isolated as NH 2 OH·HCl for oxime synthesis. These results highlight cathodic reconstruction as a route to subsurface-modified surfaces that relax monometallic scaling constraints.",
   "authors": [
@@ -3468,6 +3512,53 @@
   "zh_method": "反应阶段焦耳/电阻供热",
   "zh_obj": "其他催化反应",
   "zh_title": "基于第一性原理设计的闪蒸焦耳加热蒸汽甲烷重整反应器及其放大研究"
+ },
+ "10.1016/j.cej.2026.185585": {
+  "ab_check_v": 2,
+  "ab_result": "retry",
+  "ab_source_checked_at": {
+   "Europe PMC": "2026-12-24",
+   "OpenAlex": "2026-12-24"
+  },
+  "ab_sources_checked": [
+   "Europe PMC",
+   "OpenAlex"
+  ],
+  "ab_try": "2026-12-24",
+  "abstract": "",
+  "authors": [
+   "Zheng Shu",
+   "Jiabao Zhu",
+   "Naibin Wang",
+   "Yongqing Cai"
+  ],
+  "brief_by": "glm-4.7-flash",
+  "brief_from": "title",
+  "brief_v": 4,
+  "cross": false,
+  "date": "2026-12",
+  "doi": "10.1016/j.cej.2026.185585",
+  "first_seen": "2026-12-24T17:46:12Z",
+  "id": "10.1016/j.cej.2026.185585",
+  "kind": "journal",
+  "origin": "日常",
+  "score": 9,
+  "source": "Chemical Engineering Journal",
+  "tier": "background",
+  "title": "Screening transition-metal-doped phosphorene for efficient and selective nitrate-to-ammonia electrocatalysts by DFT assisted with constant-potential molecular dynamics",
+  "top": false,
+  "topics": [
+   "nh3"
+  ],
+  "url": "https://doi.org/10.1016/j.cej.2026.185585",
+  "via": "Crossref",
+  "watch": [],
+  "why": [
+   "nitrate-to-ammonia"
+  ],
+  "zh_method": "电化学驱动，不等于床层焦耳热",
+  "zh_obj": "电化学硝酸盐还原",
+  "zh_title": "利用恒电位分子动力学辅助 DFT 筛选掺杂磷烯的高效选择性硝酸盐-氨电催化剂"
  },
  "10.1016/j.cej.2026.185602": {
   "ab_check_v": 2,
@@ -6126,6 +6217,52 @@
   "zh_obj": "材料制备/结构调控；涉及原子层沉积",
   "zh_title": "SiO₂ 原子层沉积中表面羟基碱性与其反应性之间的关联"
  },
+ "10.1016/j.susc.2026.123164": {
+  "ab_check_v": 2,
+  "ab_result": "retry",
+  "ab_source_checked_at": {
+   "Europe PMC": "2026-12-24",
+   "OpenAlex": "2026-12-24"
+  },
+  "ab_sources_checked": [
+   "Europe PMC",
+   "OpenAlex"
+  ],
+  "ab_try": "2026-12-24",
+  "abstract": "",
+  "authors": [
+   "Guozheng Zhao",
+   "Fang Yuan",
+   "Chaozheng He"
+  ],
+  "brief_by": "glm-4.7-flash",
+  "brief_from": "title",
+  "brief_v": 4,
+  "cross": false,
+  "date": "2026-12",
+  "doi": "10.1016/j.susc.2026.123164",
+  "first_seen": "2026-12-24T17:46:12Z",
+  "id": "10.1016/j.susc.2026.123164",
+  "kind": "journal",
+  "origin": "日常",
+  "score": 9,
+  "source": "Surface Science",
+  "tier": "background",
+  "title": "Spontaneous dissociation of NO₂ on Al₂C monolayer: A theoretical study toward enhanced nitrogen reduction reaction",
+  "top": false,
+  "topics": [
+   "nh3"
+  ],
+  "url": "https://doi.org/10.1016/j.susc.2026.123164",
+  "via": "Crossref",
+  "watch": [],
+  "why": [
+   "nitrogen reduction reaction"
+  ],
+  "zh_method": "未交代供热方式",
+  "zh_obj": "制氨路线未明确",
+  "zh_title": "Al₂C 单层上 NO₂ 的自发解离：面向增强氮还原反应的理论研究"
+ },
  "10.1016/j.susmat.2026.e02401": {
   "ab_check_v": 2,
   "ab_result": "partial",
@@ -6819,6 +6956,44 @@
   "zh_method": "焦耳热用于制备",
   "zh_obj": "材料制备/结构调控；涉及Fe/铁体系、碳材料",
   "zh_title": "过渡金属 d 轨道耦合驱动闪蒸焦耳热再生废石墨过程中的缺陷重构"
+ },
+ "10.1021/acsami.6c20312": {
+  "abstract": "Abstract Balancing low precious-metal loading with high activity and stability is the theme of our work, wherein the promotional effect of the alkali metal as a promoter (P) enables high conversion at low temperature using ∼1 wt % ruthenium dispersed on boron nitride nanotubes (P-Ru/BNNT) as a catalyst for ammonia-to-hydrogen production. The sequential sonication-assisted impregnation synthesis process ensures strategically placed promoters along the ruthenium surface to maximize the electron donation to the ruthenium, thereby creating a catalytic rich Ru-promoter interface. The catalytic activity aligns in the order of Cs5.14Ru1.01/BNNT &gt; K4.61Ru1.07/BNNT &gt; Ba5.44Ru1.21/BNNT &gt; Ru1.18/BNNT &gt; Sr4.28Ru1.23/BNNT. The dual promotional effect of the cesium ions results in an increase in the electron density at the Cs-Ru/BNNT interface and enhance the surface basic environment, which translates into improved NH3 conversion at moderate Cs loading. The Cs5.14Ru1.01/BNNT results in 82.56% NH3 conversion at 500 °C along with a high hydrogen formation rate of 5473.83 mmol gRu−1 min−1. When comparing longevity in terms of recyclability and long-term stability, the Cs5.14Ru1.01/BNNT shows negligible loss of activity for cycle stability and good long-term activity at 450 °C up to 100 h. The NH3-TPD/MS and CO-chemisorption studies justify the enhancement in catalytic conversion due to the presence of a strong metal−base interaction in Cs5.14Ru1.01/BNNT. Our finding offers a new perspective for the future design of a low-ruthenium BNNT catalyst toward maximizing atomic efficiency by reducing Ru loading and simultaneously enhancing intrinsic activity and thermal stability.",
+  "authors": [
+   "Dolly Yadav",
+   "Chaerin Song",
+   "Caleb Gyan-Barimah",
+   "Jeongseon Park",
+   "Jaewoo Kim"
+  ],
+  "brief_by": "glm-4.7-flash",
+  "brief_from": "abstract",
+  "brief_v": 4,
+  "cross": false,
+  "date": "2026-12-24",
+  "doi": "10.1021/acsami.6c20312",
+  "first_seen": "2026-12-24T17:46:12Z",
+  "id": "10.1021/acsami.6c20312",
+  "kind": "journal",
+  "origin": "日常",
+  "score": 9,
+  "source": "ACS Applied Materials & Interfaces",
+  "tier": "background",
+  "title": "Cesium-Promoted Ruthenium-Decorated Boron Nitride Nanotube Catalysts for Low Temperature Hydrogen Production from Ammonia",
+  "top": false,
+  "topics": [
+   "nh3"
+  ],
+  "url": "https://doi.org/10.1021/acsami.6c20312",
+  "via": "Crossref",
+  "watch": [],
+  "why": [
+   "Hydrogen Production from Ammonia"
+  ],
+  "zh_brief": "研究铯作为助剂对负载在氮化硼纳米管上的钌催化剂氨制氢性能的影响。Cs5.14Ru1.01/BNNT 在 500°C 下实现 82.56% 的 NH3 转化率和 5473.83 mmol gRu−1 min−1 的产氢率。该催化剂在 450°C 下 100 小时内保持良好长期活性，且循环稳定性高。",
+  "zh_method": "表征温程（TPR/TPD/TPO 等，不等于反应供热）",
+  "zh_obj": "过程待核实；涉及Ru/钌体系",
+  "zh_title": "铯促进的钌修饰氮化硼纳米管催化剂用于低温氨制氢"
  },
  "10.1021/acsanm.6c04983": {
   "abstract": "Abstract Electrocatalytic nitrate reduction (NO3RR) to ammonia (NH3) represents a promising technique due to low energy consumption, sustainable and zero carbon emission advantages. However, the scalable application for NO3RR is limited by poor structural stability and undesired catalytic activity especial at industrial density conditions. Herein, we design a cobalt-aluminum layered double oxide/copper(I) oxide (CoAl-LDO/Cu2O) heterostructure integrating Cu2O nanocrystal within amorphous CoAl-LDO domains via topotactic dehydration for NO3RR. This architecture integrates complementary catalytic functions, with Cu2O favoring the adsorption and conversion of nitrogen-containing intermediates and CoAl-LDO providing a favorable environment for water activation and active hydrogen (*H) generation. Meanwhile, Al incorporation regulates the local electronic structure and promotes a hierarchical nanosheet morphology with enhanced active-site accessibility. As such, the optimized catalyst achieves a remarkable NH3 yield of 1.98 mmol h−1 cm−2 with 96.6% Faradaic efficiency at −0.3 V vs reversible hydrogen electrode (RHE), and maintains exceptional stability over 120 h. Notably, post-reaction characterization reveals partial Al loss accompanied by surface roughening after 120 h of electrolysis, indicating structural and compositional evolution during prolonged operation. This work establishes a paradigm for designing durable, high-performance multicomponent electrocatalysts and deepens mechanistic understanding of the interplay between structure and catalytic function.",
@@ -9013,6 +9188,44 @@
   "zh_method": "未交代供热方式",
   "zh_obj": "生物固氮（非气相热催化）；涉及Fe/铁体系"
  },
+ "10.1177/03019233261519368": {
+  "abstract": "Currently, ammonia is considered as a promising hydrogen carrier for low-carbon ironmaking due to its high hydrogen density and ease of storage and transportation. This study investigates the reduction behavior and kinetics of DRI-grade iron ore pellets using ammonia and cracked ammonia at high temperatures. The results indicate that both temperature and reaction time strongly influence the reduction behavior of iron ore pellets. At 800 °C, cracked ammonia exhibits faster reduction due to the immediate availability of hydrogen. However, at higher temperatures (900–1000°C), ammonia reduction accelerates significantly due to in-situ hydrogen generation catalyzed by freshly formed metallic iron at the surface. Further, kinetic analysis using the shrinking core model indicates that the reduction process is primarily controlled by chemical reaction associated to ammonia cracking at the surface, when using ammonia as the reducing agent. However, gas diffusion through the boundary layer film appears to be the rate-controlling kinetic step while cracked ammonia is used as a reducing gas. Arrhenius analysis yields apparent activation energies of approximately 34.13 and 12.72 kJ mol −1 for the reduction of iron ore pellets using ammonia and cracked ammonia, respectively. Further, this study highlights the role of endothermic catalytic ammonia decomposition at the surface on controlling the pellet scale reduction. These findings demonstrate the strong potential of ammonia as an effective hydrogen carrier for a sustainable alternative ironmaking process.",
+  "authors": [
+   "Ramesh Kumar",
+   "Kakara Sripushpa",
+   "Harshit Nigam",
+   "Syed Furqan Bukhari",
+   "Ashok Kamaraj"
+  ],
+  "brief_by": "glm-4.7-flash",
+  "brief_from": "abstract",
+  "brief_v": 4,
+  "cross": false,
+  "date": "2026-12-24",
+  "doi": "10.1177/03019233261519368",
+  "first_seen": "2026-12-24T17:46:12Z",
+  "id": "10.1177/03019233261519368",
+  "kind": "journal",
+  "origin": "日常",
+  "score": 6,
+  "source": "Ironmaking & Steelmaking: Processes, Products and Applications",
+  "tier": "background",
+  "title": "Kinetics of direct gaseous reduction of iron ore pellets: Ammonia vs cracked ammonia",
+  "top": false,
+  "topics": [
+   "nh3"
+  ],
+  "url": "https://doi.org/10.1177/03019233261519368",
+  "via": "Crossref",
+  "watch": [],
+  "why": [
+   "ammonia cracking"
+  ],
+  "zh_brief": "本研究在高温下研究了 DRI 级铁矿石球团使用氨气和裂解氨气作为还原剂的还原行为与动力学。结果表明，在 800 °C 时裂解氨气还原更快，而在 900–1000 °C 时氨气还原显著加速。收缩核模型分析显示，使用氨气时反应控制步骤为表面氨气裂解，使用裂解氨气时则为边界层气体扩散。阿伦尼乌斯分析得到的表观活化能分别为 34.13 和 12.72 kJ mol−1。",
+  "zh_method": "未交代供热方式",
+  "zh_obj": "氨分解制氢；涉及Fe/铁体系",
+  "zh_title": "铁矿石球团的直接气体还原动力学：氨气与裂解氨气"
+ },
  "10.20944/preprints202612.1042.v1": {
   "abstract": "Turbostratic graphene (tG) with micron-sized domains was synthesized from commercial activated charcoal by fast Joule heating (fJH) and evaluated as a supercapacitor electrode material in 1 M KOH. Atomic force microscopy shows that more than 67% of the flakes exceed 1 µm (median 1.23 µm). X-ray diffraction gives an interlayer spacing of 0.344 nm, and Raman mapping shows a symmetric single-Lorentzian 2D band at all 63 points, confirming turbostratic stacking. Within the domains, boundary and edge defects (ID/ID′ ≈ 3.76) limit the Raman coherence length to ≈40 nm. fJH reduces the oxygen content to 0.81 at.% and the BET surface area from 702.8 to 376.0 m2·g−1. Nevertheless, the tG electrode delivers 676 F·g−1 at 5 mV·s−1 (cyclic voltammetry) and 501 F·g−1 at 1 A·g−1 (galvanostatic charge–discharge), retains 90% of this value at 20 A·g−1, and keeps 99.5% of its maximum level after 5100 cycles; the capacitance of ten independently prepared electrodes varied within 5–10%. The specific capacitance exceeds the double-layer limit estimated from the BET surface area (≈79 F·g−1) by a factor of 6–9. Kinetic analysis (b = 0.86–0.93, Dunn method) shows that surface-controlled processes account for 58–88% of the stored charge at 5–100 mV·s−1, pointing to fast Faradaic reactions at edge and boundary sites, whereas the remaining diffusion-limited charge is tentatively attributed to hydrogen electrosorption near the negative potential limit. These results indicate that the charge-storage are properties of this turbostratic graphene is governed by its defect architecture rather than by its specific surface area and that fJH of inexpensive activated charcoal is a scalable route to high-capacitance carbon electrodes.",
   "authors": [
@@ -9050,6 +9263,46 @@
   "zh_method": "反应阶段焦耳/电阻供热",
   "zh_obj": "过程待核实；涉及碳材料",
   "zh_title": "基于快速焦耳加热制备具有微米级域的乱层石墨烯的高性能超级电容器电极"
+ },
+ "10.20944/preprints202612.2552.v1": {
+  "abstract": "Controlling the pore structure and surface chemistry of activated carbon is central to improving both the specific capacitance and rate capability of supercapacitor electrodes. We investigated how the specific discharge energy used for fast Joule heating (FJH) affects commercial birch activated carbon (BAU) previously oxidized with H2SO4–KMnO4. We related changes in carbon ordering, elemental composition, surface functional groups, and pore size distribution to the electrochemical response in aqueous KOH. Oxidation enriched the surface in oxygen-containing groups and increased the specific capacitance from 40 to 272 F/g at 5 mV/s. Subsequent FJH partially reduced the oxidized carbon, redistributed the pore volume between micropores and mesopores, and produced regions of turbostratically stacked graphene layers. As the specific discharge energy increased, the carbon framework became more ordered and the surface-controlled contribution to charge storage decreased. Two heat-treated samples with nearly identical specific surface areas differed in capacitance by a factor of 2.4 at 50 mV/s. The best rate capability was obtained at 1.44 kJ/g. Adjusting the discharge energy thus provides a means of tailoring the structure and charge storage kinetics of electrode materials derived from a single commercial activated carbon.",
+  "authors": [
+   "Zakhar Ivanovich Evseev",
+   "Aisen Ruslanovich Prokopiev",
+   "Afanasiy Nyurgunovich Ivanov",
+   "Nikolay Nikolaevich Loskin",
+   "Petr Stanislavovich Dmitriev",
+   "Pavel Vasilyevich Vinokurov",
+   "Dmitrii Nikolaevich Popov"
+  ],
+  "brief_by": "glm-4.7-flash",
+  "brief_from": "abstract",
+  "brief_v": 4,
+  "cross": false,
+  "date": "2026-12-23",
+  "doi": "10.20944/preprints202612.2552.v1",
+  "first_seen": "2026-12-24T17:46:12Z",
+  "id": "10.20944/preprints202612.2552.v1",
+  "kind": "preprint",
+  "origin": "日常",
+  "score": 18,
+  "source": "Preprints.org",
+  "tier": "transferable",
+  "title": "Effect of Fast Joule Heating on the Structure and Electrochemical Properties of Oxidized Activated Carbon",
+  "top": false,
+  "topics": [
+   "joule"
+  ],
+  "url": "https://doi.org/10.20944/preprints202612.2552.v1",
+  "via": "Crossref",
+  "watch": [],
+  "why": [
+   "Joule Heat"
+  ],
+  "zh_brief": "研究闪蒸焦耳热（FJH）的特定放电能量对商业桦木活性炭（BAU）电化学性能的影响。氧化处理使比电容从 40 F/g 提升至 272 F/g。FJH 随后部分还原氧化碳，在 1.44 kJ/g 时获得最佳倍率性能，且在 50 mV/s 下电容差异达 2.4 倍。",
+  "zh_method": "电化学驱动，不等于床层焦耳热",
+  "zh_obj": "其他催化反应；涉及碳材料",
+  "zh_title": "闪蒸焦耳热对氧化活性炭结构与电化学性能的影响"
  },
  "10.21203/rs.3.rs-11844683/v1": {
   "abstract": "Abstract High-temperature nitridation can alter surface properties introduced during precursor modification. Here, CoMoO 4 was pretreated with argon inductively coupled plasma (ICP) before thermal conversion to Co 3 Mo 3 N for atmospheric-pressure ammonia synthesis. At 500 W, the Brunauer–Emmett–Teller (BET) surface area increased from 10.24 to 15.90 m 2 g -1 for the precursor and from 5.55 to 8.75 m 2 g -1 for the nitride. The surface-area advantage established in the precursor was retained after thermal nitridation. At 450 °C and 0.1 MPa, the resulting catalyst achieved an ammonia synthesis rate of 2564.3 μmol g -1 h -1 . This rate exceeded that of the untreated reference by 94.9%. Its BET-area-normalized rate was also 23.6% higher at this temperature. The catalyst maintained a higher synthesis rate during approximately 100 h of operation at 400 °C. Temperature-programmed measurements revealed differences in nitrogen release and hydrogen-related responses between the final nitrides. Density functional theory calculations identified the modeled nitrogen-vacancy site as the most favorable of the three examined sites for N 2 adsorption. These findings support precursor-stage plasma pretreatment as an effective preparation strategy for improving Co 3 Mo 3 N performance after thermal nitridation.",
@@ -9572,6 +9825,61 @@
   "zh_brief": "研究利用闪蒸焦耳热加热催化填充床反应器时，电流通过床层产生的除温度外的效应。通过将理想铂碳催化剂浸入稀电解质中，结合混合电位理论和双极电化学，发现电流依赖外部电路施加的电压降，导致苯基-N-羟基胺产率增加。",
   "zh_method": "电化学驱动，不等于床层焦耳热",
   "zh_obj": "其他催化反应"
+ },
+ "10.26434/chemrxiv.15014774/v1": {
+  "abstract": "Ammonia synthesis underpins global food production, yet activating the strong N≡N bond while sustaining catalytic turnover remains challenging. Here we show that nitrogen vacancies (VN) in LaN directly bind and activate molecular N2 in Ni/LaN catalysts, whereas Ni primarily activates H2. The N2 activation is realised through electron transfer from vacancy-associated La 5d states into N2 antibonding π* orbitals, generating an N2−-like, spin-polarised configuration, lowering the experimentally derived N2 dissociation energy from 9.6 eV to 4.9 eV. Hydrogenation removes the exposed N atom more readily, while slower removal of the vacancy-N governs vacancy regeneration and overall catalytic turnover. These findings establish vacancy electron donation and regeneration as complementary requirements for sustained ammonia synthesis and suggest a strategy for designing more efficient nitride catalysts.",
+  "authors": [
+   "Guanghan Zhu",
+   "Zichuang Li",
+   "Jun Wang",
+   "Jiang Li",
+   "Haoxin Liu",
+   "Xiangchao Meng",
+   "Ying Zou",
+   "Zhenhua Chen",
+   "Limin Zhou",
+   "Haitao Li",
+   "Chunguang Kuai",
+   "Frank de Groot",
+   "Annette Pietzsch",
+   "Søren Kegnæs",
+   "Chun-Hua Yan",
+   "Yuzheng Guo",
+   "Hideo Hosono",
+   "Tian‐Nan Ye",
+   "Feng Ryan Wang"
+  ],
+  "brief_by": "glm-4.7-flash",
+  "brief_from": "abstract",
+  "brief_v": 4,
+  "cross": false,
+  "date": "2026-12-22",
+  "doi": "10.26434/chemrxiv.15014774/v1",
+  "first_seen": "2026-12-24T17:46:12Z",
+  "id": "10.26434/chemrxiv.15014774/v1",
+  "kind": "preprint",
+  "origin": "日常",
+  "score": 17,
+  "source": "ChemRxiv",
+  "tier": "uncertain",
+  "title": "Vacancy-derived La 5d electrons activate dinitrogen on LaN",
+  "top": false,
+  "topics": [
+   "nh3"
+  ],
+  "url": "https://doi.org/10.26434/chemrxiv.15014774/v1",
+  "via": "OpenAlex",
+  "watch": [
+   "Hideo Hosono",
+   "Tian-Nan Ye"
+  ],
+  "why": [
+   "Ammonia synthesis"
+  ],
+  "zh_brief": "LaN 中的氮空位（VN）直接结合并活化 Ni/LaN 催化剂中的分子 N2，通过 La 5d 态向 N2 反键 π* 轨道电子转移，将 N2 解离能从 9.6 eV 降低至 4.9 eV。氢化促进暴露的 N 原子移除，而空位-N 的缓慢移除控制空位再生和催化循环。",
+  "zh_method": "未交代供热方式",
+  "zh_obj": "制氨路线未明确",
+  "zh_title": "LaN 中空位衍生的 La 5d 电子活化二氮"
  },
  "10.26599/nr.2027.94909402": {
   "abstract": "Abstract Photocatalytic nitrate reduction to ammonia (NO3RR) offers a sustainable approach for environmental remediation and nitrogen recycling, yet its practical application is hindered by the competitive hydrogen evolution reaction (HER) and low ammonia selectivity. Herein, Co single atoms were anchored on ZnIn2S4 (ZIS) via photodeposition to modulate the electronic structure of ZIS and activate NO3-. The resultant sulfur bridge introduced a reverse hydrogen spillover enables directional *H transfer from In-S sites to Co centers, promoting sequential hydrogenation of nitrogenous intermediates into ammonia whilst suppressing HER. The energy barrier of the rate-determining *NO→*NOH step was significantly reduced on Co-ZIS, which facilitates *NOH formation hence promoting the subsequent hydrogenation. The optimized Co0.05-ZIS achieved an NH3 yield of 486.3 μmol g-1 h-1 (i.e., 2.75 times of that of ZIS) and a high NH3 selectivity of 90.68%. The catalyst maintained stable activity during 10 consecutive reaction cycles, with consistent NH3 yield above 450μmol g-1 h-1 and NH3 selectivity exceeding 90%. This work provides a basis for designing high-performance photocatalysts towards solar-driven nitrate valorization.",
@@ -10687,5 +10995,73 @@
   "zh_method": "电化学驱动，不等于床层焦耳热",
   "zh_obj": "电化学硝酸盐还原",
   "zh_title": "用于硝酸盐制氨转化的电化学反应器：理性制造"
+ },
+ "10.83906/s3034560x26050015": {
+  "abstract": "The work is aimed at determining ammonia gas sorption by nanocrystalline distinct polymorphs of cobalt, nickel, copper, and zinc molybdates. Samples of monoclinic cobalt, nickel, and zinc molybdates were obtained by citrate and hydrothermal synthesis, triclinic copper and zinc molybdates were obtained by coprecipitation and ultrasonic synthesis. X-ray diffraction, low-temperature nitrogen adsorption, and scanning electron microscopy demonstrated that the samples possess similar microstructural parameters. Temperature-programmed desorption showed that NH is desorbed from monoclinic phases of CoMoO, NiMoO, and β-ZnMoO at temperature 70–600°C corresponding to monolayer fractions of ammonia adsorbed on surface acid sites. Triclinic α-ZnMoO and α-CuMoO sorb orders of magnitude greater amounts of ammonia (0.3–0.5 mol NH per mol oxide) and desorb it upon heating to 260°C. X-ray diffraction and infrared spectroscopy revealed that ammonia molecules are bound to copper(II) and zinc cations. It was concluded that crystal structure of molybdates plays a key role in ammonia adsorption. The results can be used in the development of sorbents, sensors, catalysts, and photocatalysts.",
+  "authors": [
+   "A.V. Marikutsa",
+   "Sh.Sh. Murodova",
+   "A.M. Alekseeva",
+   "Vadim B. Platonov",
+   "Alexey A. Mikhailov"
+  ],
+  "brief_by": "glm-4.7-flash",
+  "brief_from": "abstract",
+  "brief_v": 4,
+  "cross": false,
+  "date": "2026-12-24",
+  "doi": "10.83906/s3034560x26050015",
+  "first_seen": "2026-12-24T17:46:12Z",
+  "id": "10.83906/s3034560x26050015",
+  "kind": "journal",
+  "origin": "日常",
+  "score": 9,
+  "source": "Журнал неорганической химии / Russian Journal of Inorganic Chemistry",
+  "tier": "uncertain",
+  "title": "ENHANCED AMMONIA SORPTION BY COPPER AND ZINC MOLYBDATES WITH TRICLINIC STRUCTURE",
+  "top": false,
+  "topics": [
+   "nh3"
+  ],
+  "url": "https://doi.org/10.83906/s3034560x26050015",
+  "via": "Crossref",
+  "watch": [],
+  "why": [],
+  "zh_brief": "研究纳米晶钴、镍、铜和锌钼酸盐不同多晶型物的氨气吸附性能。三斜相 α-ZnMoO 和 α-CuMoO 吸附量比单斜相高一个数量级，在 260°C 下解吸。XRD 和红外光谱证实氨分子与铜(II)和锌阳离子结合，表明晶体结构对氨吸附起关键作用。",
+  "zh_method": "光驱动",
+  "zh_obj": "制氨路线未明确",
+  "zh_title": "具有三斜结构的铜和锌钼酸盐增强氨气吸附"
+ },
+ "https://openalex.org/W7254238868": {
+  "abstract": "This study pursues two primary objectives. The first is to review the range of technological options available for reducing greenhouse gas (GHG) emissions in the ammonia industry. The second is to explore a policy-based financing intervention capable of establishing an enabling environment for decarbonizing this industry. The proposed instrument is the use of green bonds to finance the industry's transition, with particular attention given to tokenized, index-linked green bonds. These instruments are structured such that their coupons are dynamically linked to movements in the spot price of ammonia. The intuition is that because bond performance is directly influenced by ammonia price dynamics, forecasting ammonia prices constitutes an important supporting objective, as it is essential for bond design. To address this, the study applies a Mixture of Experts modelling framework to estimate and forecast ammonia prices. Empirical results indicate a stable to modestly bullish price trend, which has significant implications for bond performance. Such bonds would offerinvestors a base coupon rate plus a premium that increases with ammonia prices. As prices are projected to rise gradually, investors are likely to benefit from increasing coupon payments, particularly during the early stages of maturity. Achieving decarbonization in the ammonia industry necessitates substantial capital outlay across two principal technological pathways. The first involves blue ammonia production, which integrates carbon capture, storage, and utilization (CCSU) technologies with the conventional Haber Bosch process. The second focuses on green ammonia production, where hydrogen is generated through water electrolysis and subsequently combined with nitrogen in the Haber Bosch synthesis process. In both cases, tokenized green bonds are proposed as a mechanism to bridge the financing gap, mobilize long-term capital, and support large-scale investment required for transitioning toward lower-carbon production methods. Within this context, Productive Development Policies (PDPs) play a crucial role in aligning national development strategies with climate objectives, ensuring that decarbonization interventions are integrated into broader economic planning frameworks. The proposed bond instrument is therefore not a panacea but rather a financial mechanism that must be embedded within coherent policy environments to be effective. Forecasting is central to bond design, as coupon payments are directly tied to ammonia price movements. Without reliable forecasts, it would be difficult to estimate coupons or assess investor returns. However, long-term forecasts are vulnerable to structural breaks and policy shocks. Accordingly, the appropriate approach is to produce a series of short-term forecasts and update them regularly as new data become available. A dependable forecasting framework can then be used iteratively to support bond design.",
+  "authors": [],
+  "brief_by": "glm-4.7-flash",
+  "brief_from": "abstract",
+  "brief_v": 4,
+  "cross": false,
+  "date": "2026-12-22",
+  "doi": "",
+  "first_seen": "2026-12-24T17:46:12Z",
+  "id": "https://openalex.org/W7254238868",
+  "kind": "journal",
+  "origin": "日常",
+  "score": 6,
+  "source": "DIGITAL REPOSITORY Economic Commission for Latin America and the Caribbean (United Nations)",
+  "tier": "background",
+  "title": "Tokenized indexed financing for ammonia decarbonization",
+  "top": false,
+  "topics": [
+   "nh3"
+  ],
+  "url": "https://hdl.handle.net/11362/90593",
+  "via": "OpenAlex",
+  "watch": [],
+  "why": [
+   "Haber Bosch"
+  ],
+  "zh_brief": "本研究旨在审查氨气行业减少温室气体排放的技术选项，并探索基于政策的融资干预措施。研究提出使用代币化、指数挂钩的绿色债券来资助行业转型，其息票与氨气现货价格动态挂钩。应用混合专家模型预测显示氨气价格呈稳定至温和看涨趋势。研究指出，氨气脱碳需要通过蓝氨（集成 CCSU 技术）和绿氨（水电解制氢）两条主要技术路径进行大规模资本投入。",
+  "zh_method": "未交代供热方式",
+  "zh_obj": "N₂/H₂气相合成氨",
+  "zh_title": "氨气脱碳的代币化指数融资"
  }
 }

@@ -43,16 +43,6 @@
  "cloud_imported": "2026-10-28T22:01:44Z",
  "history": [
   {
-   "at": "2026-11-24T06:57:23Z",
-   "errors": {
-    "补摘要": "部分请求失败（其余正常）：Semantic Scholar、Europe PMC"
-   },
-   "new": 4,
-   "push": [
-    "serverchan:ok"
-   ]
-  },
-  {
    "at": "2026-11-24T21:13:24Z",
    "errors": {
     "补摘要": "部分请求失败（其余正常）：Europe PMC"
@@ -613,24 +603,39 @@
    },
    "new": 7,
    "push": []
+  },
+  {
+   "at": "2026-12-24T17:46:12Z",
+   "errors": {
+    "RSS · Nature Chemistry": "FetchError: HTTP 503 @ https://www.nature.com/nchem.rss",
+    "RSS · Nature Materials": "FetchError: HTTP 503 @ https://www.nature.com/nmat.rss",
+    "RSS · Nature Synthesis": "FetchError: HTTP 503 @ https://www.nature.com/natsynth.rss",
+    "补摘要": "部分请求失败（其余正常）：Semantic Scholar"
+   },
+   "new": 9,
+   "push": [
+    "serverchan:ok"
+   ]
   }
  ],
  "initialized": true,
  "last_daily_status": {
-  "at": "2026-12-24T03:13:30Z",
-  "push": [],
+  "at": "2026-12-24T17:46:12Z",
+  "push": [
+   "serverchan:ok"
+  ],
   "sources": {
    "Crossref": {
     "calls": 20,
     "err": "",
     "fails": 0,
-    "n": 1156
+    "n": 1217
    },
    "OpenAlex": {
     "calls": 12,
     "err": "",
     "fails": 0,
-    "n": 15
+    "n": 22
    },
    "RSS · Advanced Energy Materials": {
     "calls": 1,
@@ -648,7 +653,7 @@
     "calls": 1,
     "err": "",
     "fails": 0,
-    "n": 352
+    "n": 388
    },
    "RSS · Angewandte Chemie": {
     "calls": 1,
@@ -694,9 +699,9 @@
    },
    "RSS · Nature Chemistry": {
     "calls": 1,
-    "err": "",
-    "fails": 0,
-    "n": 8
+    "err": "FetchError: HTTP 503 @ https://www.nature.com/nchem.rss",
+    "fails": 1,
+    "n": 0
    },
    "RSS · Nature Communications": {
     "calls": 1,
@@ -712,9 +717,9 @@
    },
    "RSS · Nature Materials": {
     "calls": 1,
-    "err": "",
-    "fails": 0,
-    "n": 8
+    "err": "FetchError: HTTP 503 @ https://www.nature.com/nmat.rss",
+    "fails": 1,
+    "n": 0
    },
    "RSS · Nature Nanotechnology": {
     "calls": 1,
@@ -736,9 +741,9 @@
    },
    "RSS · Nature Synthesis": {
     "calls": 1,
-    "err": "",
-    "fails": 0,
-    "n": 8
+    "err": "FetchError: HTTP 503 @ https://www.nature.com/natsynth.rss",
+    "fails": 1,
+    "n": 0
    },
    "RSS · Science": {
     "calls": 1,
@@ -762,17 +767,17 @@
     "calls": 1,
     "err": "部分请求失败（其余正常）：Semantic Scholar",
     "fails": 0,
-    "n": 234
+    "n": 262
    }
   },
-  "中文简介": "新写 7 篇",
-  "新增相关": 7,
+  "中文简介": "新写 9 篇",
+  "新增相关": 9,
   "模式": "日常",
-  "补摘要": "234/552",
-  "达到推送标准": 0
+  "补摘要": "262/539",
+  "达到推送标准": 1
  },
- "last_push_at": "2026-12-23T03:18:13Z",
- "last_run": "2026-12-24T03:13:30Z",
+ "last_push_at": "2026-12-24T17:46:12Z",
+ "last_run": "2026-12-24T17:46:12Z",
  "rebackfill": {
   "done": [
    "2024-01",
