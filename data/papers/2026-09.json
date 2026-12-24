@@ -10877,6 +10877,41 @@
   "zh_obj": "制氨路线未明确",
   "zh_title": "基于数字孪生技术的智能风电-光伏-氢-氨一体化工厂的设计与实现"
  },
+ "10.1109/ei271793.2026.11830817": {
+  "abstract": "",
+  "authors": [
+   "Runzhang Yang",
+   "Lirong Deng",
+   "Yang Fu"
+  ],
+  "brief_by": "glm-4.7-flash",
+  "brief_from": "title",
+  "brief_v": 4,
+  "cross": false,
+  "date": "2026-09",
+  "doi": "10.1109/ei271793.2026.11830817",
+  "first_seen": "2026-12-24T03:13:30Z",
+  "id": "10.1109/ei271793.2026.11830817",
+  "kind": "journal",
+  "origin": "日常",
+  "score": 9,
+  "source": "2026 IEEE 10th Conference on Energy Internet and Energy System Integration (EI2)",
+  "tier": "background",
+  "title": "Operation Strategy of an Integrated Energy System for Ammonia Production with Multi-Period Constrained Flexibility",
+  "top": false,
+  "topics": [
+   "nh3"
+  ],
+  "url": "https://doi.org/10.1109/ei271793.2026.11830817",
+  "via": "Crossref",
+  "watch": [],
+  "why": [
+   "Ammonia Production"
+  ],
+  "zh_method": "未交代供热方式",
+  "zh_obj": "制氨路线未明确",
+  "zh_title": "多周期约束灵活性下氨生产的集成能源系统运行策略"
+ },
  "10.1109/icaira72375.2026.11768557": {
   "abstract": "Induction heating is an efficient, contactless, and controllable thermal-processing technique used in industrial applications like metal hardening, brazing, melting, welding, fluid heating, and concrete curing and also domestic cooking. The performance of an induction-heating system depends strongly on the power-converter configuration used to generate high-frequency current in the induction coil. Resonant converters are widely adopted because they enable soft switching, reduce switching losses, improve power density, and provide effective control of coil power. This paper presents a literature review of resonant converter configurations for induction-heating applications. Series-resonant, parallel-resonant, LLC, LLLC, current-source, matrix, quasi-resonant, multiphase, and direct AC–AC configurations are reviewed and compared. The study evaluates the topologies according to switching frequency, power-control capability, soft-switching performance, input-current quality, load flexibility, implementation complexity, and industrial suitability. The review indicates that series-resonant converters remain attractive for simple single-load systems, whereas LLC and LLLC converters offer improved regulation and efficiency over a wider operating range. Direct AC–AC and matrix-resonant converters can reduce conversion stages but require more complex bidirectional switching and commutation strategies. Wide-bandgap devices, model-predictive control, variable-inductor techniques, multiphase operation, and high-order current-source resonant structures are emerging as important research directions. Finally, recommendations are proposed for selecting resonant converter configurations for industrial induction-heating systems GaN based AI applications for Induction Heating are the future.",
   "authors": [

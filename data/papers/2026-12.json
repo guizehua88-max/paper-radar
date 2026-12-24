@@ -1,4 +1,41 @@
 {
+ "10.1002/adem.71526": {
+  "abstract": "Vacuum deposition enables controlled fabrication of metal–oxide thin films for chemiresistive gas sensors, but comparisons among deposition routes are frequently confounded by differences in oxide composition, catalyst loading, film thickness, device geometry, gas concentration, operating temperature, humidity, and response definition. This review critically compares thermal evaporation, electron‐beam evaporation, magnetron sputtering and atomic layer deposition through a process‐structure‐property‐performance framework. The effects of material transfer mechanism, reactive atmosphere, substrate temperature, film thickness, postdeposition treatment, and interface engineering on stoichiometry, crystallinity, porosity, defect chemistry, and gas sensing behavior are examined. Representative sensors based on SnO 2, ZnO, In 2 O 3, NiO, WO 3, and related oxides are evaluated using explicit direct, partial, and contextual comparability classes. A matched SnO 2 ‐CO case study illustrates the capabilities and limitations of the four deposition routes without treating unlike response quantities as numerically interchangeable. Magnetron sputtering offers scalable composition and interface control; atomic layer deposition provides exceptional conformality and thickness precision; and thermal and electron‐beam evaporation provide comparatively simple directional deposition but may require oxidation or annealing to control oxide stoichiometry and microstructure.",
+  "authors": [
+   "Jagadeeshwar Reddy Annedla",
+   "Suman Gandi",
+   "Lalat Indu Giri",
+   "Saidi Reddy Parne"
+  ],
+  "brief_by": "glm-4.7-flash",
+  "brief_from": "abstract",
+  "brief_v": 4,
+  "cross": false,
+  "date": "2026-12-21",
+  "doi": "10.1002/adem.71526",
+  "first_seen": "2026-12-24T03:13:30Z",
+  "id": "10.1002/adem.71526",
+  "kind": "journal",
+  "origin": "日常",
+  "score": 15,
+  "source": "Advanced Engineering Materials",
+  "tier": "transferable",
+  "title": "Vacuum Deposited Metal Oxide Thin Films for Chemiresistive Gas Sensors: Process‐Structure‐Performance Relationships and Comparative Design Rules",
+  "top": false,
+  "topics": [
+   "ald"
+  ],
+  "url": "https://doi.org/10.1002/adem.71526",
+  "via": "OpenAlex",
+  "watch": [],
+  "why": [
+   "atomic layer deposit"
+  ],
+  "zh_brief": "本文通过工艺-结构-性能-性能框架，对比了热蒸发、电子束蒸发、磁控溅射和原子层沉积四种真空沉积路线。研究考察了材料转移机制、反应气氛、基底温度、薄膜厚度等对SnO2、ZnO、In2O3、NiO、WO3等氧化物薄膜的化学计量比、结晶度、孔隙率和缺陷化学的影响。结果表明，磁控溅射提供可扩展的成分和界面控制，原子层沉积提供卓越的保形性和厚度精度，而热蒸发和电子束蒸发提供相对简单的定向沉积但可能需要氧化或退火来控制氧化物化学计量比和微观结构。",
+  "zh_method": "未交代供热方式",
+  "zh_obj": "其他催化反应；涉及原子层沉积",
+  "zh_title": "用于化学电阻式气体传感器的真空沉积金属氧化物薄膜：工艺-结构-性能关系与比较设计规则"
+ },
  "10.1002/adfm.79857": {
   "abstract": "A carboxyl-functionalized CuPc-based covalent organic framework enables efficient ammonia electrosynthesis from low-concentration nitric oxide. The pendant ─COOH groups regulate interfacial water into an “H-down” configuration while facilitating proton transfer and H* transport toward Cu–N sites. This coupled interfacial regulation promotes NO hydrogenation and substantially enhances eNORR activity, providing insights into proton-transfer control in low-concentration NO reduction. ABSTRACT The electrocatalytic reduction of low-concentration nitric oxide (NO) to ammonia (NH 3 ) is hampered by disordered proton transfer during *HNO formation, a critical step in NO hydrogenation. While an “H-down” interfacial water orientation can accelerate proton transfer and boost the kinetics of the electrocatalytic nitric oxide reduction reaction (eNORR), the synergistic mechanism between interfacial water orientation and active hydrogen (H*) transport remains unclear, hindering efficient electrosynthesis. Herein, a dioxin-linked copper phthalocyanine-based covalent-organic framework (CuPc-D-COF) functionalized with pendant electron-withdrawing carboxyl group (─COOH), serves as the NORR catalyst for converting low concentration NO (3 vol%) to NH 3 . The pendant ─COOH groups not only promote the formation of a hydrogen-bond network formation and induce interfacial water into the “H-down” configuration but enhance NO access to the Cu-N active sites by modulating their electronic structure. CuPc-D-COF functionalized with ─COOH groups achieved a significantly higher NH 3 yield (1808 µg h −1 cm −2 ) and Faradaic efficiency (90.67%) at −0.7 V vs. the reversible hydrogen electrode than its cyano-functionalized CO. The synergistic interplay between interfacial water orientation and accelerated H* transport along the COF were unveiled via in situ measurements and density functional theory calculations, offering mechanistic insight into the enhanced eNORR performance of the proposed electrocatalyst.",
   "authors": [
@@ -1470,6 +1507,47 @@
   "zh_obj": "电化学氮还原",
   "zh_title": "价态依赖的镍催化用于氨氧化以实现可持续能源转化"
  },
+ "10.1002/csc3.70039": {
+  "abstract": "ABSTRACT Single‐atom catalysts (SACs) have emerged as one of the most transformative catalytic platforms for sustainable energy conversion, owing to their maximized atomic utilization efficiency, precisely defined coordination environments, and highly tunable electronic structures. Despite remarkable progress, the rational design of SACs for practical low‐carbon energy technologies remains hindered by unresolved challenges associated with active site identification, stability under operating conditions, scalable manufacturing, and techno‐economic viability. This review critically examines state‐of‐the‐art developments in SACs across key electrochemical processes, including the hydrogen evolution reaction, oxygen reduction reaction, carbon dioxide reduction reaction, and nitrogen reduction reaction. Particular emphasis is placed on the relationships among the atomic‐scale structure, electronic configuration, and catalytic performance, highlighting how coordination environments, support interactions, and dynamic surface reconstruction govern activity, selectivity, and durability. Recent advances in operando and in situ characterization techniques are systematically discussed to elucidate catalytic mechanisms and reaction intermediates under realistic working conditions. Furthermore, density functional theory, machine learning, and artificial intelligence are evaluated as a powerful integrated framework for accelerating catalyst discovery, optimizing active site design, and enabling data‐driven material development. Beyond providing a fundamental understanding, this review critically assesses the remaining barriers to industrial deployment, including metal aggregation, reproducibility, large‐scale synthesis, long‐term stability, and economic feasibility. Finally, future research directions are proposed to bridge the gap between laboratory‐scale discoveries and commercial implementation, positioning SACs as the cornerstone technology for next‐generation carbon‐neutral energy systems.",
+  "authors": [
+   "Abdul Basit",
+   "Tunmise Ayode Otitoju",
+   "Adrian Chun Minh Loy",
+   "Jianan He",
+   "Aliyu Ibrahim Nagidi",
+   "Ben W. Kolosz",
+   "Kin Wai Cheah",
+   "Martin J. Taylor"
+  ],
+  "brief_by": "glm-4.7-flash",
+  "brief_from": "abstract",
+  "brief_v": 4,
+  "cross": false,
+  "date": "2026-12",
+  "doi": "10.1002/csc3.70039",
+  "first_seen": "2026-12-24T03:13:30Z",
+  "id": "10.1002/csc3.70039",
+  "kind": "journal",
+  "origin": "日常",
+  "score": 6,
+  "source": "cScience",
+  "tier": "background",
+  "title": "Single‐Atom Catalysts for Sustainable Energy: Synthesis, Applications, Artificial‐Intelligence‐Driven Design, and Techno‐Economic Perspectives",
+  "top": false,
+  "topics": [
+   "nh3"
+  ],
+  "url": "https://doi.org/10.1002/csc3.70039",
+  "via": "Crossref",
+  "watch": [],
+  "why": [
+   "nitrogen reduction reaction"
+  ],
+  "zh_brief": "综述了单原子催化剂在氢析出、氧还原、二氧化碳还原和氮还原等电化学过程中的最新进展，探讨了原子尺度结构、电子构型与催化性能的关系。文章评估了密度泛函理论、机器学习和人工智能在加速催化剂发现和优化设计中的作用，并分析了工业应用中面临的金属团聚、可重复性、大规模合成及经济可行性等挑战。",
+  "zh_method": "电化学驱动，不等于床层焦耳热",
+  "zh_obj": "电化学氮还原",
+  "zh_title": "用于可持续能源的单原子催化剂：合成、应用、人工智能驱动的设计及技术与经济视角"
+ },
  "10.1002/cssc.71222": {
   "abstract": "The lithium‐mediated nitrogen reduction reaction (Li‐NRR) offers an important route to electrochemical ammonia synthesis at ambient temperature, yet its operation typically requires a high cell voltage. Herein, we propose an anodic light‐energy coupling strategy to reduce the external electrical energy required for Li‐NRR. We simply replaced conventional Pt anodes with semiconductor photoanodes (WO 3 , TiO 2 , and Fe 2 O 3 ) and integrated them with the triethylammonium germanate‐modified copper (Cu/TEG) cathode in a single‑compartment photoelectrochemical cell. All three photoanodes substantially reduced the cell voltage required for operation. Among them, the best overall performance was obtained with WO 3 , for which a Faradaic efficiency (FE) of 24.0% for ammonia synthesis was achieved at a constant current of 3.0 mA, and the operating cell voltage was lowered by 2.44 V relative to that obtained with a Pt anode at atmospheric pressure. When the N 2 pressure was increased to 4 bar, the ammonia FE surged to 80.7%, delivering an intrinsic solar‐to‐chemical (ISTC) efficiency of 3.15%, which reflects highly efficient utilization of incident light energy. This work establishes anodic light‐energy coupling as an effective strategy for reducing the electrical energy input of Li‐NRR toward solar‐assisted ammonia synthesis.",
   "authors": [
@@ -2492,6 +2570,56 @@
   "zh_obj": "其他催化反应",
   "zh_title": "异质结构工程Fe2O3/MoS2同步质子生成与氮氢化用于高效电催化N2还原"
  },
+ "10.1016/j.apcatb.2026.127962": {
+  "ab_check_v": 2,
+  "ab_result": "partial",
+  "ab_source_checked_at": {
+   "Europe PMC": "2026-12-24",
+   "OpenAlex": "2026-12-24"
+  },
+  "ab_sources_checked": [
+   "Europe PMC",
+   "OpenAlex"
+  ],
+  "ab_try": "2026-12-24",
+  "abstract": "",
+  "authors": [
+   "Tong Zhao",
+   "Ke Wang",
+   "Xinlu Zhang",
+   "Shiqi Zhang",
+   "Jiayu Su",
+   "Zixiang He",
+   "Shunwen Bai",
+   "Nan-Qi Ren",
+   "Shih-Hsin Ho"
+  ],
+  "brief_by": "glm-4.7-flash",
+  "brief_from": "title",
+  "brief_v": 4,
+  "cross": false,
+  "date": "2026-12-22",
+  "doi": "10.1016/j.apcatb.2026.127962",
+  "first_seen": "2026-12-24T03:13:30Z",
+  "id": "10.1016/j.apcatb.2026.127962",
+  "kind": "journal",
+  "origin": "日常",
+  "score": 6,
+  "source": "Applied Catalysis B: Environment and Energy",
+  "tier": "background",
+  "title": "Interfacial electron-pump engineering stabilizes oxygen vacancies for durable neutral nitrate electroreduction and sulfur pollutant upgrading",
+  "top": false,
+  "topics": [
+   "nh3"
+  ],
+  "url": "https://doi.org/10.1016/j.apcatb.2026.127962",
+  "via": "Crossref",
+  "watch": [],
+  "why": [],
+  "zh_method": "电化学驱动，不等于床层焦耳热",
+  "zh_obj": "电化学硝酸盐还原",
+  "zh_title": "界面电子泵工程稳定氧空位以实现耐用的中性硝酸盐电还原和硫污染物升级"
+ },
  "10.1016/j.apenergy.2026.129584": {
   "ab_check_v": 2,
   "ab_result": "partial",
@@ -2596,6 +2724,50 @@
   "zh_method": "未交代供热方式",
   "zh_obj": "氨分解制氢",
   "zh_title": "平板介电 Barrier 放电反应器中氨分解的多标准评价与操作条件选择"
+ },
+ "10.1016/j.apsusc.2026.169367": {
+  "abstract": "",
+  "authors": [
+   "Jinbo Hao",
+   "Junjie Wang",
+   "Baonan Jia",
+   "Xinhui Zhang",
+   "Chunling Zhang",
+   "Ge Wu",
+   "Yu Duan",
+   "Huanran Gong",
+   "Yiyuan Yin",
+   "Jiaojiao Pan",
+   "Xin Zhou",
+   "Honggang Bai"
+  ],
+  "brief_by": "glm-4.7-flash",
+  "brief_from": "title",
+  "brief_v": 4,
+  "cross": false,
+  "date": "2026-12",
+  "doi": "10.1016/j.apsusc.2026.169367",
+  "first_seen": "2026-12-24T03:13:30Z",
+  "id": "10.1016/j.apsusc.2026.169367",
+  "kind": "journal",
+  "origin": "日常",
+  "score": 9,
+  "source": "Applied Surface Science",
+  "tier": "background",
+  "title": "Mechanistic elucidation of the enzymatic nitrogen reduction pathway on transition metal-doped MoSi2P4 for efficient ammonia synthesis",
+  "top": false,
+  "topics": [
+   "nh3"
+  ],
+  "url": "https://doi.org/10.1016/j.apsusc.2026.169367",
+  "via": "Crossref",
+  "watch": [],
+  "why": [
+   "ammonia synthesis"
+  ],
+  "zh_method": "未交代供热方式",
+  "zh_obj": "制氨路线未明确",
+  "zh_title": "过渡金属掺杂MoSi2P4上酶促氮还原路径的机理阐明"
  },
  "10.1016/j.carbpol.2026.126093": {
   "ab_check_v": 2,
@@ -5138,6 +5310,67 @@
   "zh_obj": "氨相关分离/检测/资源系统（非制氨反应证据）",
   "zh_title": "用于废水氮回收中硝酸根选择性还原为氨的 Cu–Sn 改性金红石 TiO2 电催化剂"
  },
+ "10.1016/j.marpolbul.2026.120711": {
+  "ab_check_v": 2,
+  "ab_result": "found",
+  "ab_source_checked_at": {
+   "OpenAlex": "2026-12-24"
+  },
+  "ab_sources_checked": [
+   "OpenAlex"
+  ],
+  "ab_try": "2026-12-24",
+  "abstract": "Excessive amounts of nitrogen pollution pose a serious threat to the health and biodiversity of a region, causing oxygen depletion, species loss and coastal acidification with significant consequences for the livelihood of people and the economy of sectors who rely on a healthy and productive marine ecosystems to thrive (e.g. fishery and tourism). One region where nitrogen pollution is critically high is South Asia. Rising population density has led to rapidly increasing levels of nitrogen pollution. Large amounts of nitrogen enter the marine environment through freshwater runoff and atmospheric deposition, directly impacting the shallow coastal regions. We utilise regional scale numerical coupled models of the North Indian Ocean to quantify the stocks and flows of nitrogen in the marine environment, constructing a nitrogen budget. With inputs derived from an atmospheric chemistry model and bespoke hydrological models, the levels of inorganic nitrogen in the marine environment increase by around 5% over a 15-year baseline period, driving a similar increase in net primary production. A range of possible policy changes to mitigate nitrogen pollution are assessed, with the long-term benefit of mitigation actions applied to South Asia. Under current legislation the increase in nitrogen stock on the shelf will slow to 2% over the next 15-years, whilst under the most extreme policy proposed the stock levels are predicted to reduce by 4% over a 15-year period, with benefits expected to continue into the future.",
+  "abstract_source": "OpenAlex",
+  "authors": [
+   "Dale Partridge",
+   "Yuri Artioli",
+   "Jenny Jardine",
+   "Anna Katavouta",
+   "Sarah Wakelin",
+   "Gennadi Lessin",
+   "Sam Tomlinson",
+   "Ponnambalam Rameshwaran",
+   "Victoria A. Bell",
+   "Massimo Vieno",
+   "Ed Carnell",
+   "Ramachandran Purvaja",
+   "Ramachandran Ramesh",
+   "Dipnarayan Ganguly",
+   "Subbareddy Bonthu",
+   "Jason Holt",
+   "Claudia E. Steadman",
+   "Helen N. Davies",
+   "William J. Bealey",
+   "Mark A. Sutton"
+  ],
+  "brief_by": "glm-4.7-flash",
+  "brief_from": "abstract",
+  "brief_v": 4,
+  "cross": false,
+  "date": "2026-12-19",
+  "doi": "10.1016/j.marpolbul.2026.120711",
+  "first_seen": "2026-12-24T03:13:30Z",
+  "id": "10.1016/j.marpolbul.2026.120711",
+  "kind": "journal",
+  "origin": "日常",
+  "score": 6,
+  "source": "Marine Pollution Bulletin",
+  "tier": "background",
+  "title": "Marine nitrogen budgets in South Asia under present day conditions and future mitigation scenarios",
+  "top": false,
+  "topics": [
+   "nh3"
+  ],
+  "url": "https://doi.org/10.1016/j.marpolbul.2026.120711",
+  "via": "Crossref",
+  "watch": [],
+  "why": [],
+  "zh_brief": "本研究利用北印度洋区域尺度数值耦合模型构建了海洋氮收支，量化了氮的库存和通量。研究发现，在15年的基准期内，无机氮水平增加了约5%，驱动了净初级生产的类似增长。评估了多种政策变化，在当前立法下，未来15年近海氮库存增长将放缓至2%，而在最极端的政策提议下，15年内库存水平预计将减少4%。",
+  "zh_method": "未交代供热方式",
+  "zh_obj": "氨相关分离/检测/资源系统（非制氨反应证据）",
+  "zh_title": "当前和未来缓解情景下南亚的海洋氮收支"
+ },
  "10.1016/j.mcat.2026.116556": {
   "ab_check_v": 2,
   "ab_result": "partial",
@@ -5340,6 +5573,41 @@
   "zh_method": "电化学驱动，不等于床层焦耳热",
   "zh_obj": "电化学硝酸盐还原",
   "zh_title": "嵌入合金-氧化物界面使中性/碱性介质中的硝酸盐到氨电合成高效化通过界面氢溢流"
+ },
+ "10.1016/j.nxener.2026.101299": {
+  "abstract": "This study provides a prospective techno-economic assessment of the Chbika 1 green hydrogen and ammonia project in Morocco, with emphasis on production costs, export economics and uncertainty. The analysis combines officially announced project data, derived quantities and literature-based assumptions for non-disclosed techno-economic parameters. Three economic indicators are evaluated: the levelized cost of hydrogen (LCOH), the levelized cost of ammonia (LCOA) and the delivered cost of green ammonia to Rotterdam. The model applies discounted cash-flow analysis and explicitly includes electrolyzer CAPEX and OPEX, renewable electricity, water, stack replacement, ammonia synthesis, storage, terminal operations and maritime transport. Uncertainty is assessed through one-at-a-time sensitivity analysis and 10,000 Monte Carlo simulations, complemented by a break-even analysis. Under the central scenario, the estimated LCOH is 3.03 USD/kg H₂, the LCOA is 669.3 USD/t NH₃, and the delivered cost to Rotterdam is 698.7 USD/t NH₃. Logistics account for only 4.2% of the delivered cost, indicating that competitiveness is mainly determined by upstream production economics. Sensitivity results identify renewable electricity cost, electrolyzer CAPEX and WACC as the dominant drivers. Monte Carlo simulations place approximately 80% of delivered-cost outcomes between 644 and 803 USD/t NH₃. Overall, the results show that improving electricity costs, capital expenditure and financing conditions is more important for competitiveness than reducing maritime transport costs alone.",
+  "authors": [
+   "Jihane Ikhmim",
+   "Mounia Hda"
+  ],
+  "brief_by": "glm-4.7-flash",
+  "brief_from": "abstract",
+  "brief_v": 4,
+  "cross": false,
+  "date": "2026-12-22",
+  "doi": "10.1016/j.nxener.2026.101299",
+  "first_seen": "2026-12-24T03:13:30Z",
+  "id": "10.1016/j.nxener.2026.101299",
+  "kind": "journal",
+  "origin": "日常",
+  "score": 6,
+  "source": "Next Energy",
+  "tier": "background",
+  "title": "Prospective techno-economic assessment of Chbika 1: From green hydrogen production in Morocco to green ammonia delivered in Europe",
+  "top": false,
+  "topics": [
+   "nh3"
+  ],
+  "url": "https://doi.org/10.1016/j.nxener.2026.101299",
+  "via": "Crossref",
+  "watch": [],
+  "why": [
+   "ammonia synthesis"
+  ],
+  "zh_brief": "本研究对摩洛哥Chbika 1绿色氢气和氨项目进行了前瞻性技术经济评估，评估了生产成本、出口经济性和不确定性。分析结合了官方项目数据、推导量和文献假设，评估了氢气平准化成本（LCOH）、氨平准化成本（LCOA）和运抵鹿特丹的绿色氨交付成本。在基准情景下，LCOH为3.03美元/千克H2，LCOA为669.3美元/吨NH3，运抵鹿特丹成本为698.7美元/吨NH3。蒙特卡洛模拟显示约80%的交付成本结果在644至803美元/吨NH3之间。",
+  "zh_method": "未交代供热方式",
+  "zh_obj": "制氨路线未明确",
+  "zh_title": "Chbika 1项目的未来技术经济评估：从摩洛哥绿色氢气生产到欧洲交付的绿色氨"
  },
  "10.1016/j.psep.2026.109973": {
   "ab_check_v": 2,
