@@ -2071,6 +2071,47 @@
   "zh_obj": "电化学硝酸盐还原",
   "zh_title": "STEM–EELS–EDS 揭示 CuO 纳米叶中氧空位与孔隙的空间解耦及其对氨电氧化的启示"
  },
+ "10.1002/smll.77425": {
+  "abstract": "ABSTRACT The PtRu catalyst demonstrates high efficacy in the complete hydrogenation of the hydrogen‐absorbing substrate (DEB) for hydrogen getters, but their practical use is limited by inefficient noble‐metal utilization arising from particle growth, aggregation, and limited metal–support contact. In this study, monolayer‐distributed ultrafine PtRu nanoparticles catalyst (CTS‐PtRu/CNFs) were synthesized using an optimized rapid freeze‐assisted carbothermal shock, and successfully achieved a reduction in noble metal loading while enhancing catalytic activity. Experimental results indicate that CTS‐PtRu/CNFs retain the face‐centered cubic structure of Pt, and the high dispersion on the CNF surface enhances interaction with hydrogen gas, while the electron‐deficient state on the PtRu surface weakens the binding of active hydrogen, collectively promoting catalytic efficiency. Catalytic experiments revealed that the catalytic performance of CTS‐PtRu/CNFs catalyst at 20 wt% PtRu dosage (96.44%) was higher than that of the traditional hydrothermal catalyst at 40 wt% PtRu dosage (95.50%). The hydrogen absorbent demonstrated outstanding hydrogen absorption capacity, attaining a value of 775.7 cm 3 g −1 , which was over 3.9 times higher than that of commercial Pd/C‐DEB (196.4 cm 3 g −1 ). These features highlight the merits of employing improved carbothermal shock in the synthesis of catalytic hydrogenation catalysts, and suggest promising prospects for its further application in hydrogen getters.",
+  "authors": [
+   "Feixiang Gao",
+   "Biye Niu",
+   "Zekun Jing",
+   "Yufeng Liu",
+   "Yiming Li",
+   "Yakun Guo",
+   "Yonggang Yao",
+   "Maobing Shuai"
+  ],
+  "brief_by": "glm-4.7-flash",
+  "brief_from": "abstract",
+  "brief_v": 4,
+  "cross": false,
+  "date": "2026-12-24",
+  "doi": "10.1002/smll.77425",
+  "first_seen": "2026-12-25T03:03:05Z",
+  "id": "10.1002/smll.77425",
+  "kind": "journal",
+  "origin": "日常",
+  "score": 18,
+  "source": "Small",
+  "tier": "transferable",
+  "title": "Rapid Freeze‐Assisted Carbothermal Shock Constructs Monolayer‐Distributed PtRu Nanoparticles for Efficient DEB Hydrogenation in Hydrogen Getters",
+  "top": false,
+  "topics": [
+   "joule"
+  ],
+  "url": "https://doi.org/10.1002/smll.77425",
+  "via": "Crossref",
+  "watch": [],
+  "why": [
+   "Carbothermal Shock"
+  ],
+  "zh_brief": "研究利用优化的快速冷冻辅助碳热冲击法合成了单层分散的超细 PtRu 纳米颗粒催化剂 CTS-PtRu/CNFs。结果表明该催化剂在 20 wt% 负载量下催化活性优于传统水热催化剂在 40 wt% 负载量下的表现，氢吸气剂在 775.7 cm3 g−1 的氢吸收容量上显著高于商业 Pd/C-DEB。",
+  "zh_method": "未交代供热方式",
+  "zh_obj": "其他催化反应",
+  "zh_title": "快速冷冻辅助碳热冲击构建单层分散 PtRu 纳米颗粒用于高效 DEB 氢化氢吸气剂"
+ },
  "10.1002/smm2.70132": {
   "abstract": "Water electrolysis driven by renewable energy is widely regarded as a key pathway toward a carbon‐neutral energy system. Nevertheless, its large‐scale application remains constrained by the high cost and inadequate catalytic performance of electrocatalysts for hydrogen evolution reaction (HER) and oxygen evolution reaction (OER). In recent years, ultrafast Joule heating technology has gradually overcome the performance limitations associated with traditional heat treatment, due to its unique advantages in introducing non‐equilibrium synthesis pathways, constructing metastable phases, and enriching defect structures. Based on this foundation, the combination of AI‐assisted machine learning and high‐throughput technologies not only precisely elucidates the complex relationships between synthesis parameters and catalytic activity but also establishes a fully closed‐loop process spanning the component prediction, ultrafast preparation, performance feedback, and iterative optimization. This synergistic procedure of algorithm‐driven design and precise synthesis offers a rational design for high‐performance and durable electrocatalytic materials. This review provides a systematical overview of recent progress in Joule heating‐based ultrafast synthesis techniques and AI‐assisted catalyst design for electrochemical water splitting. It highlights emerging opportunities from their interdisciplinary integration and discusses the remaining challenges and future directions for scalable electrocatalyst fabrication and practical green hydrogen production technologies.",
   "authors": [
@@ -7647,6 +7688,45 @@
   "zh_method": "未交代供热方式",
   "zh_obj": "氨分解制氢",
   "zh_title": "探测氨分解：光如何揭示多重速率限制"
+ },
+ "10.1021/jacsau.6c01358": {
+  "abstract": "Abstract Electrochemical ammonia oxidation reaction (eAOR) is a key transformation for carbon-free energy cycles, yet the development of efficient molecular catalysts is limited by the challenges of multi-electron/proton N−H bond activation and sluggish electron-transfer kinetics. Herein, we report a cooperative electrocatalytic strategy for eAOR that integrates a molecular Cu-complex with a redox mediator, tris(4-methoxyphenyl)amine, to lower overpotential and thus enhance catalytic efficiency. The mediated system exhibits a cathodic shift of ∼150 mV in onset potential relative to the catalyst-only system, while maintaining high Faradaic efficiencies for N2 (89%) and H2 (86%). Electrochemical analysis revealed that faster diffusion and electron-transfer kinetics of the mediator facilitate charge transfer relay between the electrode and the molecular catalyst, thereby facilitating the catalysis. Spectroscopic and computational investigations suggest a Cu(III)−NH2 intermediate as the key reactive species, formed via oxidation of the corresponding Cu(II)−NH3 precursor. Density functional theory calculations support a bimolecular N−N coupling pathway leading to a hydrazine intermediate as the thermodynamically preferred route over nitride formation. These findings demonstrate mediator-enabled Cu-catalysed eAOR and provide insights into how redox cooperativity can overcome thermodynamic limitations in challenging N−H bond activation processes.",
+  "authors": [
+   "Tarisha Gupta",
+   "Tilak Naskar",
+   "Janavi Rajput",
+   "Rajib Samanta",
+   "Puneet Kumar",
+   "Bhaskar Mondal",
+   "Priyabrata Ghana",
+   "Biswajit Mondal"
+  ],
+  "brief_by": "glm-4.7-flash",
+  "brief_from": "abstract",
+  "brief_v": 4,
+  "cross": false,
+  "date": "2026-12-24",
+  "doi": "10.1021/jacsau.6c01358",
+  "first_seen": "2026-12-25T03:03:05Z",
+  "id": "10.1021/jacsau.6c01358",
+  "kind": "journal",
+  "origin": "日常",
+  "score": 6,
+  "source": "JACS Au",
+  "tier": "background",
+  "title": "Cooperative Catalysis in Electrochemical Ammonia Oxidation via a Cu−Amine Complex and an Electron-Transfer Mediator",
+  "top": false,
+  "topics": [
+   "nh3"
+  ],
+  "url": "https://doi.org/10.1021/jacsau.6c01358",
+  "via": "Crossref",
+  "watch": [],
+  "why": [],
+  "zh_brief": "研究报道了一种集成分子 Cu 络合物与氧化还原介体三(4-甲氧基苯基)胺的协同电催化策略用于电化学氨氧化反应。该介体系统相比催化剂体系起始电位负移约 150 mV，且保持 89% 的 N2 和 86% 的 H2 法拉第效率。计算表明 Cu(III)-NH2 中间体是关键活性物种，且双分子 N-N 偶联路径为热力学优选。",
+  "zh_method": "电化学驱动，不等于床层焦耳热",
+  "zh_obj": "电化学氮还原",
+  "zh_title": "通过 Cu−胺络合物和电子转移介体实现电化学氨氧化的协同催化"
  },
  "10.1038/d41586-026-03850-1": {
   "ab_check_v": 2,
