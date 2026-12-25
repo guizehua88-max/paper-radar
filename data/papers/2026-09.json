@@ -10877,6 +10877,43 @@
   "zh_obj": "制氨路线未明确",
   "zh_title": "基于数字孪生技术的智能风电-光伏-氢-氨一体化工厂的设计与实现"
  },
+ "10.1109/ei271793.2026.11830324": {
+  "abstract": "Green ammonia is an important pathway for decarbonizing ammonia synthesis. However, the temporal mismatch between fluctuating wind and solar output and the continuous operation of ammonia synthesis increases the required capacities of battery, hydrogen storage, and electrolyzer, raising the levelized cost of ammonia (LCOA). Wind-solar complementarity is expected to alleviate this conflict, but the regional distribution of its cost-reduction effect still lacks systematic assessment. This study develops a joint optimization model of capacity sizing and hourly operation for an off-grid wind-solar–electrolysis–ammonia synthesis system, using a 2° geographic grid cell as the computational unit, and compares three supply options—wind only, solar PV only, and wind-solar hybrid. The results show that, relative to the lower-cost single-renewable-resource scenario, the wind-solar hybrid reduces the green-ammonia LCOA in most grid cells, with a median reduction of 10.0% and a maximum reduction of 39.5%. Provincial results reveal pronounced spatial heterogeneity, while the sensitivity analysis confirms that the cost-reduction effect remains robust to changes in wind and solar equipment costs.",
+  "authors": [
+   "Zewei Zhong",
+   "Xiaoqing Yan",
+   "Haitao Chen",
+   "Qiuli Zhao"
+  ],
+  "brief_by": "glm-4-flash-250414",
+  "brief_from": "abstract",
+  "brief_v": 4,
+  "cross": false,
+  "date": "2026-09",
+  "doi": "10.1109/ei271793.2026.11830324",
+  "first_seen": "2026-12-25T17:48:06Z",
+  "id": "10.1109/ei271793.2026.11830324",
+  "kind": "journal",
+  "origin": "日常",
+  "score": 6,
+  "source": "2026 IEEE 10th Conference on Energy Internet and Energy System Integration (EI2)",
+  "tier": "background",
+  "title": "Economic analysis of green ammonia considering wind-solar complementarity and regional differences",
+  "top": false,
+  "topics": [
+   "nh3"
+  ],
+  "url": "https://doi.org/10.1109/ei271793.2026.11830324",
+  "via": "Crossref",
+  "watch": [],
+  "why": [
+   "ammonia synthesis"
+  ],
+  "zh_brief": "绿色氨是脱碳氨合成的重要途径。然而，波动性风能和太阳能输出与氨合成连续运行之间的时间不匹配增加了电池、氢存储和电解槽所需的容量，提高了氨的平准化成本（LCOA）。风-太阳能互补性有望缓解这一冲突，但其成本降低效果的区域分布仍缺乏系统评估。本研究开发了一个容量规模和小时运行联合优化模型，用于离网风-太阳能-电解-氨合成系统，使用 2° 地理网格单元作为计算单元，并比较了三种供应方案——仅风能、仅太阳能光伏和风-太阳能混合。结果表明，相对于较低成本的单一可再生能源场景，风-太阳能混合在大多数电网单元中降低了绿色氨的 LCOA，中位降幅为 10.0%，最大降幅为 39.5%。省级结果表明存在明显的空间异质性，而敏感性分析证实成本降低效果对风能和太阳能设备成本的变化仍然稳健。",
+  "zh_method": "未交代供热方式",
+  "zh_obj": "制氨路线未明确",
+  "zh_title": "考虑风-太阳能互补性和区域差异的绿色氨经济分析"
+ },
  "10.1109/ei271793.2026.11830817": {
   "ab_check_v": 2,
   "ab_result": "not_found",
@@ -10926,6 +10963,39 @@
   "zh_method": "未交代供热方式",
   "zh_obj": "制氨路线未明确",
   "zh_title": "多周期约束灵活性下氨生产的集成能源系统运行策略"
+ },
+ "10.1109/ei271793.2026.11830875": {
+  "abstract": "To evaluate the comprehensive emission reduction benefits and economic viability of ammonia co-firing in coal-fired power units, this paper establishes a techno-economic evaluation model covering life-cycle net emission reductions, carbon revenue compensation rates, and unit carbon abatement costs. Taking a 1,200 km inter-regional railway transportation route as the supply chain boundary, a comparative analysis is conducted on the life-cycle emission reduction performance of a 300 MW retrofitted legacy unit and a 600 MW high-parameter unit across different ammonia source pathways. Furthermore, the dynamic evolution of techno-economic indicators from 2023 to 2050 is explored. The results indicate that the life-cycle net emission reduction benefits rank from highest to lowest as follows: wind-to-ammonia, PV-to-ammonia, gas-based blue ammonia, and coal-based blue ammonia. Specifically, wind-based green ammonia yields the highest net reduction 1.443 and 1.535 kgCO2/kgNH3 for 300 MW and 600 MW units, respectively, with the upstream synthesis stage identified as the critical determinant of the supply chain carbon footprint. Due to higher thermal efficiency, the 600 MW high-capacity unit consistently achieves a higher actual emission reduction per unit of ammonia. Driven by the mid-to-long-term decline in green ammonia production costs and the escalation of macro carbon prices, the unit carbon abatement cost of the wind-to-ammonia co-firing scheme decreases significantly from 3423 RMB/tCO2 in 2023 to 619 RMB/tCO2 by 2050. Concurrently, the carbon revenue compensation rate surges from 2.0% to 58.9%, driving the technology from early engineering demonstrations toward large-scale commercial application. The findings provide a scientific, data-driven basis for low-carbon retrofit planning of coal power and the strategic layout of ammonia energy supply chains.",
+  "authors": [
+   "Xiang Gao",
+   "Jun Yi"
+  ],
+  "brief_by": "glm-4-flash-250414",
+  "brief_from": "abstract",
+  "brief_v": 4,
+  "cross": false,
+  "date": "2026-09",
+  "doi": "10.1109/ei271793.2026.11830875",
+  "first_seen": "2026-12-25T17:48:06Z",
+  "id": "10.1109/ei271793.2026.11830875",
+  "kind": "journal",
+  "origin": "日常",
+  "score": 6,
+  "source": "2026 IEEE 10th Conference on Energy Internet and Energy System Integration (EI2)",
+  "tier": "background",
+  "title": "Life-Cycle Techno-Economic Evaluation of Ammonia-Coal Co-Firing for Low-Carbon Transition of Coal Power",
+  "top": false,
+  "topics": [
+   "nh3"
+  ],
+  "url": "https://doi.org/10.1109/ei271793.2026.11830875",
+  "via": "Crossref",
+  "watch": [],
+  "why": [],
+  "zh_brief": "为评估氨煤混烧在煤电厂中的综合减排效益和经济可行性，本文建立了一个涵盖生命周期净减排量、碳收益补偿率和单位碳减排成本的技经评估模型。以 1,200 km 的区际铁路运输路线为供应链边界，对改造的 300 MW 旧设备单元和 600 MW 高参数单元在不同氨来源路径下的生命周期减排性能进行了比较分析。此外，还探索了 2023 年至 2050 年技经指标的动力演变。结果表明，生命周期净减排效益从高到低依次为：风制氨、光伏制氨、基于天然气的蓝色氨和基于煤炭的蓝色氨。具体而言，基于风能的绿色氨为 300 MW 和 600 MW 单元分别产生了最高净减排 1.443 和 1.535 kgCO2/kgNH3，上游合成阶段被确定为供应链碳足迹的关键决定因素。由于热效率更高，600 MW 高容量单元始终实现每单位氨更高的实际减排量。在绿色氨生产成本的中长期下降和宏观碳价上涨的推动下，风制氨混烧方案的单位碳",
+  "zh_method": "未交代供热方式",
+  "zh_obj": "制氨路线未明确",
+  "zh_title": "氨煤混烧对煤电厂低碳转型的生命周期技经评估"
  },
  "10.1109/icaira72375.2026.11768557": {
   "abstract": "Induction heating is an efficient, contactless, and controllable thermal-processing technique used in industrial applications like metal hardening, brazing, melting, welding, fluid heating, and concrete curing and also domestic cooking. The performance of an induction-heating system depends strongly on the power-converter configuration used to generate high-frequency current in the induction coil. Resonant converters are widely adopted because they enable soft switching, reduce switching losses, improve power density, and provide effective control of coil power. This paper presents a literature review of resonant converter configurations for induction-heating applications. Series-resonant, parallel-resonant, LLC, LLLC, current-source, matrix, quasi-resonant, multiphase, and direct AC–AC configurations are reviewed and compared. The study evaluates the topologies according to switching frequency, power-control capability, soft-switching performance, input-current quality, load flexibility, implementation complexity, and industrial suitability. The review indicates that series-resonant converters remain attractive for simple single-load systems, whereas LLC and LLLC converters offer improved regulation and efficiency over a wider operating range. Direct AC–AC and matrix-resonant converters can reduce conversion stages but require more complex bidirectional switching and commutation strategies. Wide-bandgap devices, model-predictive control, variable-inductor techniques, multiphase operation, and high-order current-source resonant structures are emerging as important research directions. Finally, recommendations are proposed for selecting resonant converter configurations for industrial induction-heating systems GaN based AI applications for Induction Heating are the future.",

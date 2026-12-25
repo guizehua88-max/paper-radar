@@ -1145,6 +1145,57 @@
   "zh_method": "未交代供热方式",
   "zh_obj": "生物固氮（非气相热催化）；涉及Fe/铁体系"
  },
+ "10.1002/anie.5887846": {
+  "abstract": "ABSTRACT At low temperatures, sluggish solid‐electrolyte‐interphase (SEI) formation suppresses the generation of ion‐conductive phases, limiting the cycling stability and rate capability of solid‐state lithium metal batteries. Here, an SnF 2 ‐mediated interfacial catalytic strategy is developed to reprogram low‐temperature SEI formation in a quasi‐solid‐state polymer electrolyte. Sn 2+ species derived from SnF 2 coordinate with NO 3 − and N─O‐containing intermediates through Lewis acid–base interactions, polarizing, and weakening N─O bonds to facilitate nitrate reduction. Li x Sn sites generated through interfacial reduction and alloying with Li further catalyze electron transfer, sustaining deep nitrate reduction toward Li 3 N. Concurrently, SnF 2 regulates Li + solvation and DOL polymerization, enabling a robust, ion‐conductive hybrid SEI comprising Li 3 N, LiF, and Li x Sn. After cycling at −30°C, the apparent activation energy for Li + transport across the SEI decreases by approximately 28%. LiFePO 4 ||Li full cells sustain over 10 000 cycles at −10°C and 2 C with 84.5% capacity retention, together with competitive performance over a broad temperature range. This work establishes catalytic regulation of interphase‐forming reactions as an effective strategy for low‐temperature lithium metal batteries.",
+  "authors": [
+   "Mingyu Yin",
+   "Shenzhen Guan",
+   "Yali Liang",
+   "Cheng Li",
+   "Han Zhang",
+   "Jiaxuan Liu",
+   "Jianxin Wang",
+   "Chengfan Jiang",
+   "Leyang Yu",
+   "Tiancheng Chen",
+   "Yuxin Du",
+   "Chao Wu",
+   "Dianlong Wang",
+   "Huakun Liu",
+   "Shixue Dou",
+   "Yongfu Tang",
+   "Tao Cheng",
+   "Bo Wang"
+  ],
+  "brief_by": "glm-4-flash-250414",
+  "brief_from": "abstract",
+  "brief_v": 4,
+  "cross": false,
+  "date": "2026-12-24",
+  "doi": "10.1002/anie.5887846",
+  "first_seen": "2026-12-25T17:48:06Z",
+  "id": "10.1002/anie.5887846",
+  "kind": "journal",
+  "origin": "日常",
+  "score": 13,
+  "source": "Angewandte Chemie International Edition",
+  "tier": "background",
+  "title": "Catalytic Nitrate Reduction Enables Low‐Temperature Quasi‐Solid‐State Lithium Metal Batteries",
+  "top": true,
+  "topics": [
+   "nh3"
+  ],
+  "url": "https://doi.org/10.1002/anie.5887846",
+  "via": "Crossref",
+  "watch": [],
+  "why": [
+   "Nitrate Reduction"
+  ],
+  "zh_brief": "低温下缓慢的固体电解质界面（SEI）形成抑制离子导电相生成，限制固态锂金属电池的循环稳定性和倍率性能。开发SnF2介导的界面催化策略重新编程准固态聚合物电解质的低温SEI形成。Sn2+物种与NO3-和含N─O中间体通过路易斯酸碱相互作用配位，极化并削弱N─O键以促进硝酸盐还原。通过界面还原和合金化生成的LixSn进一步催化电子转移，持续深度硝酸盐还原至Li3N。同时，SnF2调节Li+溶剂化和DOL聚合，形成包含Li3N、LiF和LixSn的稳定、离子导电混合SEI。在-30°C下循环后，SEI中Li+传输的表观活化能降低约28%。LiFePO4||Li全电池在-10°C和2 C下持续超过10000次循环，容量保持率84.5%，在宽温度范围内具有竞争力。",
+  "zh_method": "电化学驱动，不等于床层焦耳热",
+  "zh_obj": "电化学硝酸盐还原",
+  "zh_title": "催化硝酸盐还原实现低温准固态锂金属电池"
+ },
  "10.1002/anie.6117440": {
   "abstract": "ABSTRACT Current syntheses of ethylamines largely rely on ammonia (NH 3 )‐centered processes. However, NH 3 production via the Haber–Bosch process is highly energy‐ and carbon‐intensive, and its thermodynamic stability typically necessitates noble‐metal‐catalyzed systems for subsequent C─N bond formation. Here, we report a one‐vessel, sequential mechanochemical ball‐milling process for the conversion of nitrogen (N 2 ) and ethanol into ethylamines, bypassing the limitations associated with NH 3 ‐mediated pathways. Experimental results show that an iron–copper (Fe–Cu) bimetallic system affords high selectivity and yield for ethylamines. Under mechanical impact and shear, Fe activates N 2 to form iron nitride (Fe(N*)) intermediates, while Cu promotes ethanol dehydrogenation, enabling the consumption of Fe(N*) and subsequent C─N bond formation with ethanol‐derived intermediates. This work establishes a one‐vessel, sequential mechanochemical pathway for the conversion of N 2 to value‐added ethylamines using non‐noble metals.",
   "authors": [
@@ -3815,6 +3866,45 @@
   "zh_obj": "氨硼烷水解；涉及Ru/钌体系",
   "zh_title": "氨硼烷水解制氢：Ru/CeO2纳米管催化剂的结构-活性关系与动力学"
  },
+ "10.1016/j.ces.2026.125966": {
+  "abstract": "",
+  "authors": [
+   "Jiachun Li",
+   "Guangyao Xu",
+   "Xiangtong Meng",
+   "Wei Zhang",
+   "Xingchen Wang",
+   "Weiyuan Liu",
+   "Jieshan Qiu"
+  ],
+  "brief_by": "glm-4-flash-250414",
+  "brief_from": "title",
+  "brief_v": 4,
+  "cross": false,
+  "date": "2026-12",
+  "doi": "10.1016/j.ces.2026.125966",
+  "first_seen": "2026-12-25T17:48:06Z",
+  "id": "10.1016/j.ces.2026.125966",
+  "kind": "journal",
+  "origin": "日常",
+  "score": 9,
+  "source": "Chemical Engineering Science",
+  "tier": "background",
+  "title": "Copper doping enables cobalt oxide with boosted nitrate-to-ammonia electroreduction",
+  "top": false,
+  "topics": [
+   "nh3"
+  ],
+  "url": "https://doi.org/10.1016/j.ces.2026.125966",
+  "via": "Crossref",
+  "watch": [],
+  "why": [
+   "nitrate-to-ammonia"
+  ],
+  "zh_method": "电化学驱动，不等于床层焦耳热",
+  "zh_obj": "电化学硝酸盐还原",
+  "zh_title": "铜掺杂使钴氧化物具有增强的硝酸盐到氨电还原性能"
+ },
  "10.1016/j.checat.2026.101897": {
   "ab_check_v": 2,
   "ab_result": "partial",
@@ -4262,6 +4352,46 @@
   "zh_obj": "氨相关分离/检测/资源系统（非制氨反应证据）",
   "zh_title": "空间氮管理塑造亚热带喀斯特芒果园残留土壤无机氮分布及氨氧化菌响应"
  },
+ "10.1016/j.esen.2026.100203": {
+  "abstract": "Direct ammonia protonic ceramic fuel cells (DA-PCFCs) represent a highly promising platform for carbon-free, high-efficiency electrochemical energy conversion. However, conventional Ni-based anodes are limited by poor intrinsic catalytic activity and severe structural instability under ammonia fuel, severely restricting the long-term performance. Herein, we report a high-performance DA-PCFC achieved by integrating an in situ exsolution-engineered Sr 2 Fe 1.4 Ru 0.1 Mo 0.5 O 6− δ ( SFRM) catalyst layer onto a state-of-the-art Ni/BaZr 0.1 Ce 0.7 Y 0.1 Yb 0.1 O 3−δ (Ni/BZCYYb) anode. This functional architecture simultaneously promotes ammonia activation and maintains anode structural stability. Enabled by the catalyst layer, the single cell modified with SFRM delivers peak power densities of 0.40, 0.78, 1.14, and 1.51 W cm −2 at 550, 600, 650, and 700 °C, respectively. Furthermore, the cell exhibits excellent operational stability at 550 °C under a constant current density of 0.2 A cm −2 . RuFe alloy nanoparticles (NPs) exsolved from the SFRM framework, together with Ni-RuFe nanoparticles formed at the SFRM-Ni/BZCYYb interface, create abundant interfacial catalytic sites and highly active metal-oxide interfaces, thereby enhancing ammonia decomposition kinetics. The analyses of in situ Fourier transform infrared spectroscopy together with ammonia temperature-programmed desorption profile further confirm the enhanced ammonia activation behavior induced by the catalyst layer.",
+  "authors": [
+   "Liyan Chen",
+   "Xuan Yang",
+   "Fan He",
+   "Wanbin Lin",
+   "Sunce Zhao",
+   "Feng Hu",
+   "Yu Chen"
+  ],
+  "brief_by": "glm-4-flash-250414",
+  "brief_from": "abstract",
+  "brief_v": 4,
+  "cross": false,
+  "date": "2026-12",
+  "doi": "10.1016/j.esen.2026.100203",
+  "first_seen": "2026-12-25T17:48:06Z",
+  "id": "10.1016/j.esen.2026.100203",
+  "kind": "journal",
+  "origin": "日常",
+  "score": 6,
+  "source": "eScience Energy",
+  "tier": "background",
+  "title": "Accelerating ammonia activation via alloy exsolution on double-perovskite oxide layer for stable high-power protonic ceramic fuel cells",
+  "top": false,
+  "topics": [
+   "nh3"
+  ],
+  "url": "https://doi.org/10.1016/j.esen.2026.100203",
+  "via": "Crossref",
+  "watch": [],
+  "why": [
+   "ammonia decomposition"
+  ],
+  "zh_brief": "通过将原位析出工程化的Sr 2 Fe 1.4 Ru 0.1 Mo 0.5 O 6− δ (SFRM)催化剂层集成到Ni/BaZr 0.1 Ce 0.7 Y 0.1 Yb 0.1 O 3−δ (Ni/BZCYYb)阳极上，实现高性能直接氨质子陶瓷燃料电池（DA-PCFCs）。这种功能结构同时促进氨活化并保持阳极结构稳定性。在550, 600, 650, 和700 °C下，改性电池的峰值功率密度分别为0.40, 0.78, 1.14, 和1.51 W cm −2。在550 °C下，恒定电流密度0.2 A cm −2 的电池表现出优异的操作稳定性。RuFe合金纳米颗粒（NPs）从SFRM框架中析出，与在SFRM-Ni/BZCYYb界面形成的Ni-RuFe纳米颗粒共同创建了丰富的界面催化位点和高活性金属-氧化物界面，从而增强了氨分解动力学。原位傅里叶变换红外光谱和氨温度程序脱附谱的分析进一步证实了",
+  "zh_method": "电化学驱动，不等于床层焦耳热",
+  "zh_obj": "氨分解制氢；涉及Ru/钌体系、Fe/铁体系",
+  "zh_title": "通过双钙钛矿氧化物层的合金析出加速氨活化以实现稳定的功率高质子陶瓷燃料电池"
+ },
  "10.1016/j.fuel.2026.142383": {
   "ab_check_v": 2,
   "ab_result": "partial",
@@ -4461,6 +4591,40 @@
   "zh_method": "光驱动",
   "zh_obj": "制氨路线未明确",
   "zh_title": "硫空位调控的CoIn2S4纳米片用于改进光催化亚硝酸盐还原为氨"
+ },
+ "10.1016/j.fuel.2026.142867": {
+  "abstract": "",
+  "authors": [
+   "Nomathamsanqa Prudence Maqunga",
+   "Naftali Opembe",
+   "Machodi Mathaba",
+   "Ndzondelelo Bingwa"
+  ],
+  "brief_by": "glm-4-flash-250414",
+  "brief_from": "title",
+  "brief_v": 4,
+  "cross": false,
+  "date": "2026-12-25",
+  "doi": "10.1016/j.fuel.2026.142867",
+  "first_seen": "2026-12-25T17:48:06Z",
+  "id": "10.1016/j.fuel.2026.142867",
+  "kind": "journal",
+  "origin": "日常",
+  "score": 6,
+  "source": "Fuel",
+  "tier": "background",
+  "title": "Tuning the catalytic activity of SrCuxCo1-xO3±δ perovskites for efficient hydrogen production via hydrolysis of ammonia borane",
+  "top": false,
+  "topics": [
+   "nh3"
+  ],
+  "url": "https://doi.org/10.1016/j.fuel.2026.142867",
+  "via": "Crossref",
+  "watch": [],
+  "why": [],
+  "zh_method": "未交代供热方式",
+  "zh_obj": "氨硼烷水解",
+  "zh_title": "通过氨硼烷水解高效制氢的 SrCuxCo1-xO3±δ 钙钛矿的催化活性调谐"
  },
  "10.1016/j.gce.2026.12.004": {
   "ab_check_v": 2,
@@ -4713,6 +4877,45 @@
   "zh_method": "未交代供热方式",
   "zh_obj": "氨硼烷水解",
   "zh_title": "协同 CuCo 纳米颗粒和二维钼碳化物 MXene 促进氨硼烷水解"
+ },
+ "10.1016/j.ijhydene.2026.159230": {
+  "abstract": "This work investigates the hydrogen barrier performance of ultrathin (2.0-5.0 nm) atomic-layer-deposited (ALD) yttrium oxide (Y 2 O 3 ) films against hydrogen radicals (H*). Hydrogen permeation was monitored using Y 2 O 3 -capped Pd/Hf stacks, where permeated H* hydrogenated Hf to form HfH x , monitored in real time by in situ spectroscopic ellipsometry. H* exposure at 250 °C induced a characteristic three-stage Ψ-shift associated with (i) formation of cubic HfH x , (ii) further hydrogenation via interstitial hydrogen incorporation, and (iii) redistribution of hydrogen to energetically favorable lattice sites. The deposition of a discontinuous 0.4 nm ALD Al 2 O 3 overlayer flattened the surface of Y 2 O 3 and significantly enhanced its barrier performance, reducing H* permeation by a factor of 80 for a 2.0 nm Y 2 O 3 . Cross-sectional transmission electron microscopy confirmed grain boundaries spanning the entire Y 2 O 3 thickness. The improvement is attributed to the preferential Al 2 O 3 passivation of grain-boundary regions, which lowers surface hydrogen uptake and suppresses grain-boundary-assisted hydrogen diffusion.",
+  "authors": [
+   "Weihua Wu",
+   "Robbert W.E. van de Kruijs",
+   "Dirk J. Gravesteijn",
+   "Z. Silvester Houweling",
+   "Giorgio Colombi",
+   "Alexey Y. Kovalgin"
+  ],
+  "brief_by": "glm-4-flash-250414",
+  "brief_from": "abstract",
+  "brief_v": 4,
+  "cross": false,
+  "date": "2026-12-24",
+  "doi": "10.1016/j.ijhydene.2026.159230",
+  "first_seen": "2026-12-25T17:48:06Z",
+  "id": "10.1016/j.ijhydene.2026.159230",
+  "kind": "journal",
+  "origin": "日常",
+  "score": 18,
+  "source": "International Journal of Hydrogen Energy",
+  "tier": "transferable",
+  "title": "Atomic Hydrogen Barrier Performance of Ultrathin ALD Y2O3 Films and Its Significant Improvement by a Discontinuous Al2O3 Layer",
+  "top": false,
+  "topics": [
+   "ald"
+  ],
+  "url": "https://doi.org/10.1016/j.ijhydene.2026.159230",
+  "via": "Crossref",
+  "watch": [],
+  "why": [
+   "atomic-layer-deposit"
+  ],
+  "zh_brief": "研究超薄（2.0-5.0 nm）原子层沉积（ALD）Y2O3薄膜对氢自由基（H*）的阻氢性能。使用Y2O3封端的Pd/Hf堆栈监测氢渗透，其中渗透的H*将Hf氢化为HfHx，通过原位光谱椭偏仪实时监测。250°C下H*暴露导致与（i）立方HfHx形成、（ii）间隙氢结合进一步氢化、（iii）氢重新分布到能垒较低的晶格位点相关的特征三阶段Ψ偏移。在Y2O3上沉积0.4 nm ALD Al2O3层使表面变平滑，显著增强其阻氢性能，使2.0 nm Y2O3的H*渗透率降低80倍。横截面透射电子显微镜证实Y2O3厚度方向存在晶界。改善归因于晶界区域的Al2O3优先钝化，降低表面氢吸附并抑制晶界辅助氢扩散。",
+  "zh_method": "未交代供热方式",
+  "zh_obj": "其他催化反应",
+  "zh_title": "原子层沉积（ALD）Y2O3薄膜的氢阻性能及其通过不连续Al2O3层显著改善"
  },
  "10.1016/j.ijhydene.2026.159267": {
   "ab_check_v": 2,
@@ -7037,6 +7240,45 @@
   "zh_method": "表征温程（TPR/TPD/TPO 等，不等于反应供热）",
   "zh_obj": "过程待核实；涉及Ru/钌体系",
   "zh_title": "铯促进的钌修饰氮化硼纳米管催化剂用于低温氨制氢"
+ },
+ "10.1021/acsami.6c22039": {
+  "abstract": "Abstract Nickel-based metal-organic frameworks (Ni-MOFs) are attractive electrocatalysts for ambient nitrogen reduction reaction (ENRR) because their accessible Ni sites and tunable coordination environment can interact with N2-derived intermediates. However, their low intrinsic conductivity and limited structural robustness restrict charge transfer and performance retention. Herein, a carbon nanotube (CNT)-directed in situ growth strategy is used to construct nickel-benzene-1,3,5-tricarboxylic acid framework (Ni-BTC)/ carboxylated multi-walled carbon nanotube composites (Ni-BTC/CNTs) with intimately contacted structural interfaces. The CNTs act not only as conductive scaffolds but also as growth-regulating components that influence Ni-BTC nanosheet assembly and interfacial contact. By varying the CNT loading, a non-monotonic composition-performance relationship is observed. The optimized Ni-BTC/CNTs60 catalyst achieves an ammonia yield of 16.89 μg h−1 mgcat−1 and a Faradaic efficiency (FE) of 7.78% at –0.3 V vs. RHE, together with improved cycling retention relative to pristine Ni-BTC. Structural characterizations and electrochemical analysis collectively indicate that an appropriate CNT content preserves the Ni-BTC framework and induces interfacial electron redistribution to modulate the local electronic environment of Ni sites. Density functional theory (DFT) calculations further show favorable energetics for N2 hydrogenation, accompanied by an upward shift of the Ni 3d-state centroid at the Ni-BTC/CNT contact. Notably, this upward shift alone is not taken as direct evidence for N2 activation in this carboxylate-bridged discrete Ni(II) system; the optimized adsorption of key ENRR intermediates and suppressed competing HER account for the improved catalytic behavior. These results highlight CNT-loading-dependent interface modulation as a viable design principle for MOF/carbon electrocatalysts.",
+  "authors": [
+   "Qingyuan Liu",
+   "Tianlei Chen",
+   "Shurui Li",
+   "Haifeng Jiang",
+   "Guangtong Hai",
+   "Yingshu Wang"
+  ],
+  "brief_by": "glm-4-flash-250414",
+  "brief_from": "abstract",
+  "brief_v": 4,
+  "cross": false,
+  "date": "2026-12-24",
+  "doi": "10.1021/acsami.6c22039",
+  "first_seen": "2026-12-25T17:48:06Z",
+  "id": "10.1021/acsami.6c22039",
+  "kind": "journal",
+  "origin": "日常",
+  "score": 9,
+  "source": "ACS Applied Materials & Interfaces",
+  "tier": "background",
+  "title": "Carbon Nanotube-Guided Interface Engineering of Nickel Metal Organic Framework for Electrocatalytic Nitrogen Reduction to Ammonia",
+  "top": false,
+  "topics": [
+   "nh3"
+  ],
+  "url": "https://doi.org/10.1021/acsami.6c22039",
+  "via": "Crossref",
+  "watch": [],
+  "why": [
+   "nitrogen reduction reaction"
+  ],
+  "zh_brief": "镍基金属有机框架（Ni-MOFs）因其可及的Ni位点和可调配位环境而成为环境氮还原反应（ENRR）有吸引力的电催化剂，能与N2衍生的中间体相互作用。然而，其低本征导电性和有限的结构鲁棒性限制了电荷转移和性能保持。采用碳纳米管（CNT）定向原位生长策略构建镍-苯甲酸-1,3,5-三羧酸框架（Ni-BTC）/羧化多壁碳纳米管复合材料（Ni-BTC/CNTs），具有紧密接触的结构界面。CNT不仅作为导电支架，还作为影响Ni-BTC纳米片组装和界面接触的生长调节组分。通过改变CNT负载量，观察到非单调的组成-性能关系。优化的Ni-BTC/CNTs60催化剂在-0.3 V vs. RHE下实现16.89 μg h−1 mgcat−1的氨产率和7.78%的法拉第效率，循环稳定性优于原始Ni-BTC。结构表征和电化学分析共同表明，适当CNT含量保留了Ni-BTC框架并诱导界面电子重新分布以调节Ni位点的",
+  "zh_method": "电化学驱动，不等于床层焦耳热",
+  "zh_obj": "电化学氮还原；涉及Fe/铁体系、碳材料",
+  "zh_title": "碳纳米管引导的镍金属有机框架界面工程用于电催化氮还原为氨"
  },
  "10.1021/acsanm.6c04983": {
   "abstract": "Abstract Electrocatalytic nitrate reduction (NO3RR) to ammonia (NH3) represents a promising technique due to low energy consumption, sustainable and zero carbon emission advantages. However, the scalable application for NO3RR is limited by poor structural stability and undesired catalytic activity especial at industrial density conditions. Herein, we design a cobalt-aluminum layered double oxide/copper(I) oxide (CoAl-LDO/Cu2O) heterostructure integrating Cu2O nanocrystal within amorphous CoAl-LDO domains via topotactic dehydration for NO3RR. This architecture integrates complementary catalytic functions, with Cu2O favoring the adsorption and conversion of nitrogen-containing intermediates and CoAl-LDO providing a favorable environment for water activation and active hydrogen (*H) generation. Meanwhile, Al incorporation regulates the local electronic structure and promotes a hierarchical nanosheet morphology with enhanced active-site accessibility. As such, the optimized catalyst achieves a remarkable NH3 yield of 1.98 mmol h−1 cm−2 with 96.6% Faradaic efficiency at −0.3 V vs reversible hydrogen electrode (RHE), and maintains exceptional stability over 120 h. Notably, post-reaction characterization reveals partial Al loss accompanied by surface roughening after 120 h of electrolysis, indicating structural and compositional evolution during prolonged operation. This work establishes a paradigm for designing durable, high-performance multicomponent electrocatalysts and deepens mechanistic understanding of the interplay between structure and catalytic function.",
@@ -11078,6 +11320,151 @@
   "zh_obj": "电化学硝酸盐还原",
   "zh_title": "用于硝酸盐制氨转化的电化学反应器：理性制造"
  },
+ "10.83906/s3034541326010036": {
+  "abstract": "The influence of the presence of Co, Ce, Zr in the composition of NiMO catalysts (where M= Co, Ce, Zr, Ni : M= 9: 1) on their catalytic activity in ammonia decomposition and their stability in a hydrogen environment under reaction conditions has been investigated. According to X-ray diffraction XRD data, the initial NiO and NiCoOх catalysts are single-phase systems with an NiO structure, while the NiCeOx and NiZrO samples also show the formation of ZrO and CeO phases. Promoter addition leads to an increase in the sample surface area and a reduction in the average crystallite size, both in the initial and reduced states, and consequently, to a change in the catalysts’ activity in the model reaction of ammonia decomposition within the temperature range of 550 to 700°C. The specific activity of pure NiO in ammonia decomposition under identical conditions was found to be three times lower than that of NiCeO, which demonstrated the highest activity in this series. It was also shown that preliminary reduction of NiCeO further increases the catalyst’s activity.",
+  "authors": [
+   "M. D. Mikhnenko",
+   "V. A. Borisov",
+   "T. N. Afonasenko",
+   "V. L. Temerev",
+   "O. A. Bulavchenko"
+  ],
+  "brief_by": "glm-4-flash-250414",
+  "brief_from": "abstract",
+  "brief_v": 4,
+  "cross": false,
+  "date": "2026-12-25",
+  "doi": "10.83906/s3034541326010036",
+  "first_seen": "2026-12-25T17:48:06Z",
+  "id": "10.83906/s3034541326010036",
+  "kind": "journal",
+  "origin": "日常",
+  "score": 9,
+  "source": "Кинетика и катализ / Kinetics and Catalysis",
+  "tier": "background",
+  "title": "Catalytic Properties Investigation of the Nickel Oxide Catalysts Ni–M–O (M= Co, Ce, Zr) in Ammonia Decomposition Reaction",
+  "top": false,
+  "topics": [
+   "nh3"
+  ],
+  "url": "https://doi.org/10.83906/s3034541326010036",
+  "via": "Crossref",
+  "watch": [],
+  "why": [
+   "Ammonia Decomposition"
+  ],
+  "zh_brief": "研究 NiMO 催化剂（其中 M= Co, Ce, Zr，Ni : M= 9: 1）中 Co、Ce、Zr 的存在对它们在氨分解反应中的催化活性和在反应条件下氢环境中的稳定性影响。根据 X 射线衍射 XRD 数据，初始 NiO 和 NiCoOх 催化剂是具有 NiO 结构的单相体系，而 NiCeOx 和 NiZrO 样品也显示出 ZrO 和 CeO 相的形成。助剂添加导致样品表面积增加和平均晶粒尺寸减小，这在初始和还原状态下均发生，从而导致催化剂在 550 至 700°C 的温度范围内对氨分解模型反应的活性发生变化。在相同条件下，纯 NiO 在氨分解中的比活性比 NiCeO 低三倍，NiCeO 表现出该系列中的最高活性。此外，还表明 NiCeO 的初步还原进一步提高了催化剂的活性。",
+  "zh_method": "未交代供热方式",
+  "zh_obj": "氨分解制氢",
+  "zh_title": "Ni–M–O (M= Co, Ce, Zr) 氧化物催化剂在氨分解反应中的催化性能研究"
+ },
+ "10.83906/s3034541326020024": {
+  "abstract": "This work examines mixed Cu-Ce oxides obtained from Cu(Ce)Mg,Al hydrotalcites as catalysts for the high-temperature reduction of nitrogen oxides in the presence of CO under conditions simulating the industrial process of cracking catalyst regeneration. It is shown that the activity of the mixed oxides depends on the type and content of the modifier. It was found that at a copper oxide content of up to 15 wt% in Cu, Mg, Al hydrotalcites, highly dispersed mixed oxides are formed after calcination. Increasing the copper oxide content to 20 wt% leads to particle agglomeration and the formation of a separate CuO phase, which leads to a decrease in catalyst activity. For Ce, Mg, Al-hydrotalcites, over the entire studied range of cerium oxide content, a cerium oxide phase is formed after calcination of the precursors. For systems containing a single modifier, maximum efficiency is achieved at a modifier content of 15 wt% (for 15CuO – 50.8%, for 15CeO – 48.1%). For a system containing two types of modifiers (5Cu10CeO), an increase in catalytic activity to 54.2% is observed, which is associated with the formation of highly dispersed Cu-O-Ce structures and Ce/Ce and Cu/Cu redox pairs.",
+  "authors": [
+   "E.O. Kuziuberdina",
+   "Олег Валерьевич Потапенко"
+  ],
+  "brief_by": "glm-4-flash-250414",
+  "brief_from": "abstract",
+  "brief_v": 4,
+  "cross": false,
+  "date": "2026-12-25",
+  "doi": "10.83906/s3034541326020024",
+  "first_seen": "2026-12-25T17:48:06Z",
+  "id": "10.83906/s3034541326020024",
+  "kind": "journal",
+  "origin": "日常",
+  "score": 9,
+  "source": "Кинетика и катализ / Kinetics and Catalysis",
+  "tier": "background",
+  "title": "Mixed Cu-Ce Oxides as Catalysts for High-Temperature Reduction of Nitrogen Oxides in the Presence of Carbon Monoxide",
+  "top": false,
+  "topics": [
+   "nh3"
+  ],
+  "url": "https://doi.org/10.83906/s3034541326020024",
+  "via": "Crossref",
+  "watch": [],
+  "why": [
+   "Reduction of Nitrogen"
+  ],
+  "zh_brief": "研究以 Cu(Ce)Mg,Al 氢水合石蜡作为前驱体制备的混合 Cu-Ce 氧化物，用于在模拟裂化催化剂再生工业过程的条件下，在存在 CO 的高温还原 NO 的催化剂性能。研究发现混合氧化物的活性取决于助剂的类型和含量。当 CuO 含量为 15 wt% 时，混合氧化物在煅烧后形成高度分散的混合氧化物。当 CuO 含量增加到 20 wt% 时，发生颗粒团聚并形成独立的 CuO 相，导致催化剂活性降低。对于 Ce, Mg, Al-氢水合石蜡，在整个研究的 CeO 含量范围内，前驱体煅烧后均形成 CeO 相。对于含有单一助剂的系统，在 15 wt% 的助剂含量下达到最大效率（对于 15CuO 为 50.8%，对于 15CeO 为 48.1%）。对于含有两种助剂（5Cu10CeO）的系统，催化活性增加到 54.2%，这与高度分散的 Cu-O-Ce 结构和 Ce/Ce 和 Cu/Cu 氧化还原对的形",
+  "zh_method": "未交代供热方式",
+  "zh_obj": "制氨路线未明确",
+  "zh_title": "混合 Cu-Ce 氧化物作为在存在一氧化碳条件下高温还原氮氧化物的催化剂"
+ },
+ "10.83906/s3034541326050017": {
+  "abstract": "This review analyzes current advances in the development of transition metal catalysts for ammonia (NH) decomposition, a key process in hydrogen energy, enabling the use of ammonia as a safe and efficient hydrogen carrier. This paper systematizes data on catalytic systems containing Group VIII metals (Fe, Co, Ni). Particular attention is given to an overview of recent trends in the development of bimetallic catalytic systems based on transition metals. The role of the metal&apos;s electronic structure, particle size, support nature, and promoting additives is discussed, and the influence of support textural characteristics and synthesis methods on the thermal stability and sintering resistance of catalysts is examined.",
+  "authors": [
+   "Z.A. Fedorova",
+   "P.V. Snytnikov"
+  ],
+  "brief_by": "glm-4-flash-250414",
+  "brief_from": "abstract",
+  "brief_v": 4,
+  "cross": false,
+  "date": "2026-12-25",
+  "doi": "10.83906/s3034541326050017",
+  "first_seen": "2026-12-25T17:48:06Z",
+  "id": "10.83906/s3034541326050017",
+  "kind": "journal",
+  "origin": "日常",
+  "score": 9,
+  "source": "Кинетика и катализ / Kinetics and Catalysis",
+  "tier": "background",
+  "title": "Transition Metal-Based Catalysts for Ammonia Decomposition. A Review",
+  "top": false,
+  "topics": [
+   "nh3"
+  ],
+  "url": "https://doi.org/10.83906/s3034541326050017",
+  "via": "Crossref",
+  "watch": [],
+  "why": [
+   "Ammonia Decomposition"
+  ],
+  "zh_brief": "分析过渡金属催化剂用于氨（NH）分解的当前进展，该过程是氢能的关键，使氨成为安全高效的氢载体。系统化分析含Ⅷ族金属（Fe、Co、Ni）的催化体系数据。特别关注基于过渡金属的双金属催化体系最新发展趋势。讨论金属的电子结构、粒径、载体性质和助剂的作用，以及载体结构特征和合成方法对催化剂热稳定性和抗烧结性的影响。",
+  "zh_method": "未交代供热方式",
+  "zh_obj": "氨分解制氢；涉及Fe/铁体系",
+  "zh_title": "基于过渡金属的催化剂用于氨分解：综述"
+ },
+ "10.83906/s3034554526010123": {
+  "abstract": "This work presents a review of current development trends and techno-economic assessments of low-carbon technologies for ammonia and urea production. The article analyzes recent research and implemented projects in the field of «green» ammonia synthesis, where ammonia is produced from non-fossil hydrogen, primarily via electrolysis of desalinated water powered by renewable energy sources. Examples of operating and pilot-scale plants of various capacities are described, highlighting key technological solutions and emerging design trends in core and auxiliary systems, including feedstock generation and pre-treatment units. Together, these examples provide a comprehensive understanding of the overall process configuration and its technological «architecture». The study also discusses the use of ammonia as an energy carrier and zero-carbon fuel, as well as its potential role in the evolving hydrogen economy. In addition, the work presents an overview of approaches to low-carbon urea production, including the use of different CO sources—from flue-gas capture and biogenic streams to direct air capture. A comparative analysis of techno-economic evaluations for these routes is provided, covering the range of levelized urea costs under varying energy supply scenarios and CO sourcing strategies. Particular attention is paid to the classification of low-carbon urea with respect to the origin of both hydrogen and carbon inputs, as well as to the prospects of emerging synthesis pathways such as electrochemical and plasma-assisted processes.",
+  "authors": [
+   "K.A. Babenko",
+   "V.V. Razuvaev",
+   "I.V. Elmanovich",
+   "O.V. Drobotushchenko"
+  ],
+  "brief_by": "glm-4-flash-250414",
+  "brief_from": "abstract",
+  "brief_v": 4,
+  "cross": false,
+  "date": "2026-12-25",
+  "doi": "10.83906/s3034554526010123",
+  "first_seen": "2026-12-25T17:48:06Z",
+  "id": "10.83906/s3034554526010123",
+  "kind": "journal",
+  "origin": "日常",
+  "score": 6,
+  "source": "Журнал прикладной химии / Russian Journal of Applied Chemistry",
+  "tier": "background",
+  "title": "Prospects for the Development of Low-Carbon Technologies for Ammonia and Urea Production",
+  "top": false,
+  "topics": [
+   "nh3"
+  ],
+  "url": "https://doi.org/10.83906/s3034554526010123",
+  "via": "Crossref",
+  "watch": [],
+  "why": [
+   "ammonia synthesis"
+  ],
+  "zh_brief": "本文综述了当前低碳技术的开发趋势和氨及尿素生产的技经评估。文章分析了“绿色”氨合成领域的近期研究和实施项目，其中氨由非化石氢生产，主要通过由可再生能源驱动的海水淡化水电解。描述了不同容量的运行和示范规模工厂的例子，突出了核心和辅助系统中的关键技术解决方案和新兴设计趋势，包括原料生成和预处理单元。这些例子共同提供了对整体工艺配置及其技术“架构”的全面理解。该研究还讨论了将氨用作能源载体和零碳燃料，以及它在不断发展的氢经济中的潜在作用。此外，本文还概述了低碳尿素生产的途径，包括使用不同的 CO 来源——从烟气捕集和生物流到直接空气捕获。提供了对这些路线的技经评估比较分析，涵盖了在变化能源供应情景和 CO 来源策略下不同尿素平准化成本的范围。特别关注了低碳尿素的分类，分别考虑了氢和碳输入的来源，以及新兴合成途径的前景，如电化学和等离子辅助过程。",
+  "zh_method": "电化学驱动，不等于床层焦耳热",
+  "zh_obj": "等离子体制氨",
+  "zh_title": "氨和尿素生产低碳技术的开发前景"
+ },
  "10.83906/s3034560x26050015": {
   "abstract": "The work is aimed at determining ammonia gas sorption by nanocrystalline distinct polymorphs of cobalt, nickel, copper, and zinc molybdates. Samples of monoclinic cobalt, nickel, and zinc molybdates were obtained by citrate and hydrothermal synthesis, triclinic copper and zinc molybdates were obtained by coprecipitation and ultrasonic synthesis. X-ray diffraction, low-temperature nitrogen adsorption, and scanning electron microscopy demonstrated that the samples possess similar microstructural parameters. Temperature-programmed desorption showed that NH is desorbed from monoclinic phases of CoMoO, NiMoO, and β-ZnMoO at temperature 70–600°C corresponding to monolayer fractions of ammonia adsorbed on surface acid sites. Triclinic α-ZnMoO and α-CuMoO sorb orders of magnitude greater amounts of ammonia (0.3–0.5 mol NH per mol oxide) and desorb it upon heating to 260°C. X-ray diffraction and infrared spectroscopy revealed that ammonia molecules are bound to copper(II) and zinc cations. It was concluded that crystal structure of molybdates plays a key role in ammonia adsorption. The results can be used in the development of sorbents, sensors, catalysts, and photocatalysts.",
   "authors": [
@@ -11113,6 +11500,44 @@
   "zh_method": "光驱动",
   "zh_obj": "制氨路线未明确",
   "zh_title": "具有三斜结构的铜和锌钼酸盐增强氨气吸附"
+ },
+ "10.83906/s3034618525120062": {
+  "abstract": "The paper considers the corrosion behavior of intermetallic compounds and solid solutions based on two-component systems of the composition Co75&gt;Me25, where Me = Si, Fe, Cr. The morphology of the surface of the samples is analyzed using electron and optical microscopy. Corrosion was studied using the method of polarization curves and impedance spectra. It was shown that the greatest corrosion resistance of the Co–Cr sample is achieved due to the inhibitory &quot;component&quot; - chromium alloying additive. A brief discussion of the results of corrosion tests for the catalytic capabilities of two-component alloys is presented. This study also made it possible to explain the role of the intermetallic compound Co2Si in terms of corrosion behavior as an active catalyst electrode in the electrochemical reaction of nitrate reduction NO3RR.",
+  "authors": [
+   "O. K. Lebedeva",
+   "I. I. Kuznetsova",
+   "D. Yu. Kultin",
+   "S. N Nesterenko",
+   "L. M. Kustov"
+  ],
+  "brief_by": "glm-4-flash-250414",
+  "brief_from": "abstract",
+  "brief_v": 4,
+  "cross": false,
+  "date": "2026-12-25",
+  "doi": "10.83906/s3034618525120062",
+  "first_seen": "2026-12-25T17:48:06Z",
+  "id": "10.83906/s3034618525120062",
+  "kind": "journal",
+  "origin": "日常",
+  "score": 6,
+  "source": "Электрохимия / Russian Journal of Electrochemistry",
+  "tier": "background",
+  "title": "CORROSION BEHAVIOR OF INTERMETALLIC COMPOUND AND SOLID SOLUTIONS BASED ON TWO-COMPONENT COBALT SYSTEMS WITH SILICON, IRON, AND CHROMIUM",
+  "top": false,
+  "topics": [
+   "nh3"
+  ],
+  "url": "https://doi.org/10.83906/s3034618525120062",
+  "via": "Crossref",
+  "watch": [],
+  "why": [
+   "nitrate reduction"
+  ],
+  "zh_brief": "研究双元钴系统（Co75>Me25, Me=Si, Fe, Cr）的金属间化合物和固溶体的腐蚀行为。使用电子显微镜和光学显微镜分析样品表面形貌，通过极化曲线和阻抗谱研究腐蚀性。结果显示Co-Cr样品具有最大腐蚀抗性，这是由于铬合金化添加剂的抑制作用。还讨论了双元合金的催化能力，并解释了Co2Si在硝酸根还原反应NO3RR中作为活性催化剂电极的腐蚀行为作用。",
+  "zh_method": "电化学驱动，不等于床层焦耳热",
+  "zh_obj": "电化学硝酸盐还原；涉及Fe/铁体系",
+  "zh_title": "基于硅、铁和铬的双元钴系统的金属间化合物和固溶体的腐蚀行为"
  },
  "https://openalex.org/W7254238868": {
   "abstract": "This study pursues two primary objectives. The first is to review the range of technological options available for reducing greenhouse gas (GHG) emissions in the ammonia industry. The second is to explore a policy-based financing intervention capable of establishing an enabling environment for decarbonizing this industry. The proposed instrument is the use of green bonds to finance the industry's transition, with particular attention given to tokenized, index-linked green bonds. These instruments are structured such that their coupons are dynamically linked to movements in the spot price of ammonia. The intuition is that because bond performance is directly influenced by ammonia price dynamics, forecasting ammonia prices constitutes an important supporting objective, as it is essential for bond design. To address this, the study applies a Mixture of Experts modelling framework to estimate and forecast ammonia prices. Empirical results indicate a stable to modestly bullish price trend, which has significant implications for bond performance. Such bonds would offerinvestors a base coupon rate plus a premium that increases with ammonia prices. As prices are projected to rise gradually, investors are likely to benefit from increasing coupon payments, particularly during the early stages of maturity. Achieving decarbonization in the ammonia industry necessitates substantial capital outlay across two principal technological pathways. The first involves blue ammonia production, which integrates carbon capture, storage, and utilization (CCSU) technologies with the conventional Haber Bosch process. The second focuses on green ammonia production, where hydrogen is generated through water electrolysis and subsequently combined with nitrogen in the Haber Bosch synthesis process. In both cases, tokenized green bonds are proposed as a mechanism to bridge the financing gap, mobilize long-term capital, and support large-scale investment required for transitioning toward lower-carbon production methods. Within this context, Productive Development Policies (PDPs) play a crucial role in aligning national development strategies with climate objectives, ensuring that decarbonization interventions are integrated into broader economic planning frameworks. The proposed bond instrument is therefore not a panacea but rather a financial mechanism that must be embedded within coherent policy environments to be effective. Forecasting is central to bond design, as coupon payments are directly tied to ammonia price movements. Without reliable forecasts, it would be difficult to estimate coupons or assess investor returns. However, long-term forecasts are vulnerable to structural breaks and policy shocks. Accordingly, the appropriate approach is to produce a series of short-term forecasts and update them regularly as new data become available. A dependable forecasting framework can then be used iteratively to support bond design.",
