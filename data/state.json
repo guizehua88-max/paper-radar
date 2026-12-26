@@ -43,16 +43,6 @@
  "cloud_imported": "2026-10-28T22:01:44Z",
  "history": [
   {
-   "at": "2026-11-25T20:29:02Z",
-   "errors": {
-    "补摘要": "部分请求失败（其余正常）：Semantic Scholar"
-   },
-   "new": 9,
-   "push": [
-    "serverchan:ok"
-   ]
-  },
-  {
    "at": "2026-11-26T04:59:04Z",
    "errors": {
     "补摘要": "部分请求失败（其余正常）：Semantic Scholar"
@@ -633,26 +623,44 @@
    "push": [
     "serverchan:ok"
    ]
+  },
+  {
+   "at": "2026-12-26T02:56:58Z",
+   "errors": {
+    "RSS · Communications Chemistry": "FetchError: HTTP 503 @ https://www.nature.com/commschem.rss",
+    "RSS · Nature": "FetchError: HTTP 503 @ https://www.nature.com/nature.rss",
+    "RSS · Nature Catalysis": "FetchError: HTTP 503 @ https://www.nature.com/natcatal.rss",
+    "RSS · Nature Chemical Engineering": "FetchError: HTTP 503 @ https://www.nature.com/natchemeng.rss",
+    "RSS · Nature Chemistry": "FetchError: HTTP 503 @ https://www.nature.com/nchem.rss",
+    "RSS · Nature Communications": "FetchError: HTTP 503 @ https://www.nature.com/ncomms.rss",
+    "RSS · Nature Energy": "FetchError: HTTP 503 @ https://www.nature.com/nenergy.rss",
+    "RSS · Nature Materials": "FetchError: HTTP 503 @ https://www.nature.com/nmat.rss",
+    "RSS · Nature Nanotechnology": "FetchError: HTTP 503 @ https://www.nature.com/nnano.rss",
+    "RSS · Nature Reviews Chemistry": "FetchError: HTTP 503 @ https://www.nature.com/natrevchem.rss",
+    "RSS · Nature Sustainability": "FetchError: HTTP 503 @ https://www.nature.com/natsustain.rss",
+    "RSS · Nature Synthesis": "FetchError: HTTP 503 @ https://www.nature.com/natsynth.rss",
+    "补摘要": "部分请求失败（其余正常）：Semantic Scholar"
+   },
+   "new": 1,
+   "push": []
   }
  ],
  "initialized": true,
  "last_daily_status": {
-  "at": "2026-12-25T17:48:06Z",
-  "push": [
-   "serverchan:ok"
-  ],
+  "at": "2026-12-26T02:56:58Z",
+  "push": [],
   "sources": {
    "Crossref": {
     "calls": 20,
     "err": "",
     "fails": 0,
-    "n": 1249
+    "n": 1200
    },
    "OpenAlex": {
     "calls": 12,
     "err": "",
     "fails": 0,
-    "n": 22
+    "n": 21
    },
    "RSS · Advanced Energy Materials": {
     "calls": 1,
@@ -784,17 +792,17 @@
     "calls": 1,
     "err": "部分请求失败（其余正常）：Semantic Scholar",
     "fails": 0,
-    "n": 243
+    "n": 233
    }
   },
-  "中文简介": "新写 14 篇",
-  "新增相关": 14,
+  "中文简介": "新写 1 篇",
+  "新增相关": 1,
   "模式": "日常",
-  "补摘要": "243/457",
-  "达到推送标准": 2
+  "补摘要": "233/437",
+  "达到推送标准": 0
  },
  "last_push_at": "2026-12-25T17:48:06Z",
- "last_run": "2026-12-25T17:48:06Z",
+ "last_run": "2026-12-26T02:56:58Z",
  "rebackfill": {
   "done": [
    "2024-01",
