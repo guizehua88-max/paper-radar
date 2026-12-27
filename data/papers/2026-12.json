@@ -2323,8 +2323,8 @@
   "ab_result": "partial",
   "ab_source_checked_at": {
    "Crossref": "2026-12-03",
-   "Europe PMC": "2026-12-10",
-   "OpenAlex": "2026-12-25",
+   "Europe PMC": "2026-12-27",
+   "OpenAlex": "2026-12-27",
    "Semantic Scholar": "2026-12-03"
   },
   "ab_sources_checked": [
@@ -2333,7 +2333,7 @@
    "OpenAlex",
    "Semantic Scholar"
   ],
-  "ab_try": "2026-12-25",
+  "ab_try": "2026-12-27",
   "abstract": "",
   "authors": [
    "Mingyue Zhao",
@@ -2415,15 +2415,15 @@
   "ab_result": "partial",
   "ab_source_checked_at": {
    "Crossref": "2026-12-08",
-   "Europe PMC": "2026-12-12",
-   "OpenAlex": "2026-12-25"
+   "Europe PMC": "2026-12-27",
+   "OpenAlex": "2026-12-27"
   },
   "ab_sources_checked": [
    "Crossref",
    "Europe PMC",
    "OpenAlex"
   ],
-  "ab_try": "2026-12-25",
+  "ab_try": "2026-12-27",
   "abstract": "",
   "authors": [
    "Derya Yıldız",
@@ -2499,15 +2499,15 @@
   "ab_result": "partial",
   "ab_source_checked_at": {
    "Crossref": "2026-12-08",
-   "Europe PMC": "2026-12-08",
-   "OpenAlex": "2026-12-25"
+   "Europe PMC": "2026-12-27",
+   "OpenAlex": "2026-12-27"
   },
   "ab_sources_checked": [
    "Crossref",
    "Europe PMC",
    "OpenAlex"
   ],
-  "ab_try": "2026-12-25",
+  "ab_try": "2026-12-27",
   "abstract": "",
   "authors": [
    "Zhaowei You",
@@ -2584,15 +2584,15 @@
   "ab_result": "partial",
   "ab_source_checked_at": {
    "Crossref": "2026-12-10",
-   "Europe PMC": "2026-12-10",
-   "OpenAlex": "2026-12-25"
+   "Europe PMC": "2026-12-27",
+   "OpenAlex": "2026-12-27"
   },
   "ab_sources_checked": [
    "Crossref",
    "Europe PMC",
    "OpenAlex"
   ],
-  "ab_try": "2026-12-25",
+  "ab_try": "2026-12-27",
   "abstract": "",
   "authors": [
    "Yuru Song",
@@ -2673,8 +2673,8 @@
   "ab_result": "partial",
   "ab_source_checked_at": {
    "Crossref": "2026-12-14",
-   "Europe PMC": "2026-12-21",
-   "OpenAlex": "2026-12-25",
+   "Europe PMC": "2026-12-27",
+   "OpenAlex": "2026-12-27",
    "Semantic Scholar": "2026-12-14"
   },
   "ab_sources_checked": [
@@ -2683,7 +2683,7 @@
    "OpenAlex",
    "Semantic Scholar"
   ],
-  "ab_try": "2026-12-25",
+  "ab_try": "2026-12-27",
   "abstract": "",
   "authors": [
    "Yongli Li",
@@ -2888,8 +2888,8 @@
   "ab_result": "partial",
   "ab_source_checked_at": {
    "Crossref": "2026-12-10",
-   "Europe PMC": "2026-12-12",
-   "OpenAlex": "2026-12-25",
+   "Europe PMC": "2026-12-27",
+   "OpenAlex": "2026-12-27",
    "Semantic Scholar": "2026-12-10"
   },
   "ab_sources_checked": [
@@ -2898,7 +2898,7 @@
    "OpenAlex",
    "Semantic Scholar"
   ],
-  "ab_try": "2026-12-25",
+  "ab_try": "2026-12-27",
   "abstract": "",
   "authors": [
    "Xin Li",
@@ -2999,17 +2999,20 @@
  },
  "10.1016/j.biortech.2026.136566": {
   "ab_check_v": 2,
-  "ab_result": "retry",
+  "ab_result": "found",
   "ab_source_checked_at": {
    "Crossref": "2026-12-27",
-   "Europe PMC": "2026-12-27"
+   "Europe PMC": "2026-12-27",
+   "OpenAlex": "2026-12-27"
   },
   "ab_sources_checked": [
    "Crossref",
-   "Europe PMC"
+   "Europe PMC",
+   "OpenAlex"
   ],
   "ab_try": "2026-12-27",
-  "abstract": "",
+  "abstract": "The sustainable upcycling of industrial lignin into battery-grade graphitic carbon is severely hindered by its rigid, highly defective amorphous nature. Herein, we achieve ultrafast (1 s) synthesis of highly crystalline hollow graphitic nanocapsules (FAG) via Fe-catalyzed Flash Joule Heating (FJH). Combining multiphase products analysis with ReaxFF molecular dynamics simulations, we reveal a dual-scale structural metamorphosis mechanism. Highly active Fe nanoparticles drive deep catalytic bond cleavage and rapid deoxygenation, enabling ordered rearrangement of carbon into crystalline aromatic networks. Meanwhile, extreme-temperature volatilization of superheated Fe cores acts as an in-situ physical template, dynamically constructing internal voids wrapped by low-defect graphitic shells (85% graphitization degree). The optimized FAG anode exhibits a superior reversible lithium-storage capacity of ∼320 mAh/g, an ultrahigh initial Coulombic efficiency of 91%, and excellent cycling stability. This work establishes a highly scalable, low-carbon paradigm for advanced green carbon production.",
+  "abstract_source": "Europe PMC",
   "authors": [
    "Zhiguo Dong",
    "Yining Wang",
@@ -3025,7 +3028,7 @@
    "Haiping Yang"
   ],
   "brief_by": "glm-4.7-flash",
-  "brief_from": "title",
+  "brief_from": "abstract",
   "brief_v": 4,
   "cross": false,
   "date": "2026-12",
@@ -3048,8 +3051,9 @@
   "why": [
    "Joule heat"
   ],
+  "zh_brief": "利用 Fe 催化的闪蒸焦耳热在 1 秒内合成了具有高结晶度的空心石墨纳米胶囊（FAG）。Fe 纳米颗粒驱动深度催化键断裂和快速脱氧，使碳有序重排为晶体芳香网络；超热 Fe 核芯的极端温度挥发充当原位物理模板，动态构建被低缺陷石墨壳包裹的内部空隙（85% 石墨化度）。优化的 FAG 阳极表现出约 320 mAh/g 的可逆锂存储容量、91% 的超高初始库伦效率和优异的循环稳定性。",
   "zh_method": "焦耳热用于制备",
-  "zh_obj": "材料制备/结构调控；涉及Fe/铁体系",
+  "zh_obj": "材料制备/结构调控；涉及Fe/铁体系、碳材料",
   "zh_title": "木质素经 Fe 催化闪蒸焦耳热合成空心石墨纳米胶囊"
  },
  "10.1016/j.carbpol.2026.126093": {
@@ -3057,8 +3061,8 @@
   "ab_result": "partial",
   "ab_source_checked_at": {
    "Crossref": "2026-12-08",
-   "Europe PMC": "2026-12-15",
-   "OpenAlex": "2026-12-25",
+   "Europe PMC": "2026-12-27",
+   "OpenAlex": "2026-12-27",
    "Semantic Scholar": "2026-12-16"
   },
   "ab_sources_checked": [
@@ -3067,7 +3071,7 @@
    "OpenAlex",
    "Semantic Scholar"
   ],
-  "ab_try": "2026-12-25",
+  "ab_try": "2026-12-27",
   "abstract": "",
   "authors": [
    "Xixi Zhu",
@@ -3162,15 +3166,15 @@
   "ab_result": "partial",
   "ab_source_checked_at": {
    "Crossref": "2026-12-01",
-   "Europe PMC": "2026-12-08",
-   "OpenAlex": "2026-12-25"
+   "Europe PMC": "2026-12-27",
+   "OpenAlex": "2026-12-27"
   },
   "ab_sources_checked": [
    "Crossref",
    "Europe PMC",
    "OpenAlex"
   ],
-  "ab_try": "2026-12-25",
+  "ab_try": "2026-12-27",
   "abstract": "",
   "authors": [
    "Wenzhao Dou",
@@ -3214,8 +3218,8 @@
   "ab_result": "partial",
   "ab_source_checked_at": {
    "Crossref": "2026-12-07",
-   "Europe PMC": "2026-12-13",
-   "OpenAlex": "2026-12-25",
+   "Europe PMC": "2026-12-27",
+   "OpenAlex": "2026-12-27",
    "Semantic Scholar": "2026-12-16"
   },
   "ab_sources_checked": [
@@ -3224,7 +3228,7 @@
    "OpenAlex",
    "Semantic Scholar"
   ],
-  "ab_try": "2026-12-25",
+  "ab_try": "2026-12-27",
   "abstract": "",
   "authors": [
    "Jiajia Cai",
@@ -3267,15 +3271,15 @@
   "ab_result": "partial",
   "ab_source_checked_at": {
    "Crossref": "2026-12-08",
-   "Europe PMC": "2026-12-12",
-   "OpenAlex": "2026-12-25"
+   "Europe PMC": "2026-12-27",
+   "OpenAlex": "2026-12-27"
   },
   "ab_sources_checked": [
    "Crossref",
    "Europe PMC",
    "OpenAlex"
   ],
-  "ab_try": "2026-12-25",
+  "ab_try": "2026-12-27",
   "abstract": "",
   "authors": [
    "Anuj Kumar",
@@ -3318,8 +3322,8 @@
   "ab_result": "partial",
   "ab_source_checked_at": {
    "Crossref": "2026-12-07",
-   "Europe PMC": "2026-12-13",
-   "OpenAlex": "2026-12-25",
+   "Europe PMC": "2026-12-27",
+   "OpenAlex": "2026-12-27",
    "Semantic Scholar": "2026-12-16"
   },
   "ab_sources_checked": [
@@ -3328,7 +3332,7 @@
    "OpenAlex",
    "Semantic Scholar"
   ],
-  "ab_try": "2026-12-25",
+  "ab_try": "2026-12-27",
   "abstract": "",
   "authors": [
    "Mazia Asghar",
@@ -3371,8 +3375,8 @@
   "ab_result": "partial",
   "ab_source_checked_at": {
    "Crossref": "2026-12-10",
-   "Europe PMC": "2026-12-08",
-   "OpenAlex": "2026-12-25",
+   "Europe PMC": "2026-12-27",
+   "OpenAlex": "2026-12-27",
    "Semantic Scholar": "2026-12-08"
   },
   "ab_sources_checked": [
@@ -3381,7 +3385,7 @@
    "OpenAlex",
    "Semantic Scholar"
   ],
-  "ab_try": "2026-12-25",
+  "ab_try": "2026-12-27",
   "abstract": "",
   "authors": [
    "Xinnan Zhang",
@@ -3480,8 +3484,8 @@
   "ab_result": "partial",
   "ab_source_checked_at": {
    "Crossref": "2026-12-14",
-   "Europe PMC": "2026-12-21",
-   "OpenAlex": "2026-12-25",
+   "Europe PMC": "2026-12-27",
+   "OpenAlex": "2026-12-27",
    "Semantic Scholar": "2026-12-14"
   },
   "ab_sources_checked": [
@@ -3490,7 +3494,7 @@
    "OpenAlex",
    "Semantic Scholar"
   ],
-  "ab_try": "2026-12-25",
+  "ab_try": "2026-12-27",
   "abstract": "",
   "authors": [
    "Huaji Pang",
@@ -3793,15 +3797,15 @@
   "ab_result": "partial",
   "ab_source_checked_at": {
    "Crossref": "2026-12-23",
-   "Europe PMC": "2026-12-23",
-   "OpenAlex": "2026-12-25"
+   "Europe PMC": "2026-12-27",
+   "OpenAlex": "2026-12-27"
   },
   "ab_sources_checked": [
    "Crossref",
    "Europe PMC",
    "OpenAlex"
   ],
-  "ab_try": "2026-12-25",
+  "ab_try": "2026-12-27",
   "abstract": "",
   "authors": [
    "Mingchen Gou",
@@ -3954,15 +3958,15 @@
   "ab_result": "partial",
   "ab_source_checked_at": {
    "Crossref": "2026-12-17",
-   "Europe PMC": "2026-12-16",
-   "OpenAlex": "2026-12-25"
+   "Europe PMC": "2026-12-27",
+   "OpenAlex": "2026-12-27"
   },
   "ab_sources_checked": [
    "Crossref",
    "Europe PMC",
    "OpenAlex"
   ],
-  "ab_try": "2026-12-25",
+  "ab_try": "2026-12-27",
   "abstract": "",
   "authors": [
    "Jine Li",
@@ -4059,15 +4063,15 @@
   "ab_result": "partial",
   "ab_source_checked_at": {
    "Crossref": "2026-12-08",
-   "Europe PMC": "2026-12-08",
-   "OpenAlex": "2026-12-25"
+   "Europe PMC": "2026-12-27",
+   "OpenAlex": "2026-12-27"
   },
   "ab_sources_checked": [
    "Crossref",
    "Europe PMC",
    "OpenAlex"
   ],
-  "ab_try": "2026-12-25",
+  "ab_try": "2026-12-27",
   "abstract": "",
   "authors": [
    "Lizhi Sun",
@@ -4159,15 +4163,15 @@
   "ab_result": "partial",
   "ab_source_checked_at": {
    "Crossref": "2026-12-04",
-   "Europe PMC": "2026-12-06",
-   "OpenAlex": "2026-12-25"
+   "Europe PMC": "2026-12-27",
+   "OpenAlex": "2026-12-27"
   },
   "ab_sources_checked": [
    "Crossref",
    "Europe PMC",
    "OpenAlex"
   ],
-  "ab_try": "2026-12-25",
+  "ab_try": "2026-12-27",
   "abstract": "",
   "authors": [
    "Jingzhou Wang",
@@ -4263,15 +4267,15 @@
   "ab_result": "partial",
   "ab_source_checked_at": {
    "Crossref": "2026-12-10",
-   "Europe PMC": "2026-12-08",
-   "OpenAlex": "2026-12-25"
+   "Europe PMC": "2026-12-27",
+   "OpenAlex": "2026-12-27"
   },
   "ab_sources_checked": [
    "Crossref",
    "Europe PMC",
    "OpenAlex"
   ],
-  "ab_try": "2026-12-25",
+  "ab_try": "2026-12-27",
   "abstract": "",
   "authors": [
    "Linyue Li",
@@ -4310,11 +4314,11 @@
  },
  "10.1016/j.electacta.2026.150658": {
   "ab_check_v": 2,
-  "ab_result": "retry",
+  "ab_result": "partial",
   "ab_source_checked_at": {
    "Crossref": "2026-12-18",
-   "Europe PMC": "2026-12-25",
-   "OpenAlex": "2026-12-25",
+   "Europe PMC": "2026-12-27",
+   "OpenAlex": "2026-12-27",
    "Semantic Scholar": "2026-12-18"
   },
   "ab_sources_checked": [
@@ -4323,7 +4327,7 @@
    "OpenAlex",
    "Semantic Scholar"
   ],
-  "ab_try": "2026-12-25",
+  "ab_try": "2026-12-27",
   "abstract": "",
   "authors": [
    "Jiahui Liu",
@@ -4413,15 +4417,15 @@
   "ab_result": "partial",
   "ab_source_checked_at": {
    "Crossref": "2026-12-23",
-   "Europe PMC": "2026-12-23",
-   "OpenAlex": "2026-12-25"
+   "Europe PMC": "2026-12-27",
+   "OpenAlex": "2026-12-27"
   },
   "ab_sources_checked": [
    "Crossref",
    "Europe PMC",
    "OpenAlex"
   ],
-  "ab_try": "2026-12-25",
+  "ab_try": "2026-12-27",
   "abstract": "",
   "authors": [
    "Chaolong Dong",
@@ -4463,15 +4467,15 @@
   "ab_result": "partial",
   "ab_source_checked_at": {
    "Crossref": "2026-12-21",
-   "Europe PMC": "2026-12-21",
-   "OpenAlex": "2026-12-25"
+   "Europe PMC": "2026-12-27",
+   "OpenAlex": "2026-12-27"
   },
   "ab_sources_checked": [
    "Crossref",
    "Europe PMC",
    "OpenAlex"
   ],
-  "ab_try": "2026-12-25",
+  "ab_try": "2026-12-27",
   "abstract": "",
   "authors": [
    "Mohamed Nasser",
@@ -4593,8 +4597,8 @@
   "ab_result": "partial",
   "ab_source_checked_at": {
    "Crossref": "2026-12-03",
-   "Europe PMC": "2026-12-10",
-   "OpenAlex": "2026-12-25",
+   "Europe PMC": "2026-12-27",
+   "OpenAlex": "2026-12-27",
    "Semantic Scholar": "2026-12-03"
   },
   "ab_sources_checked": [
@@ -4603,7 +4607,7 @@
    "OpenAlex",
    "Semantic Scholar"
   ],
-  "ab_try": "2026-12-25",
+  "ab_try": "2026-12-27",
   "abstract": "",
   "authors": [
    "Bimal Bhandari",
@@ -4687,11 +4691,11 @@
  },
  "10.1016/j.fuel.2026.142787": {
   "ab_check_v": 2,
-  "ab_result": "retry",
+  "ab_result": "partial",
   "ab_source_checked_at": {
    "Crossref": "2026-12-18",
-   "Europe PMC": "2026-12-25",
-   "OpenAlex": "2026-12-25",
+   "Europe PMC": "2026-12-27",
+   "OpenAlex": "2026-12-27",
    "Semantic Scholar": "2026-12-18"
   },
   "ab_sources_checked": [
@@ -4700,7 +4704,7 @@
    "OpenAlex",
    "Semantic Scholar"
   ],
-  "ab_try": "2026-12-25",
+  "ab_try": "2026-12-27",
   "abstract": "",
   "authors": [
    "Ava N Nair",
@@ -5043,11 +5047,13 @@
   "ab_result": "retry",
   "ab_source_checked_at": {
    "Crossref": "2026-12-27",
-   "Europe PMC": "2026-12-27"
+   "Europe PMC": "2026-12-27",
+   "OpenAlex": "2026-12-27"
   },
   "ab_sources_checked": [
    "Crossref",
-   "Europe PMC"
+   "Europe PMC",
+   "OpenAlex"
   ],
   "ab_try": "2026-12-27",
   "abstract": "",
@@ -5088,8 +5094,8 @@
   "ab_result": "partial",
   "ab_source_checked_at": {
    "Crossref": "2026-12-14",
-   "Europe PMC": "2026-12-21",
-   "OpenAlex": "2026-12-25",
+   "Europe PMC": "2026-12-27",
+   "OpenAlex": "2026-12-27",
    "Semantic Scholar": "2026-12-14"
   },
   "ab_sources_checked": [
@@ -5098,7 +5104,7 @@
    "OpenAlex",
    "Semantic Scholar"
   ],
-  "ab_try": "2026-12-25",
+  "ab_try": "2026-12-27",
   "abstract": "",
   "authors": [
    "Haotian Qin",
@@ -5178,15 +5184,15 @@
   "ab_result": "partial",
   "ab_source_checked_at": {
    "Crossref": "2026-12-23",
-   "Europe PMC": "2026-12-23",
-   "OpenAlex": "2026-12-25"
+   "Europe PMC": "2026-12-27",
+   "OpenAlex": "2026-12-27"
   },
   "ab_sources_checked": [
    "Crossref",
    "Europe PMC",
    "OpenAlex"
   ],
-  "ab_try": "2026-12-25",
+  "ab_try": "2026-12-27",
   "abstract": "",
   "authors": [
    "Qunwei Guo",
@@ -5332,15 +5338,15 @@
   "ab_result": "partial",
   "ab_source_checked_at": {
    "Crossref": "2026-12-23",
-   "Europe PMC": "2026-12-23",
-   "OpenAlex": "2026-12-25"
+   "Europe PMC": "2026-12-27",
+   "OpenAlex": "2026-12-27"
   },
   "ab_sources_checked": [
    "Crossref",
    "Europe PMC",
    "OpenAlex"
   ],
-  "ab_try": "2026-12-25",
+  "ab_try": "2026-12-27",
   "abstract": "",
   "authors": [
    "Tingzhong Zhou",
@@ -5434,11 +5440,11 @@
  },
  "10.1016/j.jcis.2026.142182": {
   "ab_check_v": 2,
-  "ab_result": "partial",
+  "ab_result": "found",
   "ab_source_checked_at": {
    "Crossref": "2026-12-10",
-   "Europe PMC": "2026-12-10",
-   "OpenAlex": "2026-12-25",
+   "Europe PMC": "2026-12-27",
+   "OpenAlex": "2026-12-27",
    "Semantic Scholar": "2026-12-10"
   },
   "ab_sources_checked": [
@@ -5447,8 +5453,9 @@
    "OpenAlex",
    "Semantic Scholar"
   ],
-  "ab_try": "2026-12-25",
-  "abstract": "",
+  "ab_try": "2026-12-27",
+  "abstract": "Due to its high hydrogen storage density and well-developed infrastructure, ammonia is attracting increasing attention as a zero‑carbon hydrogen carrier. Although ruthenium (Ru)-based catalysts have demonstrated exceptional activity in ammonia decomposition, their practical application remains restricted by the limited atomic utilization efficiency of Ru and the insufficient understanding of the dynamic metal-support interactions governing catalytic performance. Herein, Ru nanoparticles were deposited on a series of gadolinium (Gd)-doped cerium oxide (CeO 2 ) supports via a colloidal deposition method to construct highly efficient ammonia decomposition catalysts. The structure-property relationships of Ru/xGd-CeO 2 catalysts were systematically investigated. The results demonstrate that Gd incorporation regulates the electronic structure of CeO 2 by enhancing its electron-accepting capability and interfacial electron-transfer ability, thereby strengthening the Ru-CeO 2 interaction. Meanwhile, substitution of Ce 4+ by Gd 3+ generates abundant Ce 3+ species and oxygen vacancies, facilitating the formation of a Ce-O v -Ru structure and promoting electron transfer from the support to Ru. Notably, compared with Ru/CeO 2 , Gd doping dynamically modulates interfacial electron transfer during NH 3 decomposition. The synergistic effects of Gd-induced structural defects and electronic restructuring promote the formation of electron-rich Ru δ- active sites, thereby facilitating the decomposition of NH 3 . Overall, this study elucidates the dynamic electron transfer at the Ru-support interface during ammonia decomposition and clarifies the stable formation of electron-rich Ru δ- active sites, providing a general strategy for engineering metal-support interfaces toward high-performance catalysts for ammonia decomposition and other structure-sensitive catalytic reactions.",
+  "abstract_source": "Europe PMC",
   "authors": [
    "Zhenkun Xia",
    "Wenyang Wang",
@@ -5459,8 +5466,8 @@
    "Yanbing Guo",
    "Tao Li"
   ],
-  "brief_by": "glm-4-flash-250414",
-  "brief_from": "title",
+  "brief_by": "glm-4.7-flash",
+  "brief_from": "abstract",
   "brief_v": 4,
   "cross": false,
   "date": "2026-12",
@@ -5483,25 +5490,27 @@
   "why": [
    "ammonia decomposition"
   ],
+  "zh_brief": "通过胶体沉积法将 Ru 纳米颗粒沉积在一系列镧掺杂氧化铈（Gd-CeO2）载体上构建高效氨分解催化剂。Gd 掺杂通过增强 CeO2 的电子接受能力和界面电子转移能力调节其电子结构，从而增强 Ru-CeO2 相互作用；Ce4+ 被 Gd3+ 取代产生丰富的 Ce3+ 物种和氧空位，促进 Ce-Ov-Ru 结构形成并促进电子从载体向 Ru 转移。与 Ru/CeO2 相比，Gd 掺杂动态调节了氨分解过程中的界面电子转移，促进电子富集的 Ruδ- 活性位点形成。",
   "zh_method": "未交代供热方式",
   "zh_obj": "氨分解制氢；涉及Ru/钌体系",
   "zh_title": "镓掺杂通过铑-二氧化铈界面处的动态电子转移实现氨分解"
  },
  "10.1016/j.jcis.2026.142196": {
   "ab_check_v": 2,
-  "ab_result": "partial",
+  "ab_result": "found",
   "ab_source_checked_at": {
    "Crossref": "2026-12-14",
-   "Europe PMC": "2026-12-12",
-   "OpenAlex": "2026-12-25"
+   "Europe PMC": "2026-12-27",
+   "OpenAlex": "2026-12-27"
   },
   "ab_sources_checked": [
    "Crossref",
    "Europe PMC",
    "OpenAlex"
   ],
-  "ab_try": "2026-12-25",
-  "abstract": "",
+  "ab_try": "2026-12-27",
+  "abstract": "Electrocatalytic nitrate reduction (NO 3 - RR) technology has emerged as a hotspot in ammonia production due to its practicality, necessitating the development of advanced electrocatalysts with high activity and stability in the current era. In this study, we have synthesized a cost-effective and readily accessible CuCoNi-LDH nanocage using a metal-organic framework (ZIF-67) as a precursor via a room-temperature stirring method. Among these, the Cu 0.5 CoNi 0.5 -LDH nanocage with a 1:1 CuNi ratio exhibits an NH 3 production rate of 12.1 mg·h -1 ·mg cat -1 and a Faradaic efficiency of 94.5% at a potential of -0.8 V vs. RHE. In addition, Cu 0.5 CoNi 0.5 -LDH nanocages exhibit excellent stability; the current density remains largely unchanged during a 14-h long-term electrolysis experiment, and shows minimal fluctuation over seven electrolysis cycles. This nanocage exhibits tri-metal CuCoNi active centers on its surface. The hollow structure of the nanocage facilitates mass transfer, while its microstructural features expose more active sites, thereby enhancing electrochemical activity. DFT (density functional theory) calculations reveal that Cu sites are primarily responsible for nitrate activation, whereas neighboring Co/Ni sites facilitate the subsequent hydrogenation of nitrogen-containing intermediates. Valence-band analysis demonstrates that Ni incorporation shifts the d-band center closer to the Fermi level, optimizing the interaction with nitrogen-containing intermediates, while DFT calculations identify the most favorable reaction pathway for the reduction of nitrate to ammonia. This study provides an effective and convenient synthetic strategy for enhancing NO 3 - RR catalytic activity.",
+  "abstract_source": "Europe PMC",
   "authors": [
    "Jie Li",
    "Dejun Wang",
@@ -5511,7 +5520,7 @@
    "Jian Tian"
   ],
   "brief_by": "glm-4.7-flash",
-  "brief_from": "title",
+  "brief_from": "abstract",
   "brief_v": 4,
   "cross": false,
   "date": "2026-12",
@@ -5532,8 +5541,9 @@
   "via": "Crossref",
   "watch": [],
   "why": [
-   "nitrate reduction"
+   "ammonia production"
   ],
+  "zh_brief": "利用金属有机框架（ZIF-67）前驱体通过室温搅拌法合成了成本效益高且易获得的 CuCoNi-LDH 纳米笼。Cu0.5CoNi0.5-LDH 纳米笼在 -0.8 V vs RHE 电位下表现出 12.1 mg·h-1·mg cat-1 的 NH3 产率和 94.5% 的法拉第效率。空心结构促进传质，微结构特征暴露更多活性位点。DFT 计算表明 Cu 位点主要负责硝酸盐活化，邻近的 Co/Ni 位点促进含氮中间体的后续氢化；Ni 掺杂使 d 带中心更接近费米能级，优化与含氮中间体的相互作用。",
   "zh_method": "电化学驱动，不等于床层焦耳热",
   "zh_obj": "电化学硝酸盐还原",
   "zh_title": "源自ZIF-67的协同三金属CuCoNi层状双氢氧化物纳米笼用于通过d带中心工程增强电催化硝酸盐还原为氨"
@@ -5597,11 +5607,13 @@
   "ab_source_checked_at": {
    "Crossref": "2026-12-27",
    "Europe PMC": "2026-12-27",
+   "OpenAlex": "2026-12-27",
    "Semantic Scholar": "2026-12-27"
   },
   "ab_sources_checked": [
    "Crossref",
    "Europe PMC",
+   "OpenAlex",
    "Semantic Scholar"
   ],
   "ab_try": "2026-12-27",
@@ -5649,13 +5661,15 @@
   "ab_result": "partial",
   "ab_source_checked_at": {
    "Crossref": "2026-12-17",
-   "OpenAlex": "2026-12-25"
+   "Europe PMC": "2026-12-27",
+   "OpenAlex": "2026-12-27"
   },
   "ab_sources_checked": [
    "Crossref",
+   "Europe PMC",
    "OpenAlex"
   ],
-  "ab_try": "2026-12-25",
+  "ab_try": "2026-12-27",
   "abstract": "",
   "authors": [
    "Yifei Wei",
@@ -5703,8 +5717,8 @@
   "ab_result": "partial",
   "ab_source_checked_at": {
    "Crossref": "2026-12-11",
-   "Europe PMC": "2026-12-13",
-   "OpenAlex": "2026-12-25",
+   "Europe PMC": "2026-12-27",
+   "OpenAlex": "2026-12-27",
    "Semantic Scholar": "2026-12-16"
   },
   "ab_sources_checked": [
@@ -5713,7 +5727,7 @@
    "OpenAlex",
    "Semantic Scholar"
   ],
-  "ab_try": "2026-12-25",
+  "ab_try": "2026-12-27",
   "abstract": "",
   "authors": [
    "Panpan Zhang",
@@ -5757,8 +5771,8 @@
   "ab_result": "partial",
   "ab_source_checked_at": {
    "Crossref": "2026-12-16",
-   "Europe PMC": "2026-12-15",
-   "OpenAlex": "2026-12-25",
+   "Europe PMC": "2026-12-27",
+   "OpenAlex": "2026-12-27",
    "Semantic Scholar": "2026-12-16"
   },
   "ab_sources_checked": [
@@ -5767,7 +5781,7 @@
    "OpenAlex",
    "Semantic Scholar"
   ],
-  "ab_try": "2026-12-25",
+  "ab_try": "2026-12-27",
   "abstract": "",
   "authors": [
    "Zhi Cheng Chen",
@@ -6037,8 +6051,8 @@
   "ab_result": "partial",
   "ab_source_checked_at": {
    "Crossref": "2026-12-15",
-   "Europe PMC": "2026-12-13",
-   "OpenAlex": "2026-12-25",
+   "Europe PMC": "2026-12-27",
+   "OpenAlex": "2026-12-27",
    "Semantic Scholar": "2026-12-16"
   },
   "ab_sources_checked": [
@@ -6047,7 +6061,7 @@
    "OpenAlex",
    "Semantic Scholar"
   ],
-  "ab_try": "2026-12-25",
+  "ab_try": "2026-12-27",
   "abstract": "",
   "authors": [
    "Kai-Lian Zhang",
@@ -6135,15 +6149,15 @@
   "ab_result": "partial",
   "ab_source_checked_at": {
    "Crossref": "2026-12-08",
-   "Europe PMC": "2026-12-06",
-   "OpenAlex": "2026-12-25"
+   "Europe PMC": "2026-12-27",
+   "OpenAlex": "2026-12-27"
   },
   "ab_sources_checked": [
    "Crossref",
    "Europe PMC",
    "OpenAlex"
   ],
-  "ab_try": "2026-12-25",
+  "ab_try": "2026-12-27",
   "abstract": "",
   "authors": [
    "Xiangyang Zhang",
@@ -6184,15 +6198,15 @@
   "ab_result": "partial",
   "ab_source_checked_at": {
    "Crossref": "2026-12-21",
-   "Europe PMC": "2026-12-19",
-   "OpenAlex": "2026-12-25"
+   "Europe PMC": "2026-12-27",
+   "OpenAlex": "2026-12-27"
   },
   "ab_sources_checked": [
    "Crossref",
    "Europe PMC",
    "OpenAlex"
   ],
-  "ab_try": "2026-12-25",
+  "ab_try": "2026-12-27",
   "abstract": "",
   "authors": [
    "Songhao Yu",
@@ -6275,8 +6289,8 @@
   "ab_result": "partial",
   "ab_source_checked_at": {
    "Crossref": "2026-12-07",
-   "Europe PMC": "2026-12-13",
-   "OpenAlex": "2026-12-25",
+   "Europe PMC": "2026-12-27",
+   "OpenAlex": "2026-12-27",
    "Semantic Scholar": "2026-12-16"
   },
   "ab_sources_checked": [
@@ -6285,7 +6299,7 @@
    "OpenAlex",
    "Semantic Scholar"
   ],
-  "ab_try": "2026-12-25",
+  "ab_try": "2026-12-27",
   "abstract": "",
   "authors": [
    "O.H. Salem",
@@ -6377,8 +6391,8 @@
   "ab_result": "partial",
   "ab_source_checked_at": {
    "Crossref": "2026-12-14",
-   "Europe PMC": "2026-12-21",
-   "OpenAlex": "2026-12-25",
+   "Europe PMC": "2026-12-27",
+   "OpenAlex": "2026-12-27",
    "Semantic Scholar": "2026-12-14"
   },
   "ab_sources_checked": [
@@ -6387,7 +6401,7 @@
    "OpenAlex",
    "Semantic Scholar"
   ],
-  "ab_try": "2026-12-25",
+  "ab_try": "2026-12-27",
   "abstract": "",
   "authors": [
    "Hong Chen",
@@ -6473,15 +6487,15 @@
   "ab_result": "partial",
   "ab_source_checked_at": {
    "Crossref": "2026-12-08",
-   "Europe PMC": "2026-12-08",
-   "OpenAlex": "2026-12-25"
+   "Europe PMC": "2026-12-27",
+   "OpenAlex": "2026-12-27"
   },
   "ab_sources_checked": [
    "Crossref",
    "Europe PMC",
    "OpenAlex"
   ],
-  "ab_try": "2026-12-25",
+  "ab_try": "2026-12-27",
   "abstract": "",
   "authors": [
    "Junhao Ren",
@@ -6524,15 +6538,15 @@
   "ab_result": "partial",
   "ab_source_checked_at": {
    "Crossref": "2026-12-23",
-   "Europe PMC": "2026-12-23",
-   "OpenAlex": "2026-12-25"
+   "Europe PMC": "2026-12-27",
+   "OpenAlex": "2026-12-27"
   },
   "ab_sources_checked": [
    "Crossref",
    "Europe PMC",
    "OpenAlex"
   ],
-  "ab_try": "2026-12-25",
+  "ab_try": "2026-12-27",
   "abstract": "",
   "authors": [
    "Xu Lin",
@@ -6623,15 +6637,15 @@
   "ab_result": "partial",
   "ab_source_checked_at": {
    "Crossref": "2026-12-21",
-   "Europe PMC": "2026-12-19",
-   "OpenAlex": "2026-12-25"
+   "Europe PMC": "2026-12-27",
+   "OpenAlex": "2026-12-27"
   },
   "ab_sources_checked": [
    "Crossref",
    "Europe PMC",
    "OpenAlex"
   ],
-  "ab_try": "2026-12-25",
+  "ab_try": "2026-12-27",
   "abstract": "",
   "authors": [
    "Ziyan Zhang",
@@ -6773,6 +6787,19 @@
   "zh_title": "SiO₂ 原子层沉积中表面羟基碱性与其反应性之间的关联"
  },
  "10.1016/j.surfin.2026.111732": {
+  "ab_check_v": 2,
+  "ab_result": "retry",
+  "ab_source_checked_at": {
+   "Crossref": "2026-12-27",
+   "Europe PMC": "2026-12-27",
+   "OpenAlex": "2026-12-27"
+  },
+  "ab_sources_checked": [
+   "Crossref",
+   "Europe PMC",
+   "OpenAlex"
+  ],
+  "ab_try": "2026-12-27",
   "abstract": "",
   "authors": [
    "Yijie Yang",
@@ -6862,15 +6889,17 @@
   "ab_result": "partial",
   "ab_source_checked_at": {
    "Crossref": "2026-12-16",
-   "OpenAlex": "2026-12-25",
+   "Europe PMC": "2026-12-27",
+   "OpenAlex": "2026-12-27",
    "Semantic Scholar": "2026-12-16"
   },
   "ab_sources_checked": [
    "Crossref",
+   "Europe PMC",
    "OpenAlex",
    "Semantic Scholar"
   ],
-  "ab_try": "2026-12-25",
+  "ab_try": "2026-12-27",
   "abstract": "",
   "authors": [
    "Jinxiang You",
@@ -6914,15 +6943,15 @@
   "ab_result": "partial",
   "ab_source_checked_at": {
    "Crossref": "2026-12-23",
-   "Europe PMC": "2026-12-23",
-   "OpenAlex": "2026-12-25"
+   "Europe PMC": "2026-12-27",
+   "OpenAlex": "2026-12-27"
   },
   "ab_sources_checked": [
    "Crossref",
    "Europe PMC",
    "OpenAlex"
   ],
-  "ab_try": "2026-12-25",
+  "ab_try": "2026-12-27",
   "abstract": "",
   "authors": [
    "Feng-shuo Wang",
@@ -8325,8 +8354,8 @@
   "ab_result": "partial",
   "ab_source_checked_at": {
    "Crossref": "2026-12-13",
-   "Europe PMC": "2026-12-13",
-   "OpenAlex": "2026-12-25",
+   "Europe PMC": "2026-12-27",
+   "OpenAlex": "2026-12-27",
    "Semantic Scholar": "2026-12-16"
   },
   "ab_sources_checked": [
@@ -8335,7 +8364,7 @@
    "OpenAlex",
    "Semantic Scholar"
   ],
-  "ab_try": "2026-12-25",
+  "ab_try": "2026-12-27",
   "abstract": "Inflation, taxation and adjustments by the Nobel Foundation mean that science’s most famous prize is not always as valuable as it seems.",
   "authors": [
    "Elliot Yates"
@@ -8468,8 +8497,8 @@
   "ab_result": "partial",
   "ab_source_checked_at": {
    "Crossref": "2026-12-16",
-   "Europe PMC": "2026-12-15",
-   "OpenAlex": "2026-12-25",
+   "Europe PMC": "2026-12-27",
+   "OpenAlex": "2026-12-27",
    "Semantic Scholar": "2026-12-16"
   },
   "ab_sources_checked": [
@@ -8478,7 +8507,7 @@
    "OpenAlex",
    "Semantic Scholar"
   ],
-  "ab_try": "2026-12-25",
+  "ab_try": "2026-12-27",
   "abstract": "",
   "authors": [
    "Wan Jae Dong",
