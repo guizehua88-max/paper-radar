@@ -2997,6 +2997,50 @@
   "zh_obj": "制氨路线未明确",
   "zh_title": "过渡金属掺杂MoSi2P4上酶促氮还原路径的机理阐明"
  },
+ "10.1016/j.biortech.2026.136566": {
+  "abstract": "",
+  "authors": [
+   "Zhiguo Dong",
+   "Yining Wang",
+   "Wei Guan",
+   "Hao Jiang",
+   "Junjie Zhang",
+   "Bin Li",
+   "Elmir Babayev",
+   "Jingai Shao",
+   "Jie Yu",
+   "Wenhao Liu",
+   "Lei Chen",
+   "Haiping Yang"
+  ],
+  "brief_by": "glm-4.7-flash",
+  "brief_from": "title",
+  "brief_v": 4,
+  "cross": false,
+  "date": "2026-12",
+  "doi": "10.1016/j.biortech.2026.136566",
+  "first_seen": "2026-12-27T02:32:16Z",
+  "id": "10.1016/j.biortech.2026.136566",
+  "kind": "journal",
+  "origin": "日常",
+  "score": 18,
+  "source": "Bioresource Technology",
+  "tier": "transferable",
+  "title": "Low-carbon synthesis of hollow graphitic nanocapsules from lignin via Fe-catalyzed flash Joule heating",
+  "top": false,
+  "topics": [
+   "joule"
+  ],
+  "url": "https://doi.org/10.1016/j.biortech.2026.136566",
+  "via": "Crossref",
+  "watch": [],
+  "why": [
+   "Joule heat"
+  ],
+  "zh_method": "焦耳热用于制备",
+  "zh_obj": "材料制备/结构调控；涉及Fe/铁体系",
+  "zh_title": "木质素经 Fe 催化闪蒸焦耳热合成空心石墨纳米胶囊"
+ },
  "10.1016/j.carbpol.2026.126093": {
   "ab_check_v": 2,
   "ab_result": "partial",
@@ -4983,6 +5027,40 @@
   "zh_obj": "制氨路线未明确；涉及Ru/钌体系",
   "zh_title": "Ba–Ru/MgO 催化剂在温和条件下合成氨的放大与台架评估"
  },
+ "10.1016/j.ijhydene.2026.159126": {
+  "abstract": "",
+  "authors": [
+   "Ömer Faruk Tunçbilek",
+   "İbrahim Ateş"
+  ],
+  "brief_by": "glm-4.7-flash",
+  "brief_from": "title",
+  "brief_v": 4,
+  "cross": false,
+  "date": "2026-12-26",
+  "doi": "10.1016/j.ijhydene.2026.159126",
+  "first_seen": "2026-12-27T02:32:16Z",
+  "id": "10.1016/j.ijhydene.2026.159126",
+  "kind": "journal",
+  "origin": "日常",
+  "score": 9,
+  "source": "International Journal of Hydrogen Energy",
+  "tier": "background",
+  "title": "Scenario-Based Assessment of Green Ammonia Production Potential from Renewable Energy Curtailment in Türkiye: A Techno-Economic and Environmental Analysis",
+  "top": false,
+  "topics": [
+   "nh3"
+  ],
+  "url": "https://doi.org/10.1016/j.ijhydene.2026.159126",
+  "via": "Crossref",
+  "watch": [],
+  "why": [
+   "Ammonia Production"
+  ],
+  "zh_method": "未交代供热方式",
+  "zh_obj": "制氨路线未明确",
+  "zh_title": "基于可再生能源弃电的土耳其绿氨生产潜力情景评估：技术与经济及环境分析"
+ },
  "10.1016/j.ijhydene.2026.159195": {
   "ab_check_v": 2,
   "ab_result": "partial",
@@ -5490,6 +5568,57 @@
   "zh_method": "电化学驱动，不等于床层焦耳热",
   "zh_obj": "其他催化反应",
   "zh_title": "超快焦耳热使银和氮在铜基催化剂中对选择性二氧化碳电还原为多碳 (C2) 产物进行互补调节"
+ },
+ "10.1016/j.jcis.2026.142273": {
+  "ab_check_v": 2,
+  "ab_result": "partial",
+  "ab_source_checked_at": {
+   "Europe PMC": "2026-12-27",
+   "Semantic Scholar": "2026-12-27"
+  },
+  "ab_sources_checked": [
+   "Europe PMC",
+   "Semantic Scholar"
+  ],
+  "ab_try": "2026-12-27",
+  "abstract": "",
+  "authors": [
+   "Wenxiao Luo",
+   "Lei Qin",
+   "Dengsheng Ma",
+   "Xing Fan",
+   "Cheng Chi",
+   "Yajun Mao",
+   "Cui Lai",
+   "Wenjun Wang"
+  ],
+  "brief_by": "glm-4.7-flash",
+  "brief_from": "title",
+  "brief_v": 4,
+  "cross": false,
+  "date": "2026-12",
+  "doi": "10.1016/j.jcis.2026.142273",
+  "first_seen": "2026-12-27T02:32:16Z",
+  "id": "10.1016/j.jcis.2026.142273",
+  "kind": "journal",
+  "origin": "日常",
+  "score": 9,
+  "source": "Journal of Colloid and Interface Science",
+  "tier": "background",
+  "title": "Amorphous/crystalline B-CoOx/Cu2O heterojunction interface synergistically promotes electrocatalytic nitrate reduction to ammonia",
+  "top": false,
+  "topics": [
+   "nh3"
+  ],
+  "url": "https://doi.org/10.1016/j.jcis.2026.142273",
+  "via": "Crossref",
+  "watch": [],
+  "why": [
+   "nitrate reduction"
+  ],
+  "zh_method": "电化学驱动，不等于床层焦耳热",
+  "zh_obj": "电化学硝酸盐还原",
+  "zh_title": "非晶/晶态 B-CoOx/Cu2O 异质结界面协同促进电催化硝酸盐还原制氨"
  },
  "10.1016/j.jechem.2026.12.006": {
   "ab_check_v": 2,

@@ -10914,6 +10914,55 @@
   "zh_obj": "制氨路线未明确",
   "zh_title": "考虑风-太阳能互补性和区域差异的绿色氨经济分析"
  },
+ "10.1109/ei271793.2026.11830811": {
+  "ab_check_v": 2,
+  "ab_result": "found",
+  "ab_source_checked_at": {
+   "Semantic Scholar": "2026-12-27"
+  },
+  "ab_sources_checked": [
+   "Semantic Scholar"
+  ],
+  "ab_try": "2026-12-27",
+  "abstract": "Wind-hydrogen-ammonia systems couple fast electrical assets with the blockwise load-holding requirement of ammonia synthesis. This paper condenses a two-stage VMD-DRO-MPC-CBF scheduling model while clarifying its feasibility and causality boundaries. The reported VMD results are offline representative-day analyses because the available experiment record does not establish forecast-only causal decomposition. For online deployment, VMD must act only on the day-ahead forecast and intra-day correction must use measured and rolling-forecast residuals available at the decision time. The written intra-day objective contains squared tracking and control-increment terms and is therefore a convex quadratic program. In the base case, the complete scheme reports 99.48% wind accommodation, 28.85 MWh curtailment, 309.75 MWh purchases, 193.46 MWh sales, and a 16.99% minimum hydrogen SOC. In a low-inventory stress test, the no-CBF trace reaches 8.02% and violates the 10% hard bound for 14 intervals; it is consequently treated as an infeasible stress diagnostic, not a feasible schedule. The CBF-constrained trace remains at or above 11.41%, with explicitly reported economic and energy trade-offs.",
+  "abstract_source": "Semantic Scholar",
+  "authors": [
+   "Hong Fan",
+   "Ning Zhang",
+   "Yi Yang",
+   "Taoyu Li",
+   "Xinxiao Wu",
+   "Fan Cheng"
+  ],
+  "brief_by": "glm-4.7-flash",
+  "brief_from": "abstract",
+  "brief_v": 4,
+  "cross": false,
+  "date": "2026-09",
+  "doi": "10.1109/ei271793.2026.11830811",
+  "first_seen": "2026-12-27T02:32:16Z",
+  "id": "10.1109/ei271793.2026.11830811",
+  "kind": "journal",
+  "origin": "日常",
+  "score": 6,
+  "source": "2026 IEEE 10th Conference on Energy Internet and Energy System Integration (EI2)",
+  "tier": "background",
+  "title": "Two-stage Collaborative Optimal Scheduling of Wind-Hydrogen-Ammonia System Based on Power Decomposition",
+  "top": false,
+  "topics": [
+   "nh3"
+  ],
+  "url": "https://doi.org/10.1109/ei271793.2026.11830811",
+  "via": "Crossref",
+  "watch": [],
+  "why": [
+   "ammonia synthesis"
+  ],
+  "zh_brief": "该研究构建了基于变分模态分解、动态滚动优化模型预测控制和成本效益函数的两阶段调度模型。在基准情景下，系统报告了 99.48% 的风电消纳率、28.85 MWh 弃电、309.75 MWh 购电和 193.46 MWh 售电，以及 16.99% 的最低氢气荷电状态。在低库存压力测试中，无成本效益函数约束的方案违反了 10% 的硬性边界，而被视为不可行诊断。",
+  "zh_method": "未交代供热方式",
+  "zh_obj": "制氨路线未明确",
+  "zh_title": "基于功率分解的风-氢-氨系统两阶段协同最优调度"
+ },
  "10.1109/ei271793.2026.11830817": {
   "ab_check_v": 2,
   "ab_result": "not_found",
