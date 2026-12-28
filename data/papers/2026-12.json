@@ -1097,6 +1097,45 @@
   "zh_method": "未交代供热方式",
   "zh_obj": "生物固氮（非气相热催化）；涉及Fe/铁体系"
  },
+ "10.1002/anie.5688962": {
+  "abstract": "A fully o -phenylene bridged unsymmetrical N 5 -macrocycle is unveiled; two-electron oxidation triggered a cascade of unusual intramolecular redox disproportionation events, culminating in regioselective C─N coupling reactions to result in unique photocatalytically active radical dications. ABSTRACT Heteroatom-doped conjugated macrocycles constitute an emergent class of functional materials. However, while various conjugated macrocycles with intriguing optical and electronic properties have been reported, the synthetic routes typically render them symmetric, lacking distinct sites for introducing specific functionality or promoting reactivity. Here, we unveil the first examples of unsymmetric, redox-active o -phenylene-bridged arylamine macrocycles, [P1] and [P2] , containing four tertiary amines and one additional secondary amine as a distinct reactive site. Two-electron oxidation of these macrocycles induces a proton loss, triggering a cascade of intramolecular redox disproportionation events that culminate in an unprecedented sequential, highly exergonic, regioselective C─N coupling reaction to form o -diphenyl amine-linked phenazine-benzimidazolium-based radical dications, [Q1] ∙2+ and [Q2] ∙2+ , respectively. These radical dications feature three distinct redox-active motifs, namely, dihydrophenazine, benzimidazolium, and diphenylamine, within a single framework, giving rise to five distinct, sequential redox events over an exceptionally wide potential window. We further demonstrate that [Q1] ∙2+ and [Q2] ∙2+ are photoactive, acting as potent visible-light photocatalysts for the coupling of benzyl amines to imines with liberation of NH 3 and H 2 O 2 . Overall, this study not only presents a novel class of unsymmetric macrocyclic architectures with reactive handles but also introduces an unprecedented avenue for the design of efficient organic photocatalysts.",
+  "authors": [
+   "Robindo Chatterjee",
+   "Bappaditya Goswami",
+   "Manas Khatua",
+   "Ambika Devi",
+   "Kamna",
+   "Saikat Das",
+   "Achintesh Narayan Biswas",
+   "Frieder Jäkle",
+   "Subhas Samanta"
+  ],
+  "brief_by": "glm-4.7-flash",
+  "brief_from": "abstract",
+  "brief_v": 4,
+  "cross": false,
+  "date": "2026-12-28",
+  "doi": "10.1002/anie.5688962",
+  "first_seen": "2026-12-28T21:30:42Z",
+  "id": "10.1002/anie.5688962",
+  "kind": "journal",
+  "origin": "日常",
+  "score": 13,
+  "source": "Angewandte Chemie",
+  "tier": "uncertain",
+  "title": "Redox‐Triggered Regioselective Remodeling of a Macrocycle Into a Photocatalytically Active Heterocycles‐Based Radical Dication",
+  "top": true,
+  "topics": [
+   "nh3"
+  ],
+  "url": "https://doi.org/10.1002/anie.5688962",
+  "via": "RSS·Angewandte Chemie",
+  "watch": [],
+  "why": [],
+  "zh_brief": "研究揭示了具有不对称结构的 o-苯撑桥联 N5 大环在两电子氧化下发生级联内氧化还原歧化反应，生成具有光催化活性的苯嗪-苯并咪唑鎓基自由基二价阳离子。这些二价阳离子作为可见光光催化剂，能催化苄胺偶联生成亚胺并释放 NH3 和 H2O2。",
+  "zh_method": "光驱动",
+  "zh_obj": "制氨路线未明确"
+ },
  "10.1002/anie.5722619": {
   "abstract": "Molybdenum (Mo) nitrogenase NifDK of Rhodobacter capsulatus can harbor three different active-site clusters. Depending on the prevalence of Mo and the maturase NifEN, NifDK harbors the [Fe 8 S 9 C] L-cluster, the FeMo cluster, or the conventional FeMoco. Each variant has different catalytic properties. These findings explain discoveries of maturase-deficient organisms, suggest a stepwise nitrogenase evolution and simplify a minimal nitrogenase. ABSTRACT The rise of the molybdenum (Mo)-nitrogenase represents a key step in the evolution of life, enabling nitrogen (N 2 )-fixation and providing organisms access to this central element. Conventionally, the Mo-nitrogenase cofactor maturation proceeds via the NifB-produced [Fe 8 S 9 C] L-cluster to the [MoFe 7 S 9 C-( R -homocitrate)] FeMo-cofactor (FeMoco), formed on the NifEN-maturase, which is finally transferred to the Mo-nitrogenase. However, several bacteria do not harbor NifEN-maturase genes, suggesting that FeMoco can be formed without NifEN-maturase. Here, we show that, upon NifEN-maturase deletion, a diminished level of biological N 2 -fixation is retained in Rhodobacter capsulatus . Activities, biochemical, and structural analyses show a previously unanticipated maturase activity of the Mo-nitrogenase, in addition to its N 2 -fixing function. Thus, we firstly illustrate that the Mo-nitrogenase can harbor three active-site clusters in vivo, the [Fe 8 S 9 C] L-cluster, the homocitrate-lacking [MoFe 7 S 9 C] FeMo-cluster, and the canonical FeMoco, depending on the presence of NifEN and the availability of Mo. Apart from simplifying the nitrogenase system for biotechnological applications, our findings suggest an iterative model for the enigmatic nitrogenase evolution: First, nitrogenases relied on the [Fe 8 S 9 C] L-cluster for N 2 -fixation. Second, Mo was incorporated, resulting in the FeMo-cluster lacking homocitrate. Third, a separate maturase evolved and attached homocitrate to the FeMo-cluster, giving rise to FeMoco and improving N 2 -fixation.",
   "authors": [
@@ -1238,6 +1277,48 @@
   "zh_method": "机械力驱动",
   "zh_obj": "机械化学制氨；涉及Fe/铁体系",
   "zh_title": "通过机械化学合成从氮和乙醇制备乙胺"
+ },
+ "10.1002/anie.7231787": {
+  "abstract": "ABSTRACT Ammonia synthesis by conventional thermal catalysis is fundamentally constrained by scaling relations that limit NH 3 yield. Here, UV photons are shown to be a convenient yet highly effective tool to overcome this limitation. Furthermore, the distinct yet complementary roles of phonons and photons have been demonstrated, where thermally excited phonons facilitate hydrogen dissociation and spillover, and photons (provided by irradiation) generate energetic polaron (electron and hole) pairs. Transient absorption spectroscopy reveals that photogenerated electrons interact with N 2 within picosecond timescales. More importantly UV photons function as scissors to cut off Ru‐N bonds, promoting NH 3 desorption from metallic Ru sites and mitigating the reverse process. As such, the photon‐phonon co‐driven catalysis over Ru clusters supported on defect‐rich CeO 2 achieves an order‐of‐magnitude enhancement in ammonia yield compared with thermal catalysis, with a remarkable mass‐specific activity of 401.3 mmol/g Ru /h even in a H 2 lean environment (H 2 : N 2 = 1:3) at 350°C and 10 atm. Furthermore, the co‐driven catalytic process operates effectively even at ambient pressure and maintains excellent stability over 100 h. Overall this photon‐ phonon co‐driven catalysis breaks the scaling relations that inherently constrain conventional thermally (phonon)‐driven catalysis and establishes a new pathway toward efficient and sustainable ammonia synthesis.",
+  "authors": [
+   "Lunqiao Xiong",
+   "Zhiqiang Wang",
+   "Shengtao Chen",
+   "Jingyin Tian",
+   "Annika S. Tang",
+   "Jiangting Zhao",
+   "Ziying Qin",
+   "Tieou Wang",
+   "Binhang Yan",
+   "Junwang Tang"
+  ],
+  "brief_by": "glm-4.7-flash",
+  "brief_from": "abstract",
+  "brief_v": 4,
+  "cross": false,
+  "date": "2026-12-28",
+  "doi": "10.1002/anie.7231787",
+  "first_seen": "2026-12-28T21:30:42Z",
+  "id": "10.1002/anie.7231787",
+  "kind": "journal",
+  "origin": "日常",
+  "score": 32,
+  "source": "Angewandte Chemie International Edition",
+  "tier": "direct",
+  "title": "Breaking Scaling Relations by UV Photons for Efficient Ammonia Synthesis Under Mild Conditions",
+  "top": true,
+  "topics": [
+   "nh3"
+  ],
+  "url": "https://doi.org/10.1002/anie.7231787",
+  "via": "Crossref",
+  "watch": [],
+  "why": [
+   "Ammonia Synthesis"
+  ],
+  "zh_brief": "研究利用紫外光子克服传统热催化合成氨的尺度关系限制，在缺陷丰富的 CeO2 上负载 Ru 团簇。光子与声子协同驱动催化，在 350°C 和 10 atm 下，H2:N2 为 1:3 的贫氢环境中实现了 401.3 mmol/g Ru/h 的氨产率，且在常压下稳定运行 100 小时。",
+  "zh_method": "未交代供热方式",
+  "zh_obj": "制氨路线未明确；涉及Ru/钌体系"
  },
  "10.1002/anie.7520506": {
   "abstract": "Electrochemical spongification is uncovered as an intrinsic physical failure mode in phase-transforming bismuth electrocatalysts during nitrate-to-hydroxylamine reduction. An asymmetric electrochemical breathing strategy is developed to dynamically reconstruct the dense BiOCl template, achieving an ultra-durable 380-hour operational lifespan with a record hydroxylamine yield rate of 4.29 mmol h −1 cm −2 and 71.7% Faradaic efficiency. ABSTRACT Electrocatalytic nitrate-to-hydroxylamine (NH 2 OH) conversion offers a sustainable route for reactive nitrogen upcycling. Metallic bismuth (Bi) is intrinsically active for this reaction, yet undergoes severe structural degradation under continuous electrolysis—a failure mode we identify as electrochemical spongification, wherein the compact Bi framework cathodically relaxes into an electrically disconnected porous network. Herein, we report an “asymmetric electrochemical breathing” strategy that effectively decouples long-term catalytic durability from structural failure. Using pulsed potentials between −1.36 and +1.24 V versus the reversible hydrogen electrode (RHE), BiOCl nanosheets serve as a dynamic template, delivering a high Faradaic efficiency of 71.7% and a yield rate of 4.29 mmol h −1 cm −2 , among the highest reported for NH 2 OH electrosynthesis. Experimental and theoretical insights reveal that BiOCl rapidly reduces in situ to dense metallic Bi to drive efficient nitrate reduction. Crucially, a brief anodic pulse reconstructs the framework before irreversible degradation occurs, enabling continuous structural rejuvenation for over 380 h. This dynamic reconstruction strategy successfully suppresses the Faradaic efficiency decay rate by two orders of magnitude, establishing a robust paradigm for stabilizing highly active yet metastable electrocatalysts.",
@@ -1483,6 +1564,45 @@
   "zh_method": "电化学驱动，不等于床层焦耳热",
   "zh_obj": "电化学硝酸盐还原；涉及Ru/钌体系",
   "zh_title": "通过增强氢化作用的预还原型 Ru–Cu 界面用于高效硝酸盐-氨转化"
+ },
+ "10.1002/cctc.71239": {
+  "abstract": "ABSTRACT Induction heating offers new opportunities for catalytic processes through localized, dynamic magnetic field‐induced heating. Herein, NiFe 2 O 4 spinels were synthesized via solvent‐deficient precipitation, co‐precipitation, and subcritical hydrothermal synthesis to investigate synthesis‐structure‐performance relationships when using nickel ferrites as a multifunctional material: susceptor for induction heating and catalyst for CO oxidation. Structural characterization confirmed single‐phase cubic spinels with synthesis‐dependent variations in lattice strain, particle size, and cation inversion. The sample obtained by the hydrothermal route had the highest inversion degree and cation disorder, whereas the solvent‐deficient precipitated sample showed the highest crystallinity and lowest lattice strain. Specific absorption rate and magnetometry measurements indicated relaxation‐dominated heat generation, with heating performance strongly influenced by the susceptor particle and temperature. Under induction heating, substantially lower apparent light‐off temperatures were achieved during CO oxidation when compared with conventional heating, which may reflect the combined effects of localized magnetic heating and a non‐uniform catalyst bed by unifying the susceptor and catalyst. The hydrothermally prepared NiFe 2 O 4 outperformed the other catalysts due to its higher inversion degree, higher specific surface area, improved reducibility, and altered metal‐oxygen environment. These findings directly link the structural, redox, and magnetic properties of NiFe 2 O 4 with its suitability for induction heating and CO oxidation.",
+  "authors": [
+   "Asad Asadli",
+   "Henning Hinrichs",
+   "Joachim Czechowsky",
+   "Paolo Dolcet",
+   "Maria Casapu",
+   "Silvia Gross",
+   "Moritz Wolf"
+  ],
+  "brief_by": "glm-4.7-flash",
+  "brief_from": "abstract",
+  "brief_v": 4,
+  "cross": false,
+  "date": "2026-12",
+  "doi": "10.1002/cctc.71239",
+  "first_seen": "2026-12-28T21:30:42Z",
+  "id": "10.1002/cctc.71239",
+  "kind": "journal",
+  "origin": "日常",
+  "score": 18,
+  "source": "ChemCatChem",
+  "tier": "transferable",
+  "title": "Nickel Ferrite as Catalyst and Susceptor for Induction Heating During CO Oxidation—Role of Synthesis Route on Material Properties and Catalytic Activity",
+  "top": false,
+  "topics": [
+   "joule"
+  ],
+  "url": "https://doi.org/10.1002/cctc.71239",
+  "via": "Crossref",
+  "watch": [],
+  "why": [
+   "Induction Heating"
+  ],
+  "zh_brief": "通过溶剂缺乏沉淀、共沉淀和亚临界水热法合成 NiFe2O4，研究其作为感应加热吸热体和 CO 氧化催化剂的性能。水热法制备的样品具有最高反演度和比表面积，在感应加热下 CO 氧化的表观起燃温度显著降低，表现出优异的催化和加热性能。",
+  "zh_method": "未交代供热方式",
+  "zh_obj": "其他催化反应"
  },
  "10.1002/ceat.70361": {
   "abstract": "ABSTRACT Ammonia is a potential source of CO 2 ‐free H 2 . Developing highly efficient and cost‐effective catalysts for ammonia decomposition to generate CO 2 ‐free H 2 is essential. In this study, CeO 2 was impregnated on γ‐Al 2 O 3 to prepare CeO 2 /γ‐Al 2 O 3 supports, which were impregnated with 1 wt% Ru. Ru/CeO 2 /Al 2 O 3 catalysts with Ce/Al molar ratios 0.5 and 1.0 presented the highest ammonia decomposition efficiency at 450°C, comparable to the pure CeO 2 ‐supported catalyst. Similar structural/physical characteristics of the catalysts with Ce/Al molar ratios 0.5 and 1.0 were considered a plausible reason for comparable ammonia decomposition activity to that attained for Ru/CeO 2 . The presence of low‐cost γ‐Al 2 O 3 in excess decreases the overall cost of the catalyst.",
@@ -3900,6 +4020,46 @@
   "zh_obj": "氨相关分离/检测/资源系统（非制氨反应证据）",
   "zh_title": "配体调谐的钴分子电催化剂用于选择性硝酸盐到氨回收"
  },
+ "10.1016/j.cej.2026.185845": {
+  "abstract": "",
+  "authors": [
+   "Chang He",
+   "Ruifeng Song",
+   "Chang Yang",
+   "Alexandros Katsaounis",
+   "Hongdan Wang",
+   "Jun Zhang",
+   "Rengui Weng",
+   "Xusheng Wang",
+   "Chan Zheng",
+   "Dionissios Mantzavinos",
+   "Weiguang Li",
+   "Zhuwu Jiang"
+  ],
+  "cross": false,
+  "date": "2026-12",
+  "doi": "10.1016/j.cej.2026.185845",
+  "first_seen": "2026-12-28T21:30:42Z",
+  "id": "10.1016/j.cej.2026.185845",
+  "kind": "journal",
+  "origin": "日常",
+  "score": 9,
+  "source": "Chemical Engineering Journal",
+  "tier": "background",
+  "title": "Conductive MOF/LDH heterointerfaces enable coupled capacitive nitrate enrichment and electrocatalytic ammonia synthesis",
+  "top": false,
+  "topics": [
+   "nh3"
+  ],
+  "url": "https://doi.org/10.1016/j.cej.2026.185845",
+  "via": "Crossref",
+  "watch": [],
+  "why": [
+   "ammonia synthesis"
+  ],
+  "zh_method": "电化学驱动，不等于床层焦耳热",
+  "zh_obj": "电化学硝酸盐还原"
+ },
  "10.1016/j.ces.2026.125783": {
   "ab_check_v": 2,
   "ab_result": "partial",
@@ -5886,6 +6046,42 @@
   "zh_method": "未交代供热方式",
   "zh_obj": "制氨路线未明确",
   "zh_title": "一种应变驱动的方法用于微藻基生物燃料中的氮还原"
+ },
+ "10.1016/j.jenvman.2026.131740": {
+  "abstract": "",
+  "authors": [
+   "Jin Chen",
+   "Yi Tang",
+   "Yujie Yuan",
+   "Zikai Ji",
+   "Yunzi Li",
+   "Chunjie Yan",
+   "Hongquan Wang",
+   "Sen Zhou"
+  ],
+  "cross": false,
+  "date": "2026-12-28",
+  "doi": "10.1016/j.jenvman.2026.131740",
+  "first_seen": "2026-12-28T21:30:42Z",
+  "id": "10.1016/j.jenvman.2026.131740",
+  "kind": "journal",
+  "origin": "日常",
+  "score": 18,
+  "source": "Journal of Environmental Management",
+  "tier": "transferable",
+  "title": "Rapid preparation of nano-MgO modified biochar by Joule heating and its performance for Pb(II) removal",
+  "top": false,
+  "topics": [
+   "joule"
+  ],
+  "url": "https://doi.org/10.1016/j.jenvman.2026.131740",
+  "via": "Crossref",
+  "watch": [],
+  "why": [
+   "Joule heat"
+  ],
+  "zh_method": "未交代供热方式",
+  "zh_obj": "过程待核实"
  },
  "10.1016/j.jhazmat.2026.144429": {
   "ab_check_v": 2,
@@ -7927,6 +8123,46 @@
   "zh_method": "电化学驱动，不等于床层焦耳热",
   "zh_obj": "电化学氮还原；涉及Fe/铁体系",
   "zh_title": "高熵合金和生物质衍生溶剂的协同设计：锂介导电化学氮还原中电解质的空间稳定"
+ },
+ "10.1021/acsestwater.6c01327": {
+  "abstract": "Abstract A dual-chamber up-flow bioelectrochemical reactor (UMER) was operated for 317 days to investigate anaerobic ammonium oxidation (anammox) and potential sulfur cycling under long-term stoichiometric nitrite limitation. Anode potentials were varied from 0.2 to 0.8 V versus a silver/silver chloride reference electrode (Ag/AgCl), followed by an increase in influent ammonium nitrogen from 200 to 600 mg N/L at 0.8 V while maintaining nitrite nitrogen at approximately 250 mg N/L. The best nitrogen removal performance within the tested potential range was observed at 0.8 V. The nitrogen removal efficiency reached nearly 90% at an ammonium-to-nitrite nitrogen ratio of 1:0.6, and the nitrogen removal rate reached 0.6 kg N/(m3·d) at 1:0.4. Microbial community analysis revealed that the relative abundance of Candidatus Kuenenia in anodic sludge increased from 25.5 to 57.1%. Sulfur-oxidizing bacteria, including Thiobacillus and Limnobacter, were mainly enriched at the anode. Power-off and sulfate-withdrawal experiments suggested a possible contribution of sulfur cycling to nitrogen removal, although its contribution was not directly quantified. These findings highlight the potential of electrochemically assisted anammox for treating ammonium- and sulfate-rich wastewater.",
+  "authors": [
+   "Xueqin Lu",
+   "Jiahua Tian",
+   "Chuan Jia",
+   "Meilan Zhang",
+   "Weijie Hu",
+   "Liyu Huang",
+   "Wei Wu",
+   "Kaidi Lai",
+   "Guangyin Zhen"
+  ],
+  "brief_by": "glm-4.7-flash",
+  "brief_from": "abstract",
+  "brief_v": 4,
+  "cross": false,
+  "date": "2026-12-28",
+  "doi": "10.1021/acsestwater.6c01327",
+  "first_seen": "2026-12-28T21:30:42Z",
+  "id": "10.1021/acsestwater.6c01327",
+  "kind": "journal",
+  "origin": "日常",
+  "score": 6,
+  "source": "ACS ES&T Water",
+  "tier": "background",
+  "title": "Driving High-Efficiency Nitrogen Removal under Long-Term Nitrite-Limited Operation: The Role of Sulfur-Mediated Denitrification in a Dual-Chamber Up-Flow Bioelectrochemical Anammox Reactor",
+  "top": false,
+  "topics": [
+   "nh3"
+  ],
+  "url": "https://doi.org/10.1021/acsestwater.6c01327",
+  "via": "Crossref",
+  "watch": [],
+  "why": [],
+  "zh_brief": "双室上流式生物电化学反应器运行317天，研究长期亚硝酸盐限制下的厌氧氨氧化和硫循环。在0.8 V电位下，氨氮去除效率接近90%，去除率达0.6 kg N/(m3·d)。阳极污泥中Candidatus Kuenenia相对丰度从25.5%增至57.1%，硫氧化细菌富集。断电和脱硫实验表明硫循环可能有助于脱氮。",
+  "zh_method": "电化学驱动，不等于床层焦耳热",
+  "zh_obj": "电化学亚硝酸盐还原",
+  "zh_title": "长期亚硝酸盐限制运行下高效脱氮：双室上流式生物电化学厌氧氨氧化反应器中硫介导反硝化的作用"
  },
  "10.1021/acsestwater.6c01355": {
   "abstract": "Abstract Ammonia recovery from industrial wastewater is increasingly important for meeting stringent discharge requirements and promoting resource recovery. This study proposes successive small-cycle steam stripping (SSCS) with intermittent pH adjustment for intensified ammonia recovery from pharmaceutical wastewater containing high concentrations of NH4–N and phenol. The process integrates selective phenol pretreatment with SSCS to enhance ammonia recovery while minimizing stripping time and chemical demand. Process performance was strongly influenced by pH and stripping configuration. Phenol pretreatment reduced the optimum pH for ammonia stripping from 10 to 9. Under optimized conditions, three successive 3-min steam-stripping cycles at pH 9 achieved ~84% ammonia recovery, compared with ~65% recovery by continuous steam stripping for 18 min and ~69% removal by air stripping in ~2 h. Response surface methodology confirmed pH 9, three 3-min stripping cycles as optimum conditions for ammonia stripping, while maximum phenol removal occurred at pH 4. A pilot-scale techno-economic assessment based on mass and energy balances indicated favorable economics, with an estimated payback period of 0.65 years, gross margin of ~14.88%, and return on investment of ~155%. SSCS provides a rapid and economically attractive approach for ammonia removal and recovery from complex pharmaceutical wastewater, supporting circular nitrogen management.",
@@ -9988,6 +10224,39 @@
   "zh_obj": "氨分解制氢；涉及Fe/铁体系",
   "zh_title": "铁矿石球团的直接气体还原动力学：氨气与裂解氨气"
  },
+ "10.18178/ijcea.2026.17.2.859": {
+  "abstract": "Cobalt-rhenium catalysts have a low surface area and high activity in ammonia synthesis, due to a synergistic effect between cobalt and rhenium. This study investigates cobalt-rhenium catalysts supported on metal oxides and tested for ammonia synthesis activity. The oxide supports used were cerium dioxide (CeO₂), calcium oxide (CaO), and magnesium oxide (MgO), each with distinct properties. The active phases of cobalt and rhenium were loaded onto the supports via incipient wetness impregnation. When tested for ammonia synthesis, it was discovered that catalyst activity varied and was affected by the support and active species. Among all the tested catalysts, CoRe/MgO showed the highest activity under the applied conditions. The catalysts showed ammonia synthesis activity from highest to lowest: CoRe/MgO, CoRe/CaO, and CoRe/CeO2, with loadings of 5 wt.% Co and 5 wt.% Re (1:1). CaO and CeO2 are good supports with favourable properties, but MgO showed promotional effects, thus resulting in high ammonia synthesis activity.",
+  "authors": [
+   "Yalinu Poya"
+  ],
+  "brief_by": "glm-4.7-flash",
+  "brief_from": "abstract",
+  "brief_v": 4,
+  "cross": false,
+  "date": "2026-12-28",
+  "doi": "10.18178/ijcea.2026.17.2.859",
+  "first_seen": "2026-12-28T21:30:42Z",
+  "id": "10.18178/ijcea.2026.17.2.859",
+  "kind": "journal",
+  "origin": "日常",
+  "score": 28,
+  "source": "International Journal of Chemical Engineering and Applications",
+  "tier": "direct",
+  "title": "Evaluating the Influence of Oxide Supports for Cobalt–Rhenium Catalysts for Ammonia Synthesis",
+  "top": false,
+  "topics": [
+   "nh3"
+  ],
+  "url": "https://doi.org/10.18178/ijcea.2026.17.2.859",
+  "via": "Crossref",
+  "watch": [],
+  "why": [
+   "Ammonia Synthesis"
+  ],
+  "zh_brief": "研究考察了负载于 CeO2、CaO 和 MgO 的 CoRe 催化剂在合成氨中的活性。通过浸渍法制备了 5 wt.% Co 和 5 wt.% Re 的催化剂，发现 CoRe/MgO 活性最高，CoRe/CaO 次之，CoRe/CeO2 最低，表明 MgO 具有显著的助剂促进作用。",
+  "zh_method": "未交代供热方式",
+  "zh_obj": "制氨路线未明确"
+ },
  "10.20944/preprints202612.1042.v1": {
   "abstract": "Turbostratic graphene (tG) with micron-sized domains was synthesized from commercial activated charcoal by fast Joule heating (fJH) and evaluated as a supercapacitor electrode material in 1 M KOH. Atomic force microscopy shows that more than 67% of the flakes exceed 1 µm (median 1.23 µm). X-ray diffraction gives an interlayer spacing of 0.344 nm, and Raman mapping shows a symmetric single-Lorentzian 2D band at all 63 points, confirming turbostratic stacking. Within the domains, boundary and edge defects (ID/ID′ ≈ 3.76) limit the Raman coherence length to ≈40 nm. fJH reduces the oxygen content to 0.81 at.% and the BET surface area from 702.8 to 376.0 m2·g−1. Nevertheless, the tG electrode delivers 676 F·g−1 at 5 mV·s−1 (cyclic voltammetry) and 501 F·g−1 at 1 A·g−1 (galvanostatic charge–discharge), retains 90% of this value at 20 A·g−1, and keeps 99.5% of its maximum level after 5100 cycles; the capacitance of ten independently prepared electrodes varied within 5–10%. The specific capacitance exceeds the double-layer limit estimated from the BET surface area (≈79 F·g−1) by a factor of 6–9. Kinetic analysis (b = 0.86–0.93, Dunn method) shows that surface-controlled processes account for 58–88% of the stored charge at 5–100 mV·s−1, pointing to fast Faradaic reactions at edge and boundary sites, whereas the remaining diffusion-limited charge is tentatively attributed to hydrogen electrosorption near the negative potential limit. These results indicate that the charge-storage are properties of this turbostratic graphene is governed by its defect architecture rather than by its specific surface area and that fJH of inexpensive activated charcoal is a scalable route to high-capacitance carbon electrodes.",
   "authors": [
@@ -10285,6 +10554,39 @@
   "zh_method": "未交代供热方式",
   "zh_obj": "制氨路线未明确",
   "zh_title": "基于大型语言模型的智能体建模框架，用于模拟萨斯奎哈纳河流域农民最佳管理措施采纳及总氮减排"
+ },
+ "10.24425/amm.2026.7705": {
+  "abstract": "Here, nickel nitridation in Ni–YSZ anode materials was investigated under pure NH3 exposure and correlated with DA-SOFC performance. X-ray diffraction showed weak reflections attributable to Ni3N only under specific post-treatment conditions, indicating that the ex situ detectability of nickel nitride is strongly dependent on the cooling atmosphere and thermal history. Scanning electron microscopy showed clear ammonia-induced morphological changes, including sponge-like porous deformation of Ni particles in Ni–YSZ and surface roughening of metallic Ni substrates. A Ni–YSZ anode-supported cell showed similar electrochemical performance under NH3 and H2-N2 fuel mixture at 700-650°C, whereas a significant performance drop occurred at 600°C, likely due to limited cracking activity and possible nitrogen/nitride-related surface blocking on Ni. A 100 h constant-current test at 650°C showed negligible voltage/impedance degradation and no obvious anode microstructural damage, indicating the absence of short-term catastrophic degradation. Nevertheless, extended tests are required for full long-term durability validation.",
+  "authors": [
+   "Sanghaw Lee",
+   "HaeJin Hwang"
+  ],
+  "brief_by": "glm-4.7-flash",
+  "brief_from": "abstract",
+  "brief_v": 4,
+  "cross": false,
+  "date": "2026-12-28",
+  "doi": "10.24425/amm.2026.7705",
+  "first_seen": "2026-12-28T21:30:42Z",
+  "id": "10.24425/amm.2026.7705",
+  "kind": "journal",
+  "origin": "日常",
+  "score": 6,
+  "source": "Archives of Metallurgy and Materials",
+  "tier": "background",
+  "title": "Nickel nitridation and microstructural degradation of Ni–YSZ anodes in direct ammonia-fueled SOFCs",
+  "top": false,
+  "topics": [
+   "nh3"
+  ],
+  "url": "https://doi.org/10.24425/amm.2026.7705",
+  "via": "Crossref",
+  "watch": [],
+  "why": [],
+  "zh_brief": "研究直接氨燃料固体氧化物燃料电池中Ni–YSZ阳极的镍氮化现象，发现镍氮化物的检测受冷却气氛和热历史影响。扫描电镜显示氨气导致Ni颗粒海绵状孔隙变形及金属Ni基底表面粗糙化。在650°C下，Ni–YSZ阳极支撑电池在氨气和氢气-氮气混合燃料下的电化学性能相似，但600°C时性能显著下降。100小时恒流测试表明在650°C下电压/阻抗无明显退化且无明显阳极微观结构损伤。",
+  "zh_method": "电化学驱动，不等于床层焦耳热",
+  "zh_obj": "电化学氮还原",
+  "zh_title": "直接氨燃料固体氧化物燃料电池中Ni–YSZ阳极的镍氮化与微观结构退化"
  },
  "10.25394/pgs.35233693": {
   "abstract": "The use of Density Functional Theory to determine the thermodynamic stability of surfaces under catalytic reactions, the free energy pathways of select reactions, and the development of physics-informed linear regression relationships to expedite future studies of catalytic phenomena. The reduction and hydration of iron oxide surfaces during the atomic layer deposition of dimethylaluminum isopropoxide (DMAI), as well as the reaction energy of DMAI on thermodynamically stable surfaces, was studied. Non-Oxidative Coupling of Methane (NOCM) on carbon catalyst models was also studied, and also included an analysis of thermodynamically stable surfaces. NOCM research also included reaction free energy pathways and microkinetic modeling. Finally, data generated during NOCM research allowed for the development of linear scaling and Bronsted-Evans-Polanyi relationships to demonstrate the utility of these relationships in expediting future catalyst studies.",
@@ -11742,6 +12044,41 @@
   "zh_method": "未交代供热方式",
   "zh_obj": "制氨路线未明确",
   "zh_title": "基于沸石吸附剂的吸附增强合成氨数据：实验概念验证及催化剂-吸附剂排列的影响"
+ },
+ "10.61558/2993-074x.3630": {
+  "abstract": "Nitrite-to-ammonia (NH3) conversion is a multistep reduction that requires hydrogen delivery together with a suitable interfacial electrochemical environment. Palladium membrane reactors (PMRs) spatially separate hydrogen supply from the substrate, but whether a hydrogen-rich membrane interface alone can sustain this deep reduction remains unclear. Here, we systematically compared the hydrogenation and electrolysis sides of a copper/palladium (Cu/Pd) PMR. On the hydrogenation side, NH3 was barely formed; representative Cu/Pd samples gave only 1.90–2.16 μg·h−1·cm−2 after 9 h, with apparent Faradaic efficiencies below 2%. The weak response persisted under sustained electrochemical hydrogen charging and in direct-H2 open-circuit controls, although differences in interfacial hydrogen availability may still contribute. On the electrolysis side, Cu modification gave markedly higher activity with clear dependences on potential, Cu loading, and pH. Under optimized electrolysis-side conditions, 0.5 mg·cm−2 Cu in an alkaline electrolyte at −1.2 V vs. RHE produced an NH3 yield rate of 1140.38 μg·h−1·cm−2. In the three-compartment PMR open-circuit controls, the NH3 yield rate was only 0.24– 1.61 μg·h−1·cm−2, more than two orders of magnitude lower. We therefore propose a “spatial-mechanistic compatibility” model: the reaction site in a PMR is not governed solely by hydrogen flux, but by how well the interfacial functionality matches the mechanistic demands of the target reaction.",
+  "authors": [
+   "Bing-Xin Guo",
+   "Ya-Xin Shi",
+   "Shi-He Lin",
+   "Zhi-Qin Liang"
+  ],
+  "brief_by": "glm-4.7-flash",
+  "brief_from": "abstract",
+  "brief_v": 4,
+  "cross": false,
+  "date": "2026-12-28",
+  "doi": "10.61558/2993-074x.3630",
+  "first_seen": "2026-12-28T21:30:42Z",
+  "id": "10.61558/2993-074x.3630",
+  "kind": "journal",
+  "origin": "日常",
+  "score": 6,
+  "source": "Journal of Electrochemistry",
+  "tier": "background",
+  "title": "Interface-Dependent Nitrite-to-Ammonia Reduction in a Copper/Palladium Membrane Reactor",
+  "top": false,
+  "topics": [
+   "nh3"
+  ],
+  "url": "https://doi.org/10.61558/2993-074x.3630",
+  "via": "Crossref",
+  "watch": [],
+  "why": [],
+  "zh_brief": "对比铜/钯膜反应器的加氢侧和电解侧，发现加氢侧NH3产率极低（1.90–2.16 μg·h−1·cm−2），而电解侧在-1.2 V vs RHE下产率高达1140.38 μg·h−1·cm−2。提出“空间-机制兼容”模型，认为反应位点不仅受氢通量控制，还取决于界面功能与目标反应机制需求的匹配程度。",
+  "zh_method": "电化学驱动，不等于床层焦耳热",
+  "zh_obj": "电化学亚硝酸盐还原",
+  "zh_title": "铜/钯膜反应器中界面依赖的亚硝酸盐到氨还原"
  },
  "10.63823/pm2026080001": {
   "ab_check_v": 2,
