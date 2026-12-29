@@ -122,6 +122,57 @@
   "zh_obj": "过程待核实",
   "zh_title": "熵驱动的亚稳态非晶态钌团簇相捕获用于高功率和耐用的阴离子交换膜燃料电池"
  },
+ "10.1002/adfm.80082": {
+  "abstract": "A nanoconfined HEA cathode enriches O 2 /OH − to boost low-T kinetics, while a LiF-protected Zn anode suppresses corrosion. This synergy enables high-efficiency, long-life solid-state Zn–air batteries down to −60 °C. ABSTRACT Solid-state zinc–air batteries with hydrogel electrolytes combine high energy density, intrinsic safety, and exceptional low-temperature operability enabled by concentrated alkaline electrolytes. However, sluggish cathodic oxygen redox kinetics at low temperatures and severe anodic zinc corrosion severely degrade energy efficiency and cycle life, hindering practical deployment. Herein, we report a non-noble high-entropy alloy (HEA) nanoparticle catalyst with a nanoconfined carbon channel architecture, prepared via flash Joule heating, synergistically integrating physical nanochannel confinement with the unique electronic structure of the HEA. Molecular dynamics simulations reveal that this confinement enriches O 2 /OH − near the catalyst surface and prolongs the residence time of reactive species, significantly accelerating low-temperature kinetics. Concurrently, a LiF artificial nano-interphase was constructed on the zinc anode to suppress corrosion and regulate Zn deposition. Benefiting from this design, the solid-state zinc–air battery delivers a peak power density of 413 mW cm − 2 at room temperature and retains ∼80 mW cm − 2 at −40°C. Remarkably, at −60°C and 8 mA cm − 2 , it maintains a low overpotential (below 1.6 V for the first 700 cycles) and a cycle life exceeding 1000 cycles, demonstrating exceptional reliability under extreme cryogenic conditions. This work paves the way for hydrogel-based solid-state batteries capable of reliable low-temperature operation.",
+  "authors": [
+   "Hucheng Song",
+   "Deen Li",
+   "Yixin Liu",
+   "Min Wang",
+   "Yuzi Zhang",
+   "Shijie Yang",
+   "Jianhui Wang",
+   "Xinyu Gao",
+   "Shimin Chen",
+   "Xilei Ding",
+   "Changshun Wang",
+   "Jing Wu",
+   "Zhongwei Yu",
+   "Shaotao Yang",
+   "Zhangbo Lu",
+   "Guangbin Zhang",
+   "Linwei Yu",
+   "Jun Xu"
+  ],
+  "brief_by": "glm-4.7-flash",
+  "brief_from": "abstract",
+  "brief_v": 4,
+  "cross": false,
+  "date": "2026-12-29",
+  "doi": "10.1002/adfm.80082",
+  "first_seen": "2026-12-29T18:51:04Z",
+  "id": "10.1002/adfm.80082",
+  "kind": "journal",
+  "origin": "日常",
+  "score": 15,
+  "source": "Advanced Functional Materials",
+  "tier": "transferable",
+  "title": "Nanoconfined High‐Entropy Alloy Catalysts for Energy‐Efficient and Long‐Life Solid‐State Zinc–Air Batteries Operating at −60°C",
+  "top": false,
+  "topics": [
+   "joule"
+  ],
+  "url": "https://doi.org/10.1002/adfm.80082",
+  "via": "RSS·Advanced Functional Materials",
+  "watch": [],
+  "why": [
+   "Joule heat"
+  ],
+  "zh_brief": "利用闪蒸焦耳热制备了具有纳米受限碳通道结构的高熵合金纳米粒子催化剂，结合物理纳米通道限制与高熵合金独特电子结构。分子动力学模拟显示该限制富集了O2/OH-并延长了反应物种停留时间。LiF人工纳米界面抑制了锌阳极腐蚀。电池在-60°C、8 mA cm-2下保持低于1.6 V的过电位和超过1000次循环寿命。",
+  "zh_method": "焦耳热用于制备",
+  "zh_obj": "材料制备/结构调控",
+  "zh_title": "用于在-60°C下高效长寿命固态锌-空气电池的纳米受限高熵合金催化剂"
+ },
  "10.1002/adfm.80181": {
   "abstract": "ABSTRACT Direct electrocatalytic conversion of nitrate (NO 3 − ) wastewater to useful ammonia (NH 3 ) in acidic conditions is a green strategy that links wastewater treatment and NH 3 production. Although significant progress has been made in this field, the efficient conversion of low‐concentration NO 3 − to NH 3 (NO 3 RR) remains a formidable challenge. This is due to the competitive adsorption of abundant protons (H) on active sites in acidic environments and the kinetic mismatch between NO 3 RR and the hydrogen evolution reaction (HER). Herein, an electrocatalytic material with Lewis acidic support and electron‐deficient sites was constructed through electron‐metal support interactions (EMSIs) to overcome the competitive HER, and a pulsed potential method was introduced to address the kinetic mismatch between NO 3 RR and HER. For the reduction of low‐concentration (≤10 m m ) nitrate, excellent NO 3 RR performance was achieved (Faraday efficiency: nearly 100%, yield: 4.45 mg h −1 mg cat −1 ), which was significantly better than that of constant potential tests (Faraday efficiency: 51.9%, yield: 3.74 mg h −1 mg cat −1 ). In situ characterization tests indicated that the alternating high and low potentials adjusted the content of intermediates on the electrode surface, thereby effectively improving the protonation process of NO and accelerating the overall reaction progress.",
   "authors": [
@@ -318,6 +369,49 @@
   "zh_method": "未交代供热方式",
   "zh_obj": "材料制备/结构调控",
   "zh_title": "非平衡热冲击构建均匀的 Pd 纳米粒子集合用于鲁棒的甲烷燃烧"
+ },
+ "10.1002/adfm.80546": {
+  "abstract": "The coupling of piezoelectric polarization with electrocatalysis facilitates * NO activation and proton transfer, thereby promoting the hydrogenation of nitrogen-containing intermediates (N x H y O z ) toward ammonia. Compared with electrocatalysis alone, piezoelectric assistance enhances the interfacial reaction process and facilitates nitrate-to-ammonia conversion. ABSTRACT Electrochemical nitrate reduction to ammonia (NO 3 − RR) under ambient conditions offers a sustainable route for nitrate remediation and ammonia production, but is limited by sluggish proton-coupled multielectron transfer and strong intermediate adsorption. Here, we develop a piezoelectric-coupled electrocatalytic strategy that harnesses strain-induced polarization to regulate the interfacial microenvironment and accelerate nitrate reduction. The induced polarization redistributes interfacial charge, modulates * NO adsorption, and facilitates the rate-determining * NO-to- * NOH hydrogenation step. Meanwhile, piezoelectric polarization promotes water dissociation and suppresses competing pathways, enabling efficient nitrate reduction over an extended potential window. Density functional theory calculations and in situ vibrational spectroscopy reveal that polarization-driven charge redistribution optimizes intermediate adsorption and lowers the energy barrier for * NO hydrogenation. Consequently, the piezoelectric coupling strategy increases the NH 3 yield rate by up to 74.3% compared with electrocatalysis alone. A scaled-up system coupled with membrane-based ammonia recovery further demonstrates the feasibility of integrated NH 3 production and recovery. This work highlights interfacial piezoelectric polarization as an effective strategy for overcoming kinetic limitations in multielectron nitrate-to-ammonia conversion under mild conditions.",
+  "authors": [
+   "Shuangyou Bao",
+   "Haodi Yang",
+   "Kai Li",
+   "Yingjun Wang",
+   "Zongsu Wei",
+   "Menggang Li",
+   "Jie Zhao",
+   "Fei Wang",
+   "Ping Ning",
+   "Chi Wang"
+  ],
+  "brief_by": "glm-4.7-flash",
+  "brief_from": "abstract",
+  "brief_v": 4,
+  "cross": false,
+  "date": "2026-12-29",
+  "doi": "10.1002/adfm.80546",
+  "first_seen": "2026-12-29T18:51:04Z",
+  "id": "10.1002/adfm.80546",
+  "kind": "journal",
+  "origin": "日常",
+  "score": 9,
+  "source": "Advanced Functional Materials",
+  "tier": "background",
+  "title": "Piezoelectric Regulation of Interfacial *NO Hydrogenation in Electrocatalytic Nitrate Reduction",
+  "top": false,
+  "topics": [
+   "nh3"
+  ],
+  "url": "https://doi.org/10.1002/adfm.80546",
+  "via": "RSS·Advanced Functional Materials",
+  "watch": [],
+  "why": [
+   "ammonia production"
+  ],
+  "zh_brief": "利用应变诱导极化调控界面微环境，通过压电耦合电催化策略加速硝酸盐还原。极化效应重新分布界面电荷，优化*NO吸附并促进决速步*NO到*NOH的氢化，同时促进水分解并抑制竞争路径。密度泛函理论计算和原位振动光谱表明，极化驱动的电荷分布优化了中间体吸附并降低了氢化能垒。该策略使NH3产率较纯电催化提高74.3%。",
+  "zh_method": "电化学驱动，不等于床层焦耳热",
+  "zh_obj": "电化学硝酸盐还原",
+  "zh_title": "压电调控电催化硝酸盐还原中界面*NO氢化"
  },
  "10.1002/adma.75935": {
   "abstract": "ABSTRACT Plasma‐electrocatalytic tandem synthesis offers a promising mild route to NH 3 from air and water, yet efficient operation requires simultaneous rapid electron transport, interfacial water activation, and selective hydrogenation of NO x − intermediates. Here, a conductive‐active support synergy is realized by embedding highly dispersed Cu species within a CrO x framework on electrospun carbon nanofibers (CuCrO x /CNFs). The continuous CNF scaffold provides efficient electron‐transport pathways, while the local Cu‐CrO x environment couples interfacial water regulation with nitrogen‐intermediate conversion. Structural analyses support the incorporation of predominantly O‐coordinated, highly dispersed Cu species into CrO x . CuCrO x /CNFs delivers an NH 3 Faradaic efficiency of ≈97% and a production rate of ≈89.25 mg cm −2 h −1 at −0.9 V (vs. RHE) for NO 2 − reduction. Potential‐dependent in situ infrared spectroscopy reveals enrichment of strongly hydrogen‐bonded interfacial water under cathodic polarization. Differential electrochemical mass spectrometry and density functional theory calculations indicate that the Cu─CrO x structure facilitates surface *H generation and lowers the thermodynamic requirement for the *NO → *HNO step. Using an authentic plasma‐derived NO x − absorbate, the catalyst maintains a Faradaic efficiency above 90% and a production rate of ≈100 mg cm −2 h −1 at 1 A cm −2 for 7 d. Recovery of NH 3 /NH 4 Cl and techno‐economic analysis highlight the potential of this process.",
@@ -611,6 +705,51 @@
   "zh_method": "电化学驱动，不等于床层焦耳热",
   "zh_obj": "电化学硝酸盐还原",
   "zh_title": "无偏置硝酸盐至氨的电合成与肼氧化耦合由HCP相工程化CoNi催化剂实现"
+ },
+ "10.1002/adma.76264": {
+  "abstract": "Electrocatalytic nitric oxide reduction reaction (eNORR) to ammonia (NH3) offers a promising route for nitrogen oxides (NOx) removal and sustainable NH3 synthesis, yet maintaining a gas-liquid-solid triple-phase interface (TPI) at high current remains challenging. Here, we develop a tunable macroporous Cu (P-Cu) catalyst to regulate the TPI through pore-size engineering. P-Cu with a pore size of 200 nm balances NO transport and electrolyte infiltration, delivering an NH3 production rate of 2.18 mmol cm-2 h-1 at 0.45 A cm-2. When scaled to a 25 cm2 membrane electrode assembly (MEA), the P-Cu maintains 91.63% ± 2.44% Faradaic efficiency for NH3 at 2.5 A during the initial 490 h of operation. In situ spectroscopy, operando electrochemical measurements, and theoretical calculations show that the lattice step sites on P-Cu lower the dissociation barrier of water, while the appropriately sized pores sustain the TPI and uniform reactant distribution. This work highlights pore size control as a practical route to stabilizing TPI under ampere-level eNORR conditions.",
+  "authors": [
+   "Qinghong Geng",
+   "Rengui Dong",
+   "Xin Zi",
+   "Fangzhen Han",
+   "Hongfei Gu",
+   "Ke Zhao",
+   "Huaihao Zheng",
+   "Min Liu",
+   "Bin Chang",
+   "Wenqiang Gao",
+   "Jiatao Zhang",
+   "Weijia Zhou"
+  ],
+  "brief_by": "glm-4.7-flash",
+  "brief_from": "abstract",
+  "brief_v": 4,
+  "cross": false,
+  "date": "2026-12-27",
+  "doi": "10.1002/adma.76264",
+  "first_seen": "2026-12-29T18:51:04Z",
+  "id": "10.1002/adma.76264",
+  "kind": "journal",
+  "origin": "日常",
+  "score": 10,
+  "source": "Advanced Materials",
+  "tier": "background",
+  "title": "Tunable Macroporous Cu Regulates Triple‐Phase Interface Enabling Ampere‐Level Electrocatalytic NO Reduction to Ammonia",
+  "top": true,
+  "topics": [
+   "nh3"
+  ],
+  "url": "https://doi.org/10.1002/adma.76264",
+  "via": "OpenAlex",
+  "watch": [],
+  "why": [
+   "NH3 synthesis"
+  ],
+  "zh_brief": "开发了可调大孔铜（P-Cu）催化剂，通过孔径工程调节三相界面。P-Cu在0.45 A cm-2下氨产率为2.18 mmol cm-2 h-1。在25 cm2膜电极组件上，P-Cu在2.5 A下前490小时保持91.63% ± 2.44%的法拉第效率。晶面台阶位点降低了水分解势垒，适当大小的孔维持了三相界面。",
+  "zh_method": "电化学驱动，不等于床层焦耳热",
+  "zh_obj": "过程待核实",
+  "zh_title": "可调大孔铜调节三相界面实现安培级电催化一氧化氮还原制氨"
  },
  "10.1002/admt.71481": {
   "abstract": "ABSTRACT α ‐MgAgSb is a leading candidate for p‐type, near‐room‐temperature thermoelectrics and offers a less toxic alternative to conventional Bi 2 Te 3 ‐based systems. In this study, we aim to engineer MgAgSb/Cu heterointerfaces at the particle boundaries of bulk α ‐MgAgSb by means of powder Atomic Layer Deposition (ALD), with the goal of modifying scattering mechanisms and thereby improving the thermoelectric figure of merit. Powder ALD is a vapor‐phase deposition method that produces uniform, conformal coatings on high‐surface‐area, three‐dimensional substrates, making it highly suited for depositing secondary phases onto thermoelectric powders. Metallic Cu is deposited onto α ‐MgAgSb powders, aiming to improve charge transport between particles in the consolidated material by reducing the electrical resistance at interfaces. Although ALD yields discrete Cu nanoparticles on the powder surfaces, the resulting materials exhibit degraded thermoelectric performance. Microstructural characterization identifies Sb‐rich and Cu‐rich colocalized areas that trigger partial decomposition of the α ‐MgAgSb matrix and impede carrier transport. These observations indicate that, under the processing conditions employed here, Cu introduced via powder ALD is chemically incompatible with α ‐MgAgSb. More generally, this work underscores the critical role of interfacial chemical stability in thermoelectric boundary engineering.",
@@ -3812,6 +3951,46 @@
   "zh_obj": "电化学硝酸盐还原；涉及Fe/铁体系",
   "zh_title": "受硬度驱动的基质限制影响的电化学硝酸盐制氨转化的受控评估，在模拟反渗透浓水中"
  },
+ "10.1016/j.cej.2026.185543": {
+  "abstract": "",
+  "authors": [
+   "Xiang Liu",
+   "Chengyi Dai",
+   "Liping He",
+   "Qunling Huang",
+   "Long Tian",
+   "Yaolin Wang",
+   "Xiaoxun Ma",
+   "Chunshan Song"
+  ],
+  "brief_by": "glm-4.7-flash",
+  "brief_from": "title",
+  "brief_v": 4,
+  "cross": false,
+  "date": "2026-12",
+  "doi": "10.1016/j.cej.2026.185543",
+  "first_seen": "2026-12-29T18:51:04Z",
+  "id": "10.1016/j.cej.2026.185543",
+  "kind": "journal",
+  "origin": "日常",
+  "score": 9,
+  "source": "Chemical Engineering Journal",
+  "tier": "background",
+  "title": "Non-thermal plasma-coupled Fe-TiOX heterojunction for enhanced ammonia synthesis from N2 and H2O",
+  "top": false,
+  "topics": [
+   "nh3"
+  ],
+  "url": "https://doi.org/10.1016/j.cej.2026.185543",
+  "via": "Crossref",
+  "watch": [],
+  "why": [
+   "ammonia synthesis"
+  ],
+  "zh_method": "等离子体驱动",
+  "zh_obj": "等离子体制氨；涉及Fe/铁体系",
+  "zh_title": "非热等离子体耦合Fe-TiOX异质结用于增强N2和H2O合成氨"
+ },
  "10.1016/j.cej.2026.185583": {
   "ab_check_v": 2,
   "ab_result": "partial",
@@ -6544,6 +6723,43 @@
   "zh_obj": "电化学硝酸盐还原",
   "zh_title": "嵌入合金-氧化物界面使中性/碱性介质中的硝酸盐到氨电合成高效化通过界面氢溢流"
  },
+ "10.1016/j.nanoms.2026.11.004": {
+  "abstract": "",
+  "authors": [
+   "Jun Xiong",
+   "Mei Zhang",
+   "Yusheng Liu",
+   "Zihan He",
+   "Jun Di"
+  ],
+  "brief_by": "glm-4.7-flash",
+  "brief_from": "title",
+  "brief_v": 4,
+  "cross": false,
+  "date": "2026-12",
+  "doi": "10.1016/j.nanoms.2026.11.004",
+  "first_seen": "2026-12-29T18:51:04Z",
+  "id": "10.1016/j.nanoms.2026.11.004",
+  "kind": "journal",
+  "origin": "日常",
+  "score": 9,
+  "source": "Nano Materials Science",
+  "tier": "background",
+  "title": "High-entropy-engineered single-atom catalysts via pre-assembled metal ionic liquid for photocatalytic nitrate-to-ammonia conversion",
+  "top": false,
+  "topics": [
+   "nh3"
+  ],
+  "url": "https://doi.org/10.1016/j.nanoms.2026.11.004",
+  "via": "Crossref",
+  "watch": [],
+  "why": [
+   "nitrate-to-ammonia"
+  ],
+  "zh_method": "光驱动",
+  "zh_obj": "光催化硝酸盐转化",
+  "zh_title": "通过预组装金属离子液体构建的高熵工程化单原子催化剂用于光催化硝酸盐制氨"
+ },
  "10.1016/j.nxener.2026.101299": {
   "abstract": "This study provides a prospective techno-economic assessment of the Chbika 1 green hydrogen and ammonia project in Morocco, with emphasis on production costs, export economics and uncertainty. The analysis combines officially announced project data, derived quantities and literature-based assumptions for non-disclosed techno-economic parameters. Three economic indicators are evaluated: the levelized cost of hydrogen (LCOH), the levelized cost of ammonia (LCOA) and the delivered cost of green ammonia to Rotterdam. The model applies discounted cash-flow analysis and explicitly includes electrolyzer CAPEX and OPEX, renewable electricity, water, stack replacement, ammonia synthesis, storage, terminal operations and maritime transport. Uncertainty is assessed through one-at-a-time sensitivity analysis and 10,000 Monte Carlo simulations, complemented by a break-even analysis. Under the central scenario, the estimated LCOH is 3.03 USD/kg H₂, the LCOA is 669.3 USD/t NH₃, and the delivered cost to Rotterdam is 698.7 USD/t NH₃. Logistics account for only 4.2% of the delivered cost, indicating that competitiveness is mainly determined by upstream production economics. Sensitivity results identify renewable electricity cost, electrolyzer CAPEX and WACC as the dominant drivers. Monte Carlo simulations place approximately 80% of delivered-cost outcomes between 644 and 803 USD/t NH₃. Overall, the results show that improving electricity costs, capital expenditure and financing conditions is more important for competitiveness than reducing maritime transport costs alone.",
   "authors": [
@@ -7281,6 +7497,56 @@
   "zh_obj": "电化学硝酸盐还原",
   "zh_title": "超越框架生存：利用金属有机框架编程硝酸盐到氨的电合成"
  },
+ "10.1016/j.watres.2026.127626": {
+  "ab_check_v": 2,
+  "ab_result": "partial",
+  "ab_source_checked_at": {
+   "Europe PMC": "2026-12-29",
+   "OpenAlex": "2026-12-29"
+  },
+  "ab_sources_checked": [
+   "Europe PMC",
+   "OpenAlex"
+  ],
+  "ab_try": "2026-12-29",
+  "abstract": "",
+  "authors": [
+   "Qi Zhang",
+   "Fubing Yao",
+   "Zixun Liu",
+   "Zhigong Liu",
+   "Xiaobo Min",
+   "Yu Tian",
+   "Zhang Lin",
+   "Fei Chen",
+   "Chong-Jian Tang"
+  ],
+  "brief_by": "glm-4.7-flash",
+  "brief_from": "title",
+  "brief_v": 4,
+  "cross": false,
+  "date": "2026-12",
+  "doi": "10.1016/j.watres.2026.127626",
+  "first_seen": "2026-12-29T18:51:04Z",
+  "id": "10.1016/j.watres.2026.127626",
+  "kind": "journal",
+  "origin": "日常",
+  "score": 6,
+  "source": "Water Research",
+  "tier": "background",
+  "title": "Coordinating mediator strategy enables electrochemical single-step heavy metal uniform deposition and ammonia recovery for wastewater upcycling",
+  "top": false,
+  "topics": [
+   "nh3"
+  ],
+  "url": "https://doi.org/10.1016/j.watres.2026.127626",
+  "via": "Crossref",
+  "watch": [],
+  "why": [],
+  "zh_method": "未交代供热方式",
+  "zh_obj": "氨相关分离/检测/资源系统（非制氨反应证据）",
+  "zh_title": "协调介质策略实现电化学单步重金属均匀沉积与废水升级回收中的氨回收"
+ },
  "10.1021/acs.accounts.6c00754": {
   "abstract": "Polyolefins are the largest-volume synthetic polymers, combining low cost and melt processability with high carbon content, yet most of their applications are devoted to single-use products. Converting polyolefins into carbon materials offers a value-added alternative for this feedstock, but during direct pyrolysis their aliphatic backbones undergo extensive chain scission and volatilization, resulting in negligible carbon yield. Sulfonation-induced cross-linking addresses this limitation by promoting dehydrogenation and driving network formation, converting polyolefins into thermally stable solids that can carbonize in high yield. As the sulfonation reaction of polyolefins occurs in the solid state and is governed by acid diffusion, the extent and spatial distribution of cross-linking can be controlled through reaction time, temperature, precursor composition, and sample dimensions, providing a unique handle for engineering carbon structures across length scales. This Account describes our group's efforts to transform this reaction-diffusion behavior into a systematic strategy for structural control in polyolefin-derived carbons, while unlocking their use in key sustainability applications. We first discuss the sulfonation-induced cross-linking chemistry of polyolefins, highlighting how both precursor design and reaction conditions govern acid transport in semicrystalline matrices. Building on these fundamentals, we describe structural control at the macroscale, where solid-state cross-linking preserves the geometry of manufactured products such as nonwoven fabrics, textiles, and foams. Extending to thicker geometries, we show that reaction-induced stress generates microcracks during sulfonation that open additional acid transport pathways in additively manufactured parts, while fiber-reinforced precursors reduce printed polymer-to-carbon shrinkage to a few percent. Notably, this approach also accommodates immiscible and contaminated mixed-waste feedstocks, representing a potential waste upcycling strategy. In block copolymer-based olefinic thermoplastic elastomers, we examine how sulfonation alters self-assembled morphology and how the competition between morphological reorganization and kinetic arrest determines mesopore size, degree of ordering, and surface areas. Furthermore, the capabilities established through polyolefin sulfonation can translate into distinct advantages across various applications. We highlight key sustainability-focused areas where these materials show promising performance, particularly including electrified chemical synthesis, in which conductive carbon architectures containing embedded nanoscale metal catalysts serve as Joule-heated reactors for ammonia decomposition. Finally, we outline the mechanistic and engineering advances that would complete the transformation of the world's most abundant waste plastics into a structurally engineered family of functional carbons, fully realizing the potential of this platform for sustainable materials manufacturing.",
   "authors": [
@@ -7753,6 +8019,49 @@
   "zh_method": "光驱动",
   "zh_obj": "光催化硝酸盐转化",
   "zh_title": "设计分子内三元碳氮同质结用于太阳能驱动硝酸盐到氨转化"
+ },
+ "10.1021/acs.langmuir.6c06395": {
+  "abstract": "Photocatalytic nitrate reduction to ammonia (PcNRA), featuring the dual capability of mitigating nitrate contamination and enabling value-added ammonia synthesis, has emerged as a particularly attractive strategy within the energy-environmental domain. Nevertheless, conventional photocatalysts cannot achieve efficient charge separation and carry risks of secondary contamination in fabrication, hindering their practical deployment. Herein, we develop a facile green and solvent-free mechanochemical grinding strategy to synthesize in situ two-dimensional conductive metal-organic frameworks (2D c-MOF), which are further integrated with TiO2 to construct a novel CuHHTP/CuOx/TiO2 S-scheme heterojunction photocatalyst. By rationally tuning the valence states of surface Cu species and concurrently optimizing surface acidic sites, both interfacial charge transport and NO3- activation are synergistically promoted, which affords markedly enhanced photocatalytic NO3RR activity with a prominent NH4+ production rate of 55.85 μmol·h-1. Specifically, integrating CuHHTP/CuOx generates extra interfacial charge-transport pathways and mitigates interfacial charge-transfer resistance, which is corroborated by theoretical computations and in situ electrochemical experiments. The S-scheme charge-transfer mechanism not only accelerates photogenerated-carrier separation and migration but also imparts the catalyst with potent photoreduction capacity. This study establishes a new avenue for the green synthesis of conductive MOFs and the rational design of high-performance S-scheme heterojunction photocatalysts toward efficient solar-driven nitrate remediation.",
+  "authors": [
+   "Yixin Chang",
+   "Jiacheng Li",
+   "Chenxi Guo",
+   "Jintao Wu",
+   "Jiayang Zhang",
+   "Zhenyao Shen",
+   "JiaZhen Li",
+   "Bing Qin",
+   "Fanbin Meng",
+   "Lei Chen"
+  ],
+  "brief_by": "glm-4.7-flash",
+  "brief_from": "abstract",
+  "brief_v": 4,
+  "cross": false,
+  "date": "2026-12-28",
+  "doi": "10.1021/acs.langmuir.6c06395",
+  "first_seen": "2026-12-29T18:51:04Z",
+  "id": "10.1021/acs.langmuir.6c06395",
+  "kind": "journal",
+  "origin": "日常",
+  "score": 9,
+  "source": "Langmuir",
+  "tier": "background",
+  "title": "Solvent-Free Synthesis of Conductive CuHHTP and Assembly of Its S-Scheme Heterojunction with TiO2 for Boosted Photocatalytic Nitrate Reduction",
+  "top": false,
+  "topics": [
+   "nh3"
+  ],
+  "url": "https://doi.org/10.1021/acs.langmuir.6c06395",
+  "via": "OpenAlex",
+  "watch": [],
+  "why": [
+   "ammonia synthesis"
+  ],
+  "zh_brief": "利用无溶剂机械研磨策略原位合成二维导电金属有机框架，并与TiO2构建CuHHTP/CuOx/TiO2 S型异质结光催化剂。通过调控表面Cu物种价态和表面酸性位点，协同促进界面电荷传输和NO3-活化，获得55.85 μmol·h-1的NH4+产率。理论计算和原位电化学实验证实S型电荷转移机制加速了光生载流子分离迁移并赋予催化剂光还原能力。",
+  "zh_method": "光驱动",
+  "zh_obj": "光催化硝酸盐转化",
+  "zh_title": "无溶剂合成导电CuHHTP及其与TiO2组装S型异质结以增强光催化硝酸盐还原"
  },
  "10.1021/acs.nanolett.6c03972": {
   "abstract": "Abstract Plasmonic photocatalysis can drive chemical reactions under mild conditions; however, how light couples with motions of surface molecules and controls their dynamics remains to be explored. Here we report real-time time-dependent density functional theory molecular dynamics simulations of laser-driven NH3 activation on a probing system, a Ru-doped Cu(111) single-atom alloy, through which we show a pronounced intensity- and polarization-dependent switching of molecular motions, that is decomposition reaction versus desorption of NH3. Under strong excitation, hot electron transfer from the Ru and its nearest-neighboring Cu atoms to NH3 leads to rapid N–H bond dissociation through a nonthermal mechanism. At lower field strengths, delayed N–H bond cleavage is observed, while NH3 desorption occurs under a limited range of intermediate field strengths and polarization conditions. These results show that reaction selectivity is governed primarily by the field strength and direction of polarization in plasmonic catalysis through interfacial charge dynamics.",
@@ -10373,6 +10682,77 @@
   "zh_obj": "其他催化反应；涉及碳材料",
   "zh_title": "闪蒸焦耳热对氧化活性炭结构与电化学性能的影响"
  },
+ "10.20944/preprints202612.3072.v1": {
+  "abstract": "Turbostratic graphene is metastable, and its fraction in methods of Joule heating products depends on cooling. Here we examine how the delay tq between the discharge and quenching in a highly porous ice medium at −30 °C affects the structure of powder obtained from activated charcoal in fast Joule heating. Six samples (tq = 10–60 s) were studied by Raman mapping with 1024 spectra per sample. The dependence on tq is nonmonotonic. At tq = 40 s the median 2D band width is smallest (32 cm−1), and only this sample contains regions with I2DIG ≥ 3 (4.5% of spectra, maximum 7.4). At tq = 10 s the shoulder at 1625 cm−1 is stronger than the D band (IDIsh = 0.73). A defect-activated D′ band alone cannot account for this ratio, which is consistent with a contribution from the R′ band of twisted layers. A weak band at 1483–1493 cm−1, close in position to the R band, is present in all samples. Taken together, these features point to twisted stacking with a distribution of rotation angles.",
+  "authors": [
+   "Aisen Prokopiev",
+   "Nikolay Loskin",
+   "Dmitriy Popov",
+   "Afanasiy Ivanov"
+  ],
+  "brief_by": "glm-4.7-flash",
+  "brief_from": "abstract",
+  "brief_v": 4,
+  "cross": false,
+  "date": "2026-12-28",
+  "doi": "10.20944/preprints202612.3072.v1",
+  "first_seen": "2026-12-29T18:51:04Z",
+  "id": "10.20944/preprints202612.3072.v1",
+  "kind": "preprint",
+  "origin": "日常",
+  "score": 18,
+  "source": "Preprints.org",
+  "tier": "transferable",
+  "title": "Turbostratic Graphene with Micron-Scale Regions of Weak Interlayer Coupling via Controlled Quenching after Fast Joule Heating",
+  "top": false,
+  "topics": [
+   "joule"
+  ],
+  "url": "https://doi.org/10.20944/preprints202612.3072.v1",
+  "via": "Crossref",
+  "watch": [],
+  "why": [
+   "Joule Heat"
+  ],
+  "zh_brief": "研究了在-30°C多孔冰介质中快速焦耳加热后放电与淬火之间的延迟时间tq对活性炭粉末结构的影响。Raman映射分析显示，tq=40 s时2D带宽度最小（32 cm-1），且该样品含有I2DIG≥3的区域。tq=10 s时1625 cm-1处的肩峰强于D带。这些特征表明存在具有旋转角度分布的扭转堆叠。",
+  "zh_method": "未交代供热方式",
+  "zh_obj": "过程待核实",
+  "zh_title": "通过快速焦耳加热后可控淬火制备具有微米级弱层间耦合乱层石墨烯"
+ },
+ "10.20944/preprints202612.3086.v1": {
+  "abstract": "Industrial ammonia synthesis has remained locked for 113 years inside the high-pressure, high-recycle Haber–Bosch architecture because the classical Gibbs–Duhem and affinity conditions under-determine the thermodynamic manifold once non-ideality is admitted. All catalyst dependence, stoichiometric departure and mixing effects have therefore been absorbed into empirical rate laws and fitted equations of state. This work derives a scale-invariant compact ledger, whose stationarity reduces the reactive gas–solid system to a single Euler spectral coordinate s. The resulting closed-form master equation recovers every classical equilibrium limit while generating additional, parameter-free predictions: low-level inert promotion, sub-stoichiometric displacement of the H₂/N₂ optimum, and a resonance topography controlled by the thermal kernel. A 42-run experimental campaign performed on a fixed iron catalyst collapses 4,235 measured states onto the predicted coordinate, confirming that the additional geometric degrees of freedom are experimentally accessible and that abundant iron can be retained as a stationary boundary. The same ledger supplies an analytical multi-train near-isothermal architecture that exploits the validated promotion windows through inter-stage ammonia removal, an ascending pressure profile and heat-driven absorption refrigeration. Techno-economic evaluation shows 94.9 % once-through conversion, a scale-independent specific energy consumption of approximately 22.8 MMBTU per short ton, compression work and catalyst inventory reduced to roughly 30 % and 46 % of conventional benchmarks, elimination of vapor-compression refrigeration, and a process CO₂ intensity of 1.14 t per t of ammonia—improvements fully compatible with autothermal reforming for low-carbon production. The manuscript therefore establishes a deductive chain from geometric stationarity to experimental collapse to an architecture that improves the principal industrial key performance indicators without departure from abundant iron.",
+  "authors": [
+   "Muhamad Fouad"
+  ],
+  "brief_by": "glm-4.7-flash",
+  "brief_from": "abstract",
+  "brief_v": 4,
+  "cross": false,
+  "date": "2026-12-29",
+  "doi": "10.20944/preprints202612.3086.v1",
+  "first_seen": "2026-12-29T18:51:04Z",
+  "id": "10.20944/preprints202612.3086.v1",
+  "kind": "preprint",
+  "origin": "日常",
+  "score": 28,
+  "source": "Preprints.org",
+  "tier": "direct",
+  "title": "Thermodynamic Scale Invariance and Helical-Symmetric Potentials in Reactive Gas–Solid Systems: First-Principles Resolution of High-Pressure Ammonia Synthesis",
+  "top": false,
+  "topics": [
+   "nh3"
+  ],
+  "url": "https://doi.org/10.20944/preprints202612.3086.v1",
+  "via": "Crossref",
+  "watch": [],
+  "why": [
+   "Ammonia Synthesis"
+  ],
+  "zh_brief": "针对高压哈伯-博施工艺中经典热力学条件无法确定热力学流形的问题，该研究推导出尺度不变紧凑账本，将反应气体-固体系统简化为单一欧拉谱坐标。通过42次固定铁催化剂实验，4235个测量状态点与预测坐标吻合，验证了额外几何自由度的可及性。基于此账本提出的近等温多级工艺实现了94.9%的一次通过转化率和约22.8 MMBTU每短吨的尺度无关比能耗。",
+  "zh_method": "未交代供热方式",
+  "zh_obj": "N₂/H₂气相合成氨；涉及Fe/铁体系",
+  "zh_title": "反应气体-固体系统中热力学尺度不变性与螺旋对称势：高压氨合成的一阶原理解析"
+ },
  "10.21203/rs.3.rs-11844683/v1": {
   "abstract": "Abstract High-temperature nitridation can alter surface properties introduced during precursor modification. Here, CoMoO 4 was pretreated with argon inductively coupled plasma (ICP) before thermal conversion to Co 3 Mo 3 N for atmospheric-pressure ammonia synthesis. At 500 W, the Brunauer–Emmett–Teller (BET) surface area increased from 10.24 to 15.90 m 2 g -1 for the precursor and from 5.55 to 8.75 m 2 g -1 for the nitride. The surface-area advantage established in the precursor was retained after thermal nitridation. At 450 °C and 0.1 MPa, the resulting catalyst achieved an ammonia synthesis rate of 2564.3 μmol g -1 h -1 . This rate exceeded that of the untreated reference by 94.9%. Its BET-area-normalized rate was also 23.6% higher at this temperature. The catalyst maintained a higher synthesis rate during approximately 100 h of operation at 400 °C. Temperature-programmed measurements revealed differences in nitrogen release and hydrogen-related responses between the final nitrides. Density functional theory calculations identified the modeled nitrogen-vacancy site as the most favorable of the three examined sites for N 2 adsorption. These findings support precursor-stage plasma pretreatment as an effective preparation strategy for improving Co 3 Mo 3 N performance after thermal nitridation.",
   "authors": [
@@ -10983,6 +11363,43 @@
   "zh_obj": "制氨路线未明确",
   "zh_title": "LaN 中空位衍生的 La 5d 电子活化二氮"
  },
+ "10.26434/chemrxiv.15015067/v1": {
+  "abstract": "The electrochemical reduction of dinitrogen (N2) to ammonia (NH3) under ambient conditions remains challeng-ing due to the exceptional stability of the N≡N bond and the need for coupled multielectron and multi-proton transfer processes. Herein, we report a dinuclear iron (Fe–Fe; 1) complex supported by a pyridine–benzimidazole ligand framework that enables direct electrochemical nitrogen reduction to NH3 using water as the sole proton source. The ligand architecture incorporates two redox-active iron centers within a rigid scaffold capable of promoting cooperative substrate activation and hydride-mediated reactivity. Electrochemical studies demonstrate the conversion of N2 to NH3, with hydrazine detected as an intermediate product. In situ time-dependent 1H NMR analyses, products characterization, and ex-situ NH3 trapping as NH4Cl in an acidified DMSO-d6 medium collectively support an associative alternative reduction pathway. Comparison with a structurally analogous Cu–Cu complex (2) and mononuclear Fe catalyst (3), reveals the importance of the dinuclear iron(+1) architecture in N–N bond activation through proton-coupled electron transfer. To the best of our knowledge, this represents the first L1M2-type molecular electrocatalyst (L= Chelating ligand, M= Metal) capable of directly converting N2 to NH3 under electrochemical conditions.",
+  "authors": [
+   "Victor Liebgott",
+   "Shivendu Mishra",
+   "Lars Eriksson",
+   "Biswanath Das"
+  ],
+  "brief_by": "glm-4.7-flash",
+  "brief_from": "abstract",
+  "brief_v": 4,
+  "cross": false,
+  "date": "2026-12-28",
+  "doi": "10.26434/chemrxiv.15015067/v1",
+  "first_seen": "2026-12-29T18:51:04Z",
+  "id": "10.26434/chemrxiv.15015067/v1",
+  "kind": "preprint",
+  "origin": "日常",
+  "score": 9,
+  "source": "ChemRxiv",
+  "tier": "background",
+  "title": "Electrochemical Direct Reduction of Nitrogen to Ammonia Mediated by a Biomimetic Dinuclear Iron Complex",
+  "top": false,
+  "topics": [
+   "nh3"
+  ],
+  "url": "https://doi.org/10.26434/chemrxiv.15015067/v1",
+  "via": "Crossref",
+  "watch": [],
+  "why": [
+   "electrochemical nitrogen reduction"
+  ],
+  "zh_brief": "报道了一种由吡啶-苯并咪唑配体框架支撑的双核铁（Fe-Fe）络合物，利用水作为唯一质子源实现直接电化学氮还原制氨。配体结构包含刚性支架内的两个氧化还原活性铁中心。电化学研究证实了N2到NH3的转化，检测到联氨作为中间产物。与单核铁催化剂相比，双核铁(+1)架构通过质子耦合电子转移在N-N键活化中起关键作用。",
+  "zh_method": "电化学驱动，不等于床层焦耳热",
+  "zh_obj": "电化学氮还原；涉及Fe/铁体系",
+  "zh_title": "由仿生双核铁络合物介导的氮电化学直接还原制氨"
+ },
  "10.26599/nr.2027.94909402": {
   "abstract": "Abstract Photocatalytic nitrate reduction to ammonia (NO3RR) offers a sustainable approach for environmental remediation and nitrogen recycling, yet its practical application is hindered by the competitive hydrogen evolution reaction (HER) and low ammonia selectivity. Herein, Co single atoms were anchored on ZnIn2S4 (ZIS) via photodeposition to modulate the electronic structure of ZIS and activate NO3-. The resultant sulfur bridge introduced a reverse hydrogen spillover enables directional *H transfer from In-S sites to Co centers, promoting sequential hydrogenation of nitrogenous intermediates into ammonia whilst suppressing HER. The energy barrier of the rate-determining *NO→*NOH step was significantly reduced on Co-ZIS, which facilitates *NOH formation hence promoting the subsequent hydrogenation. The optimized Co0.05-ZIS achieved an NH3 yield of 486.3 μmol g-1 h-1 (i.e., 2.75 times of that of ZIS) and a high NH3 selectivity of 90.68%. The catalyst maintained stable activity during 10 consecutive reaction cycles, with consistent NH3 yield above 450μmol g-1 h-1 and NH3 selectivity exceeding 90%. This work provides a basis for designing high-performance photocatalysts towards solar-driven nitrate valorization.",
   "authors": [
@@ -11330,6 +11747,44 @@
   "zh_method": "电化学驱动，不等于床层焦耳热",
   "zh_obj": "制氨路线未明确",
   "zh_title": "通过水电解制氢及基于IrO2电催化剂的析氧过电势数据驱动预测"
+ },
+ "10.3390/en0004741148": {
+  "abstract": "Smart cities require reliable electricity supply alongside sustainable hydrogen and ammonia production. A renewable energy management and optimization framework integrates solar photovoltaic (PV) systems, wind energy conversion systems (WECSs), battery energy storage systems (BESSs), hydrogen energy storage systems (HESSs), electrolyzers, fuel cells and flexible ammonia synthesis. It optimizes capacities and hourly dispatch while coordinating hydrogen allocation between urban electricity generation and ammonia production. Four methods are compared under equal evaluation budgets: the multi-objective weighted average algorithm (MOWAA), Morabaraba optimization algorithm (MOA), particle swarm optimization (PSO) and genetic algorithm (GA). In the 2023 reference simulation, the system achieves 100% urban electricity demand coverage and fulfills 100% of contracted ammonia delivery. Solar and wind generation directly supply 60.26% of urban electricity demand, with battery discharge and fuel cells supplying most of the remainder. Hydrogen utilization is distributed between ammonia synthesis at 48.09% and fuel-cell electricity generation at 51.91%. With zero curtailment, PSO reduces mean annualized system costs by 6.37–8.96% compared with competing methods. Allowing up to 1% curtailment lowers the mean cost of MOWAA by 9.21%, with a Holm-adjusted p-value of 0.841 for the cost comparison with PSO, while the MOA design reduces the annual ammonia inventory swing by 32.88% relative to PSO. The designs remain feasible for all weather years from 2015 to 2025 without re-sizing.",
+  "authors": [
+   "Ehab S. Ali",
+   "M. H. Elkholy",
+   "Sahar M. Abd Elazim",
+   "Emad S. Hassan",
+   "Mohammed Elsayed Lotfy"
+  ],
+  "brief_by": "glm-4.7-flash",
+  "brief_from": "abstract",
+  "brief_v": 4,
+  "cross": false,
+  "date": "2026-12-29",
+  "doi": "10.3390/en0004741148",
+  "first_seen": "2026-12-29T18:51:04Z",
+  "id": "10.3390/en0004741148",
+  "kind": "journal",
+  "origin": "日常",
+  "score": 6,
+  "source": "Energies",
+  "tier": "background",
+  "title": "Coordinated Renewable Energy and Hydrogen–Ammonia Management for Smart Cities: Reliability-Constrained Design and Hourly Dispatch Optimization",
+  "top": false,
+  "topics": [
+   "nh3"
+  ],
+  "url": "https://doi.org/10.3390/en0004741148",
+  "via": "Crossref",
+  "watch": [],
+  "why": [
+   "ammonia synthesis"
+  ],
+  "zh_brief": "提出集成光伏、风能、电池、氢能、电解槽、燃料电池和灵活氨合成的可再生能源管理与优化框架。在2023年参考模拟中，系统实现100%城市电力需求覆盖和100%合同氨交付，太阳能和风能直接满足60.26%需求。PSO算法在无弃光情况下使年均系统成本降低6.37–8.96%，允许1%弃光时MOWAA成本降低9.21%。",
+  "zh_method": "未交代供热方式",
+  "zh_obj": "制氨路线未明确",
+  "zh_title": "智慧城市中可再生能源与氢氨管理的协调：可靠性约束设计与小时级调度优化"
  },
  "10.3390/grasses5040052": {
   "abstract": "Brazilian beef cattle rely heavily on pastures, where over 63% exhibit degradation. Although nitrogen (N) deficiency limits tropical forage productivity, its primary cause remains debated. This Perspective evaluates the 2025 macroscopic N balance of Brazil’s extensive grazing systems using a whole-plant ecosystem model to determine whether degradation stems from an inherent failure in biological N fixation (BNF). Estimated net external N inputs reached 3.91 million metric tons (Mt) (BNF: 3.60 Mt; atmospheric deposition: 0.31 Mt). Outputs totaled 1.21 Mt, with 0.53 Mt exported in live animal biomass and 0.68 Mt lost environmentally via excreta volatilization and leaching. The baseline balance revealed a net ecosystem surplus of 2.70 Mt N. We conclude that pastoral ecosystems efficiently capture N under basal conditions. However, chronic overgrazing disrupts this balance, driving massive localized environmental losses. Consequently, soil N depletion is a consequence, not the root cause, of degradation. While BNF sustains baseline stability, recovering degraded soils and achieving profitable intensification require strategic external inputs (synthetic N or legumes) alongside optimized grazing management.",
