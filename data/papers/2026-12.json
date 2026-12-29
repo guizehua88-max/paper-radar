@@ -12120,12 +12120,12 @@
  },
  "10.63823/pm2026080001": {
   "ab_check_v": 2,
-  "ab_result": "not_found",
+  "ab_result": "found",
   "ab_source_checked_at": {
    "Crossref": "2026-12-22",
    "Europe PMC": "2026-12-22",
-   "OpenAlex": "2026-12-22",
-   "Semantic Scholar": "2026-12-22"
+   "OpenAlex": "2026-12-29",
+   "Semantic Scholar": "2026-12-29"
   },
   "ab_sources_checked": [
    "Crossref",
@@ -12133,14 +12133,15 @@
    "OpenAlex",
    "Semantic Scholar"
   ],
-  "ab_try": "2026-12-22",
-  "abstract": "",
+  "ab_try": "2026-12-29",
+  "abstract": "The electrochemical nitrate reduction reaction (NO3RR) offers a highly promising, carbon-neutral pathway to simultaneously remediate nitrate-contaminated wastewater and synthesize valuable ammonia. However, while significant progress has been made in catalyst design, the industrial scale-up of NO3RR remains fundamentally bottlenecked by severe mass transport limitations, concentration polarization, and detrimental localized microenvironmental shifts. This review demonstrates the research focus from material science to chemical engineering, providing a comprehensive analysis of electrochemical reactor design for NO3RR. We track the structural evolution from conventional batch reactors to continuous flow-by and flow-through architectures that actively manipulate fluid dynamics to overcome traditional diffusion limits. Furthermore, we critically evaluate state-of-the-art membrane electrode assemblies, highlighting the crucial mechanistic roles and structural limitations of cation, anion, and bipolar exchange membranes in managing ionic crossover and localized interfacial pH. We also investigate the scalable precision manufacturing techniques required to fabricate these core components, to component microstructures and comprehensive NO3RR performance. Furthermore, the review also demonstrates the integration of downstream in situ ammonia recovery systems and explores advanced operational strategies, such as pulsed electrolysis, to mitigate catastrophic mineral scaling in complex, real-world aquatic environments. Ultimately, this review outlines a systematic engineering framework essential for mitigating operational complexities and facilitating the viable industrialization of NO3RR systems.",
+  "abstract_source": "OpenAlex",
   "authors": [
    "Ling Fang",
    "Jianwei Lu"
   ],
   "brief_by": "glm-4.7-flash",
-  "brief_from": "title",
+  "brief_from": "abstract",
   "brief_v": 4,
   "cross": false,
   "date": "2026-12-22",
@@ -12163,6 +12164,7 @@
   "why": [
    "nitrate-to-ammonia"
   ],
+  "zh_brief": "该综述聚焦于电化学硝酸盐还原反应（NO3RR）体系，分析了从传统批次反应器到连续流反应器的结构演变，并评估了膜电极组件中离子交换膜在管理离子跨膜和局部pH方面的作用。文章还探讨了脉冲电解等先进操作策略，以及下游原位氨回收系统的集成，旨在克服传质限制并促进NO3RR的工业化。",
   "zh_method": "电化学驱动，不等于床层焦耳热",
   "zh_obj": "电化学硝酸盐还原",
   "zh_title": "用于硝酸盐制氨转化的电化学反应器：理性制造"
