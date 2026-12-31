@@ -10965,11 +10965,11 @@
  },
  "10.1109/ei271793.2026.11830817": {
   "ab_check_v": 2,
-  "ab_result": "not_found",
+  "ab_result": "found",
   "ab_source_checked_at": {
    "Crossref": "2026-12-24",
    "Europe PMC": "2026-12-24",
-   "OpenAlex": "2026-12-24",
+   "OpenAlex": "2026-12-31",
    "Semantic Scholar": "2026-12-24"
   },
   "ab_sources_checked": [
@@ -10978,15 +10978,16 @@
    "OpenAlex",
    "Semantic Scholar"
   ],
-  "ab_try": "2026-12-24",
-  "abstract": "",
+  "ab_try": "2026-12-31",
+  "abstract": "Green ammonia systems must coordinate variable renewable hydrogen production with the relatively stable operating requirements of ammonia synthesis. Constant-load operation improves process stability but increases hydrogen-storage and grid-balancing demand, whereas fully continuous flexibility may overestimate the feasible load-regulation capability of the synthesis unit. To bridge this gap, this paper proposes a multi-period constrained flexible operation strategy for a grid-connected integrated energy system for ammonia production. The operating process of the synthesis unit is represented by discrete steady load levels and model-determined load-transition periods, so that the start time, duration, and operating load of each transition are optimized according to actual supply-demand conditions. The model minimizes the total system cost while coordinating equipment configuration and hourly operation, subject to key constraints including discrete load intervals, minimum load-transition duration, and minimum stable-operation duration after each transition. Simulation results show that the proposed strategy reduces frequent load changes and hydrogen-storage requirements while maintaining favorable economic performance, and alleviates the mismatch between fixed adjustment periods and actual supply-demand conditions, thereby achieving better coordination between system economics and stable ammonia-synthesis operation.",
+  "abstract_source": "OpenAlex",
   "authors": [
    "Runzhang Yang",
    "Lirong Deng",
    "Yang Fu"
   ],
   "brief_by": "glm-4.7-flash",
-  "brief_from": "title",
+  "brief_from": "abstract",
   "brief_v": 4,
   "cross": false,
   "date": "2026-09",
@@ -11007,8 +11008,9 @@
   "via": "Crossref",
   "watch": [],
   "why": [
-   "Ammonia Production"
+   "ammonia synthesis"
   ],
+  "zh_brief": "针对绿氨系统需协调波动可再生能源制氢与氨合成稳定运行需求的问题，提出一种多周期约束灵活性运行策略。该策略通过离散稳态负荷水平和模型确定的负荷过渡期表征合成单元运行过程，优化各过渡阶段的启动时间、持续时间和运行负荷。仿真结果表明，该策略在降低负荷频繁变化和氢气存储需求的同时，实现了系统经济性与稳定氨合成运行的良好协调。",
   "zh_method": "未交代供热方式",
   "zh_obj": "制氨路线未明确",
   "zh_title": "多周期约束灵活性下氨生产的集成能源系统运行策略"
