@@ -11835,6 +11835,78 @@
   "zh_obj": "材料制备/结构调控；涉及碳材料",
   "zh_title": "通过闪蒸焦耳热实现带铸柔性热电薄膜的超快微观结构重构与 3D 渗透网络"
  },
+ "10.20517/cee.2026.10": {
+  "abstract": "Electrocatalytic reductions of nitrate (NO<sub>3</sub><sup>-</sup>) and nitrogen (N<sub>2</sub>) to ammonia (NH<sub>3</sub>) have been extensively studied as a decentralized and sustainable alternative to the Haber-Bosch process. Recent studies have begun to move beyond ammonia synthesis toward the direct construction of value-added nitrogenous chemicals via N–N and S–N bond formation on electrocatalyst surfaces. This shift introduces catalyst-design requirements distinct from those for ammonia production: rather than maximizing *NH<sub>2</sub> hydrogenation and desorption, the catalyst must now accumulate surface *NH<sub>2</sub> intermediates, suppress over-hydrogenation, and enable selective coupling with a second nitrogen- or sulfur-containing species. This Review examines these challenges and the strategies proposed to address them. We begin by analyzing the key branch points within the NO<sub>3</sub><sup>-</sup>/N<sub>2</sub> reduction network where the reaction can be kinetically intercepted to enable N–N coupling (to hydrazine and azo compounds) or S–N coupling (to sulfonamides and related motifs). We then survey catalyst design strategies for each coupling pathway, including active site engineering for selective intermediate stabilization, dual-site synergy for co-adsorption of distinct coupling partners, and tandem catalyst configurations that physically separate *NH<sub>2</sub> generation from the subsequent coupling step. We critically evaluate design principles transferable from the more mature C–N coupling literature for their applicability to N–N and S–N systems. Finally, we identify practical entry points for experimental studies and summarize priorities for catalyst and reactor design.",
+  "authors": [
+   "Yi Hu",
+   "Junxiao Wang",
+   "Zongyao Wang",
+   "Jiangyan Wang",
+   "Jiawei Wan",
+   "Dan Wang"
+  ],
+  "cross": false,
+  "date": "2026-09-28",
+  "doi": "10.20517/cee.2026.10",
+  "first_seen": "2026-12-31T18:47:47Z",
+  "id": "10.20517/cee.2026.10",
+  "kind": "journal",
+  "origin": "日常",
+  "score": 6,
+  "source": "Catalysis, Energy and Environment",
+  "tier": "background",
+  "title": "Expanding electrocatalytic nitrate and N<sub>2</sub> reduction beyond ammonia: N–N and S–N coupling toward value-added products",
+  "top": false,
+  "topics": [
+   "nh3"
+  ],
+  "url": "https://doi.org/10.20517/cee.2026.10",
+  "via": "Crossref",
+  "watch": [],
+  "why": [
+   "ammonia synthesis"
+  ],
+  "zh_method": "电化学驱动，不等于床层焦耳热",
+  "zh_obj": "电化学硝酸盐还原"
+ },
+ "10.20517/cee.2026.13": {
+  "abstract": "Sustainable ammonia production under ambient conditions is a potential alternative to the fossil-fuel-dependent and CO<sub>2</sub>-intensive Haber-Bosch route. However, the practical realization of such routes is impeded by the scarcity of catalysts capable of delivering high activity, selectivity, and durability simultaneously. Graphdiyne (GDY), a two-dimensional carbon allotrope with an intrinsically heterogeneous sp/sp<sup>2</sup>-hybridized framework, has emerged as a transformative active platform to address this challenge. GDY offers unique advantages that are particularly beneficial for nitrogen fixation; for example, the noninteger charge transfer between GDY and metal atoms can stabilize unconventional zero-valent metal atoms and modulate their d-band centers for optimal N<sub>2</sub>/NO<sub>x</sub> activation. The natural alkyne-rich pore structure facilitates the assembly of active species from single atoms to clusters, maximizing site utilization and preventing aggregation. This review provides a focused and systematic analysis of GDY-based catalysts for ammonia synthesis. The design principles, including electronic modulation, spatial confinement, and interfacial synergy, that govern the construction of high-performance GDY catalysts are introduced. The applications of the catalysts in both the nitrogen reduction reaction (NRR) and nitrate reduction reaction (NtRR) are then critically discussed, with particular emphasis on the mechanistic origins of enhanced activity and suppressed competing reactions. Finally, the key challenges that remain in this field are identified, and future research directions are proposed to guide the development of GDY-based catalysts toward practical and sustainable ammonia production.",
+  "authors": [
+   "Shitong Wang",
+   "Guanda Wang",
+   "Hongji Xiao",
+   "Haibo Wu",
+   "Yurui Xue"
+  ],
+  "brief_by": "glm-4-flash-250414",
+  "brief_from": "abstract",
+  "brief_v": 4,
+  "cross": false,
+  "date": "2026-09-24",
+  "doi": "10.20517/cee.2026.13",
+  "first_seen": "2026-12-31T18:47:47Z",
+  "id": "10.20517/cee.2026.13",
+  "kind": "journal",
+  "origin": "日常",
+  "score": 28,
+  "source": "Catalysis, Energy and Environment",
+  "tier": "direct",
+  "title": "Beyond the Haber-Bosch process: graphdiyne as an active platform for sustainable ammonia synthesis",
+  "top": false,
+  "topics": [
+   "nh3"
+  ],
+  "url": "https://doi.org/10.20517/cee.2026.13",
+  "via": "Crossref",
+  "watch": [],
+  "why": [
+   "ammonia synthesis"
+  ],
+  "zh_brief": "以图炔（GDY）为活性平台，通过非整数电荷转移稳定零价金属原子，并调节其 d 带中心以优化 N2/NOx 活化，同时利用富含炔的孔结构促进单原子到团簇的活性物种组装，实现高效氨合成。该综述系统分析了基于图炔的催化剂在氮还原反应（NRR）和硝酸盐还原反应（NtRR）中的应用，重点讨论了增强活性和抑制竞争反应的机理起源，并提出了未来研究方向。",
+  "zh_method": "未交代供热方式",
+  "zh_obj": "N₂/H₂气相合成氨",
+  "zh_title": "超越哈伯-博施过程：图炔作为可持续氨合成的活性平台"
+ },
  "10.21203/rs.3.rs-10743549/v1": {
   "abstract": "Abstract The continuous accumulation of nitrate (NO 3 – ) in aquatic ecosystems poses severe challenges to ecological balance and human health. As a green, pollution-free process, electrochemical nitrate reduction (NO 3 RR) exhibits extremely high application potential. However, the popularization of this method is constrained by the complex synthesis process, high cost and low stability of electrode materials. Here, We synthesized manganese-copper heterojunction electrode materials via the one-step electrodeposition method. The Faradaic efficiency of Mn-Cu/NF for the electrocatalytic reduction of nitrate to ammonia reaches as high as 94% at − 0.4 V, with an ammonia production rate up to 0.82 mg h⁻ 1 cm⁻ 2 . Subsequent conditional experiments and tests demonstrate that the constructed heterojunction not only increases the electrochemically active surface area of Mn-Cu/NF, but also enhances its capacity for water dissociation and proton transport, thereby promoting the generation of hydrogen radicals and ultimately improving its NO 3 RR performance. This work provides insights for the development of NO 3 RR electrode materials with simple synthesis methods, low cost and high efficiency.",
   "authors": [

@@ -413,6 +413,42 @@
   "zh_obj": "电化学硝酸盐还原",
   "zh_title": "压电调控电催化硝酸盐还原中界面*NO氢化"
  },
+ "10.1002/adfm.80559": {
+  "abstract": "ABSTRACT Electrochemical nitrate reduction to ammonia (NO 3 − RR) holds promise for sustainable ammonia (NH 3 ) synthesis and wastewater remediation. Copper (Cu) complex‐based catalysts have attracted significant attention owing to their systematically tunable active sites and precise structure‐activity relations, but their efficiency is fundamentally constrained by the sluggish supply of active hydrogen (*H) from interfacial water dissociation. Herein, we design a Cu‐dithiobiuret (CuDTB) complex integrated with metallic Pd on Ti 3 C 2 MXene. The as‐derived hybrid catalyst delivers an NH 3 yield rate of 127.3 mg h −1 cm −2 (normalized to the electrochemical surface area) and a Faradaic efficiency of 97.7% at −0.85 V vs. the reversible hydrogen electrode, with negligible degradation over 192 h of continuous operation. Mechanistic investigations reveal that the Cu centers of CuDTB function as an efficient site for NO 3 − chemisorption, while the amine groups at the outer sphere of the complex, together with the MXene surface, disrupt the rigid hydrogen‐bonding network of interfacial water to promote the emergence of free H 2 O. This reshaped interfacial water microenvironment promotes water dissociation and *H generation on Pd sites, accompanies enhanced NO 3 − ‐to‐NH 3 conversion in ternary catalyst. These mechanistic insights pave the way for the rational design of electrocatalytic interfaces through the hierarchical regulation of interfacial water configurations.",
+  "authors": [
+   "Xue‐Bo Liu",
+   "Zhao Qi",
+   "Xiao‐Bin Ye",
+   "Feng Zhang",
+   "Wei Hua",
+   "Lai‐Man Luo",
+   "Jing‐Hui He",
+   "Jiong Wang"
+  ],
+  "cross": false,
+  "date": "2026-12-31",
+  "doi": "10.1002/adfm.80559",
+  "first_seen": "2026-12-31T18:47:47Z",
+  "id": "10.1002/adfm.80559",
+  "kind": "journal",
+  "origin": "日常",
+  "score": 9,
+  "source": "Advanced Functional Materials",
+  "tier": "background",
+  "title": "Steering Interfacial Water for Enhanced Active Hydrogen Supply Toward Ammonia Electrosynthesis",
+  "top": false,
+  "topics": [
+   "nh3"
+  ],
+  "url": "https://doi.org/10.1002/adfm.80559",
+  "via": "Crossref",
+  "watch": [],
+  "why": [
+   "nitrate reduction"
+  ],
+  "zh_method": "电化学驱动，不等于床层焦耳热",
+  "zh_obj": "电化学硝酸盐还原"
+ },
  "10.1002/adma.75935": {
   "abstract": "ABSTRACT Plasma‐electrocatalytic tandem synthesis offers a promising mild route to NH 3 from air and water, yet efficient operation requires simultaneous rapid electron transport, interfacial water activation, and selective hydrogenation of NO x − intermediates. Here, a conductive‐active support synergy is realized by embedding highly dispersed Cu species within a CrO x framework on electrospun carbon nanofibers (CuCrO x /CNFs). The continuous CNF scaffold provides efficient electron‐transport pathways, while the local Cu‐CrO x environment couples interfacial water regulation with nitrogen‐intermediate conversion. Structural analyses support the incorporation of predominantly O‐coordinated, highly dispersed Cu species into CrO x . CuCrO x /CNFs delivers an NH 3 Faradaic efficiency of ≈97% and a production rate of ≈89.25 mg cm −2 h −1 at −0.9 V (vs. RHE) for NO 2 − reduction. Potential‐dependent in situ infrared spectroscopy reveals enrichment of strongly hydrogen‐bonded interfacial water under cathodic polarization. Differential electrochemical mass spectrometry and density functional theory calculations indicate that the Cu─CrO x structure facilitates surface *H generation and lowers the thermodynamic requirement for the *NO → *HNO step. Using an authentic plasma‐derived NO x − absorbate, the catalyst maintains a Faradaic efficiency above 90% and a production rate of ≈100 mg cm −2 h −1 at 1 A cm −2 for 7 d. Recovery of NH 3 /NH 4 Cl and techno‐economic analysis highlight the potential of this process.",
   "authors": [
@@ -908,6 +944,53 @@
   "zh_obj": "氨硼烷水解",
   "zh_title": "通过 N-杂芳烃的转移氢化合成饱和 N-杂环"
  },
+ "10.1002/advs.79518": {
+  "abstract": "ABSTRACT Electrocatalytic nitrate reduction reaction (NO 3 RR) enables simultaneous nitrate wastewater remediation and green ammonia production, yet the trade‐off between ammonia yield and selectivity still limits its practical application. Herein, we report a self‐supported nanoporous Cu 2 O@CuCoCrSi fabricated via dealloying of a multicomponent alloy Cu‐Co‐Cr‐Si microwire. Cu 2 O@CuCoCrSi exhibits exceptional NO 3 RR performance, achieving a high NH 3 yield rate of 11.22 mmol h −1 cm −2 at ‐0.5 V vs. RHE and an NH 3 Faradaic efficiency above 80% at both ‐0.3 and ‐0.4 V vs. RHE. In situ spectroscopy and DFT calculations reveal that the synergistic effect of multicomponent alloying and nanoporous defect induced Turing‐pattern strain modulates the adsorption of reaction intermediates and lowers the reaction free‐energy increase for *NO hydrogenation to *NOH. Furthermore, a practical NH 3 recovery system successfully converts nitrate into valuable NH 4 Cl, demonstrating a viable “waste‐to‐wealth” strategy. This work provides a novel design paradigm for high‐performance electrocatalysts, advancing the sustainable production of green ammonia.",
+  "authors": [
+   "Wen Jiang",
+   "Shuang‐Qin Chen",
+   "Xiaochan Wu",
+   "Chaoqun Pei",
+   "Zhen Peng",
+   "Mingyuan Yu",
+   "Xindong Zhu",
+   "Qichao Lu",
+   "Hailong Peng",
+   "Cheng Zhan",
+   "Ruohan Yu",
+   "Tao Feng",
+   "Erjun Kan",
+   "Si Lan"
+  ],
+  "brief_by": "glm-4-flash-250414",
+  "brief_from": "abstract",
+  "brief_v": 4,
+  "cross": false,
+  "date": "2026-12-31",
+  "doi": "10.1002/advs.79518",
+  "first_seen": "2026-12-31T18:47:47Z",
+  "id": "10.1002/advs.79518",
+  "kind": "journal",
+  "origin": "日常",
+  "score": 9,
+  "source": "Advanced Science",
+  "tier": "background",
+  "title": "Nanoporous Cu 2 O@Cu‐Co‐Cr‐Si for Highly Efficient Electrochemical Nitrate Reduction to Ammonia",
+  "top": false,
+  "topics": [
+   "nh3"
+  ],
+  "url": "https://doi.org/10.1002/advs.79518",
+  "via": "Crossref",
+  "watch": [],
+  "why": [
+   "ammonia production"
+  ],
+  "zh_brief": "通过多组分合金 Cu-Co-Cr-Si 微线脱合金制备自支撑多孔 Cu2O@CuCoCrSi 催化剂，在 -0.5 V vs. RHE 下 NH 3 产率速率为 11.22 mmol h −1 cm −2，-0.3 和 -0.4 V vs. RHE 下 NH 3 法拉第效率高于 80%。多组分合金化和多孔缺陷诱导的 Turing 图案应变协同效应调节反应中间体吸附并降低 *NO 加氢为 *NOH 的反应自由能增加。成功将硝酸盐转化为 NH4Cl，展示“废物变财富”策略。",
+  "zh_method": "电化学驱动，不等于床层焦耳热",
+  "zh_obj": "电化学硝酸盐还原",
+  "zh_title": "多孔 Cu2O@Cu-Co-Cr-Si 用于高效电化学硝酸盐还原为氨"
+ },
  "10.1002/aenm.71858": {
   "abstract": "Interfacial hydrogen spillover and reverse hydrogen spillover bypasses conventional localized scaling relations by spatiotemporally decoupling H * generation from consumption. Using the “Source-Pump-Channel-Sink” framework and thermodynamic and kinetic descriptors, this review examines how interfacial hydrogen transfer can be regulated. This orchestration maximizes atom economy to drive oriented contaminant transformation, accelerating resource-recovering sustainability. ABSTRACT Electrochemical reduction offers a promising strategy for sustainable wastewater treatment and resource recovery. However, the practical efficiency is constrained by kinetic and spatial mismatches among the generation, interfacial transport, and consumption of surface-adsorbed atomic hydrogen ( H *). Hydrogen spillover and reverse hydrogen spillover provide an effective avenue to break these linear scaling limitations by decoupling donor-site H * formation from acceptor-site hydrogenation. This review examines the thermodynamic and kinetic descriptors governing hydrogen generation, transfer, and utilization. The “Source-Pump-Channel-Sink” (SPCS) cooperative framework is proposed to quantitatively describe flux transport and provide testable criteria for evaluating the role of each functional domain. Furthermore, characterization methodologies, including operando spectroscopy, electrochemical measurements, isotope experiments, spatially resolved methods, and multiscale calculations, are critically organized into an evidence hierarchy to demarcate intersite H * migration from localized proton-coupled electron transfer, solvent-mediated proton relays, and bifunctional catalysis. Representative applications across nitrate valorization, dehalogenation, metal-nitrate batteries, and organic upcycling are benchmarked, with emphasis on real-wastewater matrix resilience, downstream product separation, and techno-economic sustainability. Finally, strategic priorities are outlined for sub-nanometer operando visualization, dynamic electrified-interface modeling, and data-driven autonomous catalyst design. This review provides insights into H * chemistry and guides the development of electrocatalytic strategies for sustainable wastewater treatment and resource recovery.",
   "authors": [
@@ -1068,6 +1151,47 @@
   "zh_brief": "氟取代二炔上的铂纳米颗粒耦合氮活化与锂离子传输，支持电压间隙为0.62 V且稳定循环超过300小时的锂-氮电池。原位拉曼光谱显示放电和充电过程中吸附的Li_x N_y中间体可逆转化为晶体Li_3 N，弛豫时间分析表明Li_3 N的形成建立了离子导电界面网络。密度泛函理论计算显示Pt–FGDY界面增强了N_2吸附并降低了分步锂化的自由能惩罚。",
   "zh_method": "电化学驱动，不等于床层焦耳热",
   "zh_obj": "电化学氮还原"
+ },
+ "10.1002/anie-26-26478": {
+  "abstract": "Amorphous CeO x nanoconfinement simultaneously stabilizes Cu + sites to facilitate *NOH formation and establishes a dynamic interfacial *CO reservoir that prolongs *CO retention, thereby synchronizing C- and N-derived intermediates for interfacial C─N coupling and efficient urea electrosynthesis. ABSTRACT Electrochemical coupling of CO 2 and nitrate (NO 3 − ) enables sustainable urea synthesis under ambient conditions, yet selective C─N bond construction remains limited by the asynchronous evolution of C- and N-derived intermediates. In Cu-based catalysts, this kinetic mismatch is aggravated by the reductive instability of Cu + sites and the insufficient temporal availability of *CO intermediate. Here, we engineer Cu 2 O nanocubes with an ultrathin amorphous CeO x overlayer that functions as a redox-active interfacial regulator, simultaneously stabilizing the Cu + working-state and establishing a dynamic interfacial *CO reservoir that sustains *CO availability. In situ spectroscopic investigations reveal that CeO x nanoconfinement suppresses cathodic reconstruction of Cu 2 O and prolongs interfacial *CO residence, thereby enhancing the temporal overlap of coupling intermediates at spatial proximity. Density functional theory calculations further demonstrate that CeO x -induced interfacial charge redistribution enables spatially differentiated activation of CO 2 and NO 3 − , facilitates generation of coupling-competent *CO and *NOH, and renders initial C─N bond formation thermodynamically favorable. Consequently, the optimized Cu 2 O NCs@CeOx-2.0% catalyst delivers an outstanding urea yield rate of 349.6 ± 20.0 mmol g cat −1 h −1 with a Faradaic efficiency of 44.5% ± 1.8% at −0.7 V (vs. RHE) in a flow cell. This work establishes amorphous oxide nanoconfinement as an interfacial synchronization strategy for urea electrosynthesis.",
+  "authors": [
+   "Hui Xu",
+   "Shengbo Zhang",
+   "Yaqian Xin",
+   "Zhengguo Qu",
+   "Zhixian Mao",
+   "Huajie Yin",
+   "Yunxia Zhang",
+   "Guozhong Wang",
+   "Haimin Zhang",
+   "Huijun Zhao"
+  ],
+  "brief_by": "glm-4-flash-250414",
+  "brief_from": "abstract",
+  "brief_v": 4,
+  "cross": false,
+  "date": "2026-12-30",
+  "doi": "10.1002/anie-26-26478",
+  "first_seen": "2026-12-31T18:47:47Z",
+  "id": "10.1002/anie-26-26478",
+  "kind": "journal",
+  "origin": "日常",
+  "score": 10,
+  "source": "Angewandte Chemie",
+  "tier": "background",
+  "title": "Dynamic Interfacial *CO Reservoir Enables Synchronized C─N Coupling for Efficient Urea Electrosynthesis",
+  "top": true,
+  "topics": [
+   "nh3"
+  ],
+  "url": "https://doi.org/10.1002/anie-26-26478",
+  "via": "RSS·Angewandte Chemie",
+  "watch": [],
+  "why": [],
+  "zh_brief": "通过 Cu2O 纳米立方体与超薄非晶 CeOx 过层结构，同时稳定 Cu+ 位点和建立动态界面 CO 储池，延长 CO 留存时间，同步 C 和 N 衍生的中间体，实现界面 C-N 偶联和高效尿素电合成。优化后的 Cu2O NCs@CeOx-2.0% 催化剂在 -0.7 V (vs. RHE) 下尿素产率速率为 349.6 ± 20.0 mmol g cat −1 h −1，法拉第效率为 44.5% ± 1.8%。",
+  "zh_method": "电化学驱动，不等于床层焦耳热",
+  "zh_obj": "电化学硝酸盐还原",
+  "zh_title": "动态界面 CO 储池实现同步 C-N 偶联以高效尿素电合成"
  },
  "10.1002/anie.1406701": {
   "abstract": "Electrochemical nitrate reduction reaction (NO 3 RR) for ammonia (NH 3) synthesis offers a sustainable ambient route but suffers from a complex proton‐coupled electron transfer (PCET) process with severe hydrogen evolution reaction (HER) competition. Conventional Cu catalysts favor NO 3 − adsorption and suppress HER, yet are limited by the insufficient proton transfer especially under alkaline conditions. Herein, we report an anti‐deprotonation microenvironment regulation strategy to boost proton transfer for efficient NO 3 RR by constructing Cu and Co single‐atom sites on a sulfonated lignin‐functionalized polyaniline (SL‐PANI) support (CuCo/SL‐PANI). By incorporating SL, SL‐PANI maintains a protonated structure in 1 M KOH, ensuring efficient proton hopping between single‐atom sites. Additionally, SL optimizes the coordination environment of single‐atom sites, thereby lowering the energy barrier for the key *NO to *NOH protonation step. Meanwhile, SL acts synergistically with the Co‐N 2 O 2 site to provide sufficient protons for the hydrogenation process. Consequently, the CuCo/SL‐PANI achieves a maximum NH 3 yield rate of 89.33 mg h −1 cm −2 under industry‐relevant current densities and operated stably for 100 h in flow cells, outperforming most state‐of‐the‐art catalysts. This work establishes an ideal solution for proton transfer enhancement of complex PCET electrocatalytic processes and emphasizes the significant potential of biomass like lignin in the regulation of catalyst performance.",
@@ -1864,6 +1988,47 @@
   "zh_method": "未交代供热方式",
   "zh_obj": "其他催化反应"
  },
+ "10.1002/cctc.71255": {
+  "abstract": "The electrocatalytic nitrate reduction reaction (NO 3 RR) offers a sustainable pathway for green ammonia synthesis and nitrate pollutant remediation. However, NO 3 RR involves complex pathways with multiple intermediates, typically resulting in sluggish catalytic kinetics. In this work, we report a nanoporous Cu‐loaded Co 2 P (np‐Cu/Co 2 P) heterostructure catalyst that achieves an ammonia yield rate of 15.66 mg h −1 cm −2 with a Faradaic efficiency (FE) of 96.9% at −0.2 V versus the reversible hydrogen electrode (RHE). In situ spectroscopic analysis reveals that Cu loading modulates the surface electronic structure of Co 2 P, promotes the conversion of *NO 2 intermediates and improves the interfacial water structure, optimizing the supply of active hydrogen (*H) for the hydrogenation of nitrogen intermediates. This work provides a strategy for designing efficient NO 3 RR catalysts via heterostructure engineering.",
+  "authors": [
+   "Chaojie Zhang",
+   "Zhonghui Gao",
+   "Yanqin Liang",
+   "Hui Jiang",
+   "Zhaoyang Li",
+   "Zhenduo Cui",
+   "Shengli Zhu",
+   "Wence Xu"
+  ],
+  "brief_by": "glm-4-flash-250414",
+  "brief_from": "abstract",
+  "brief_v": 4,
+  "cross": false,
+  "date": "2026-12-30",
+  "doi": "10.1002/cctc.71255",
+  "first_seen": "2026-12-31T18:47:47Z",
+  "id": "10.1002/cctc.71255",
+  "kind": "journal",
+  "origin": "日常",
+  "score": 9,
+  "source": "ChemCatChem",
+  "tier": "background",
+  "title": "Enhanced Nitrate Reduction Reaction Over Nanoporous Cu/Co 2 P Heterostructure",
+  "top": false,
+  "topics": [
+   "nh3"
+  ],
+  "url": "https://doi.org/10.1002/cctc.71255",
+  "via": "OpenAlex",
+  "watch": [],
+  "why": [
+   "ammonia synthesis"
+  ],
+  "zh_brief": "np-Cu/Co2P 异质结构催化剂在 -0.2 V vs. RHE 下实现 15.66 mg h −1 cm −2 的 NH 3 产率率和 96.9% 的法拉第效率。Cu 负载调节 Co2P 表面电子结构，促进 *NO2 转换并改善界面水结构，优化活性氢 (*H) 供应以氢化氮中间体。该工作提供通过异质结构工程设计高效 NO 3 RR 催化剂的战略。",
+  "zh_method": "电化学驱动，不等于床层焦耳热",
+  "zh_obj": "电化学硝酸盐还原；涉及Fe/铁体系",
+  "zh_title": "纳米多孔 Cu/Co2P 异质结构增强硝酸盐还原反应"
+ },
  "10.1002/ceat.70361": {
   "abstract": "ABSTRACT Ammonia is a potential source of CO 2 ‐free H 2 . Developing highly efficient and cost‐effective catalysts for ammonia decomposition to generate CO 2 ‐free H 2 is essential. In this study, CeO 2 was impregnated on γ‐Al 2 O 3 to prepare CeO 2 /γ‐Al 2 O 3 supports, which were impregnated with 1 wt% Ru. Ru/CeO 2 /Al 2 O 3 catalysts with Ce/Al molar ratios 0.5 and 1.0 presented the highest ammonia decomposition efficiency at 450°C, comparable to the pure CeO 2 ‐supported catalyst. Similar structural/physical characteristics of the catalysts with Ce/Al molar ratios 0.5 and 1.0 were considered a plausible reason for comparable ammonia decomposition activity to that attained for Ru/CeO 2 . The presence of low‐cost γ‐Al 2 O 3 in excess decreases the overall cost of the catalyst.",
   "authors": [
@@ -2377,6 +2542,49 @@
   "zh_method": "电化学驱动，不等于床层焦耳热",
   "zh_obj": "等离子体制氨",
   "zh_title": "等离子体驱动空气制氨：通过NOx-中间体的平衡生成与消耗"
+ },
+ "10.1002/rar2.70801": {
+  "abstract": "ABSTRACT The nitrate reduction reaction (NitRR) has emerged as a promising alternative to the energy‐intensive and greenhouse gas‐polluting Haber‐Bosch process. The NitRR process involves multiple proton‐electron coupling steps; however, the insufficient supply of active hydrogen (*H) and the slow kinetics at low working potentials result in poor selectivity toward ammonia production. Herein, we report the design of a core–shell catalyst comprising a semi‐amorphous ZnS encapsulating a spinel‐type core (ZnS@V Zn ‐ZFAO). The formation of the semi‐amorphous ZnS shell promotes the generation of *H and induces significant internal stress within the spinel core, while the spillover of *H from ZnS to the core modulates the surface electronic structure, thereby enhancing the catalytic kinetics of nitrate reduction. The prepared ZnS@V Zn ‐ZFAO exhibits a high Faradaic efficiency (97.01%) and a high NH 3 yield rate (30.6 mg h −1 mg cat. −1 ). An electrolytic cell based on ZnS@V Zn ‐ZFAO, integrating the nitrate reduction reaction with zinc oxidation, can deliver an output voltage of up to 1.47 V while achieving a Faradaic efficiency for NH 3 of 83.5% at a current density of −10 mA cm −2 .",
+  "authors": [
+   "Xue Wang",
+   "Xianli Jia",
+   "Shichang Xu",
+   "Sigeng Chen",
+   "Lu‐Kang Zhao",
+   "Xuan‐Wen Gao",
+   "Dong‐Run Yang",
+   "Qinfen Gu",
+   "Zhaomeng Liu",
+   "Wen‐Bin Luo"
+  ],
+  "brief_by": "glm-4-flash-250414",
+  "brief_from": "abstract",
+  "brief_v": 4,
+  "cross": false,
+  "date": "2026-12-30",
+  "doi": "10.1002/rar2.70801",
+  "first_seen": "2026-12-31T18:47:47Z",
+  "id": "10.1002/rar2.70801",
+  "kind": "journal",
+  "origin": "日常",
+  "score": 9,
+  "source": "Rare Metals",
+  "tier": "background",
+  "title": "Sulfur‐Induced ZnS‐Encapsulated Spinel Enabling Hydrogen Spillover for Nitrate Reduction to Ammonia",
+  "top": false,
+  "topics": [
+   "nh3"
+  ],
+  "url": "https://doi.org/10.1002/rar2.70801",
+  "via": "Crossref",
+  "watch": [],
+  "why": [
+   "Haber-Bosch"
+  ],
+  "zh_brief": "设计 ZnS 包裹的尖晶石型核（ZnS@V Zn ‐ZFAO）催化剂，ZnS 壳层促进 *H 生成并诱导尖晶石核内部应力，而 *H 从 ZnS 溢流到核调节表面电子结构，增强硝酸盐还原催化动力学。ZnS@V Zn ‐ZFAO 表现出 97.01% 的法拉第效率和 30.6 mg h −1 mg cat. −1 的 NH 3 产率率。基于 ZnS@V Zn ‐ZFAO 的电解池，结合硝酸盐还原反应和锌氧化，输出电压高达 1.47 V，NH 3 法拉第效率为 83.5% (电流密度 -10 mA cm −2)。",
+  "zh_method": "未交代供热方式",
+  "zh_obj": "制氨路线未明确",
+  "zh_title": "硫诱导的 ZnS 包裹尖晶石实现氢溢流以硝酸盐还原为氨"
  },
  "10.1002/smll.77000": {
   "abstract": "2D Mo- and W-based MXenes and MBenes are promising noble-metal-free catalysts for nitrate-to-ammonia conversion, yet their synthesis is hindered by conventional Lewis acidic molten salt etching. Such melts have weak oxidizing power to only remove interlayer A atoms and fail to oxidize high-redox-potential Mo/W metal sublattices, yielding substituted MAX phases or metal carbides/borides rather than surface-terminated 2D nanosheets. Here, we establish a universal thermodynamic rule that M-sublattice oxidation is mandatory for the topological transformation of MAX/MAB precursors into MXenes/MBenes, and develop a vapor-phase nonmetal halide etching strategy to overcome this long-standing bottleneck. High-potential gaseous etchants including CCl4, sulfur chlorides and selenium chlorides supply sufficient redox strength to eliminate A-layer atoms and tune Mo/W valence states, producing a library of Mo-based 2D materials with precisely controlled -Cl, -S and -Se terminations that can be exfoliated into stable few-layer colloidal sheets. XPS verifies electron-deficient Mo active sites formed after gas etching. With modulated Mo electronic structures and sulfur functionalization, Fe-alloyed MBenes deliver remarkable activity and cycling stability for electron-beam-driven nitrate reduction. This redox-potential-directed vapor etching provides a predictive route toward inaccessible Mo/W layered materials and expands the compositional space of 2D transition-metal carbides and borides for catalysis and energy applications.",
@@ -6934,6 +7142,45 @@
   "zh_method": "焦耳热用于制备",
   "zh_obj": "材料制备/结构调控",
   "zh_title": "闪蒸焦耳热耦合水热升级处理抛光粉末废料中的 Al/Si 富余浸出残渣制备 NaA 分子筛用于高效重金属去除"
+ },
+ "10.1016/j.jhazmat.2026.144669": {
+  "abstract": "The fate of riverine reactive nitrogen depends on its partitioning between oxidative and reductive transformation pathways, yet conventional approaches based on ammonium (NH4+) and nitrate (NO3-) may obscure pathway linkages at short-lived intermediates. Here, we developed a nitrite (NO2-)-centered, sample-resolved Bayesian multi-isotope mass-balance model to quantify the relative contributions of four NO2- production and consumption pathways in an urban river network. Despite oxygenated bulk water, NO2- was detected at most sites, and its isotope signatures showed a distinct pattern relative to NH4+ and NO3-. Model results revealed asymmetric partitioning: ammonia oxidation dominated NO2- production over nitrate reduction (66.7% vs. 33.3%), whereas nitrite reduction dominated consumption over nitrite oxidation (57.0% vs. 43.0%). The relative dominance of ammonia oxidation was negatively associated with dissolved oxygen, while that of nitrite reduction was negatively associated with NO3- concentration and protein-like C2 fluorescence intensity. By accounting for uncertainty in isotope fractionation, the framework quantifies both the contributions of individual pathways and the uncertainty in those estimates. The resulting source-sink pattern suggests that, even in oxygenated river water, nitrogen supplied by ammonia oxidation may enter reductive pathways before complete oxidation to NO3-, providing a potential route to N2O formation.",
+  "authors": [
+   "Xinqi Cai",
+   "Yingjie Cao",
+   "Lianlian Luo",
+   "Xinyu Shi",
+   "Jiawen Zeng",
+   "Yingxue Xuan"
+  ],
+  "brief_by": "glm-4-flash-250414",
+  "brief_from": "abstract",
+  "brief_v": 4,
+  "cross": false,
+  "date": "2026-12-29",
+  "doi": "10.1016/j.jhazmat.2026.144669",
+  "first_seen": "2026-12-31T18:47:47Z",
+  "id": "10.1016/j.jhazmat.2026.144669",
+  "kind": "journal",
+  "origin": "日常",
+  "score": 6,
+  "source": "Journal of Hazardous Materials",
+  "tier": "background",
+  "title": "Asymmetric source-sink partitioning reveals nitrite as a key intermediate linking ammonia oxidation and reductive nitrogen transformation in urban rivers",
+  "top": false,
+  "topics": [
+   "nh3"
+  ],
+  "url": "https://doi.org/10.1016/j.jhazmat.2026.144669",
+  "via": "Crossref",
+  "watch": [],
+  "why": [
+   "nitrate reduction"
+  ],
+  "zh_brief": "研究对象为城市河流中的活性氮转化，关键方法为开发基于亚硝酸盐（NO2-）的样本解析贝叶斯多同位素质量平衡模型，量化四种亚硝酸盐产生和消耗途径的贡献。结果显示氨氧化主导亚硝酸盐产生（66.7% vs. 33.3%硝酸还原），亚硝酸盐还原主导消耗（57.0% vs. 43.0%亚硝酸盐氧化）。氨氧化相对主导性与溶解氧负相关，亚硝酸盐还原相对主导性与硝酸浓度和蛋白质类C2荧光强度负相关。框架量化了各途径贡献及其不确定性，表明即使在富氧河水中，氨氧化提供的氮也可能在完全氧化为硝酸前进入还原途径，为N2O形成提供潜在路径。",
+  "zh_method": "未交代供热方式",
+  "zh_obj": "其他催化反应",
+  "zh_title": "不对称源汇分配揭示亚硝酸盐作为连接氨氧化和还原氮转化的关键中间体在城市河流中的命运"
  },
  "10.1016/j.jhazmat.2026.144674": {
   "ab_check_v": 2,
