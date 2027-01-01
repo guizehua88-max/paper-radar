@@ -43,17 +43,6 @@
  "cloud_imported": "2026-10-28T22:01:44Z",
  "history": [
   {
-   "at": "2026-12-02T09:02:35Z",
-   "errors": {
-    "arXiv": "FetchError: HTTP 403 @ https://export.arxiv.org/api/query?search_query=abs%3A%22atomic+layer+deposition%22+AND+%28abs%3Acatalyst+OR+abs%3Acatalysis+OR+a",
-    "补摘要": "部分请求失败（其余正常）：Semantic Scholar、Europe PMC"
-   },
-   "new": 5,
-   "push": [
-    "serverchan:ok"
-   ]
-  },
-  {
    "at": "2026-12-02T18:12:36Z",
    "errors": {
     "OpenAlex": "本次停用：HTTP 429（日常检索第 1 次）",
@@ -715,11 +704,21 @@
    "push": [
     "serverchan:ok"
    ]
+  },
+  {
+   "at": "2027-01-01T03:46:04Z",
+   "errors": {
+    "补摘要": "部分请求失败（其余正常）：Semantic Scholar"
+   },
+   "new": 1,
+   "push": [
+    "serverchan:ok"
+   ]
   }
  ],
  "initialized": true,
  "last_daily_status": {
-  "at": "2026-12-31T18:47:47Z",
+  "at": "2027-01-01T03:46:04Z",
   "push": [
    "serverchan:ok"
   ],
@@ -728,13 +727,13 @@
     "calls": 20,
     "err": "",
     "fails": 0,
-    "n": 1189
+    "n": 1109
    },
    "OpenAlex": {
     "calls": 12,
     "err": "",
     "fails": 0,
-    "n": 30
+    "n": 28
    },
    "RSS · Advanced Energy Materials": {
     "calls": 1,
@@ -776,7 +775,7 @@
     "calls": 1,
     "err": "",
     "fails": 0,
-    "n": 71
+    "n": 72
    },
    "RSS · Nature": {
     "calls": 1,
@@ -866,17 +865,17 @@
     "calls": 1,
     "err": "部分请求失败（其余正常）：Semantic Scholar",
     "fails": 0,
-    "n": 189
+    "n": 183
    }
   },
-  "中文简介": "新写 6 篇",
-  "新增相关": 8,
+  "中文简介": "新写 0 篇",
+  "新增相关": 1,
   "模式": "日常",
-  "补摘要": "189/489",
+  "补摘要": "183/477",
   "达到推送标准": 1
  },
- "last_push_at": "2026-12-31T18:47:47Z",
- "last_run": "2026-12-31T18:47:47Z",
+ "last_push_at": "2027-01-01T03:46:04Z",
+ "last_run": "2027-01-01T03:46:04Z",
  "rebackfill": {
   "done": [
    "2024-01",
