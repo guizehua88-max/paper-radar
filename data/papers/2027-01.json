@@ -49,5 +49,45 @@
   "zh_method": "未交代供热方式",
   "zh_obj": "制氨路线未明确",
   "zh_title": "氢释放和用于温和条件下合成氨的 NaH/C 纳米复合材料催化性能"
+ },
+ "10.1021/acsanm.6c05268": {
+  "abstract": "Abstract The electrocatalytic nitrate reduction reaction (NO3−RR) offers a sustainable route for ammonia synthesis, yet it is hindered by complex multi-step electron/proton transfer kinetics and competing hydrogen evolution. Herein, we report a nanostructured Cu(OH)2−Cu/NiPx composite catalyst fabricated via an electrodeposition−phosphidation method, which integrates the nitrate-enriching and initial activation function of Cu(OH)2 with the superior hydrogenation capability of NiPx. The partial in situ reduction of Cu(OH)2 generates metallic Cu, which serves as an electron-conducting bridge that enhances interfacial charge transfer and synergistic catalysis. Benefiting from this nanoscale tandem structure and the abundant nanointerfaces, the catalyst achieved a high NH3 yield of 1.45 mmol h−1 cm−2, a selectivity of 93.23%, a Faradaic efficiency of 98.05%, and a NO3− removal rate of 46.05% with performance significantly superior to that of most NO3−RR electrocatalysts reported to date. This work presents a facile and scalable strategy for constructing efficient tandem catalysts, and the compartmentalized “adsorption-activation and hydrogenation-conversion” mechanism offers insights into the rational design of multi-functional electrocatalytic systems for sustainable ammonia production.",
+  "authors": [
+   "Siyu Zhang",
+   "Dandan Wu",
+   "Yue Huang",
+   "Xiaowei Xu",
+   "Wenjie Yu",
+   "Shufang Chang",
+   "Runping Jia"
+  ],
+  "brief_by": "glm-4.7-flash",
+  "brief_from": "abstract",
+  "brief_v": 4,
+  "cross": false,
+  "date": "2027-01-01",
+  "doi": "10.1021/acsanm.6c05268",
+  "first_seen": "2027-01-01T18:52:35Z",
+  "id": "10.1021/acsanm.6c05268",
+  "kind": "journal",
+  "origin": "日常",
+  "score": 9,
+  "source": "ACS Applied Nano Materials",
+  "tier": "background",
+  "title": "Nanoheterostructured Cu(OH)2−Cu/NiPx Tandem Electrocatalyst for the Reduction of Nitrate to Ammonia",
+  "top": false,
+  "topics": [
+   "nh3"
+  ],
+  "url": "https://doi.org/10.1021/acsanm.6c05268",
+  "via": "Crossref",
+  "watch": [],
+  "why": [
+   "ammonia synthesis"
+  ],
+  "zh_brief": "本研究报道了一种通过电沉积-磷化法制备的纳米结构 Cu(OH)2−Cu/NiPx 复合催化剂。该催化剂利用 Cu(OH)2 的富集与活化功能及 NiPx 的加氢能力，实现了优异的硝酸盐还原性能，NH3 产率为 1.45 mmol h−1 cm−2，选择性为 93.23%，法拉第效率为 98.05%。该工作提出了“吸附-活化与加氢-转化”的串联机制，为可持续氨合成提供了设计策略。",
+  "zh_method": "电化学驱动，不等于床层焦耳热",
+  "zh_obj": "电化学硝酸盐还原",
+  "zh_title": "用于硝酸盐还原制氨的纳米异质结构 Cu(OH)2−Cu/NiPx 串联电催化剂"
  }
 }
